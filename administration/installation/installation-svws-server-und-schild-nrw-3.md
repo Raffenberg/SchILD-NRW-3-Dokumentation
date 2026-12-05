@@ -56,6 +56,16 @@ Um die Sicherheit des Betriebssystems zu gewährleisten, stattet Windows die unt
 - Das Verzeichnis, in dem das reine Programm SchILD-NRW3 installiert wird. Nutzer haben hier keine Schreibrechte und es werden hier keine Arbeitsdaten erstellt.
 - Das SVWS-Arbeitverzeichnis, in dem die Daten der Nutzer liegen, zum Beispiel die Reports oder die Export- und Importdateien. Hier haben Nutzer für die tägliche Arbeit Zugriff.
 
+## Zeitpunkt des Umstiegs
+
+Die Schule sollte den Zeitpunkt des Umstiegs in den Produktivbetrieb bewusst wählen. IT-Dienstleister sollten sich hier mit den Schulen absprechen. Es spricht jedoch nichts dagegen, den SVWS-Server und SchILD 3 vorab parallel zu SchILD 2 zu installieren, um die neue Software zu testen. Zum Zeitpunkt des endgültigen Umstiegs sollten keine Arbeiten in SchILD 2 offen sein. Folgende Fragen können hier bei der Entscheidung helfen:
+
+- wurden alle Notendateien eingespielt?
+- wurde die Blockung in die Leistungsdaten überführt?
+- müssen noch Daten nach SchILD 2 zurückgesüielt werden?
+- müssen noch Daten aus einem gewohnten Prozess aus Schild 2 exportiert werden?
+- steht noch ein komplexer Prozess kurz bevor?
+
 ## Vorbereitende Maßnahmen
 
 Sofern Sie einen Wechsel von SchILD-NRW 2 nach SchILD-NRW 3 mit SVWS-Server durchführen wollen, empfehlen wir Ihnen einige vorbereitende Maßnahmen in SchILD-NRW 2:
@@ -66,7 +76,16 @@ Sofern Sie einen Wechsel von SchILD-NRW 2 nach SchILD-NRW 3 mit SVWS-Server durc
 4.  **Datensätze reduzieren:** Rufen Sie den Menüpunkt *Extras ➜ Löschfristen prüfen* auf. Löschen Sie alle Daten gemäß VO-DV I und VO-DV II um die Vorgaben einzuhalten und die Datenmenge zu reduzieren.
 5.  **Datenbank automatisch prüfen:** Rufen Sie den Menüpunkt *Extras ➜ Automatische Prozesse ausführen* auf. Die Datenbank wird in der Folge auf grundlegende Konsistenzen überprüft. Fehlende Konsistenzen werden angelegt.
 6.  **Datenbank komprimieren und reparieren:** Rufen Sie den Menüpunkt *Datei ➜ Datenbank komprimieren und reparieren* auf. Dieser Prozess entfernt unnötigen Ballast, der sich bei der Arbeit mit der Datenbank angesammelt hat.
-7.  **Optional - Migrationstool verwenden:** Die Migration in eine neue SchILD-NRW 2 Datenbank kann hertnäckige Probleme beheben.
+7.  **Optional - Migrationstool verwenden:** Die Migration in eine neue SchILD-NRW 2 Access-Datenbank kann hertnäckige Probleme beheben.
+
+## Was sollte nach der Installation vorhanden sein?
+
+1. Notieren Sie sich Benutzernamen und Kennwort des root-Benutzers für den administrativen Zugriff auf das Datenbankmanagementsystem der MariaDB. Diese Informationen benötigen Sie für die Anmeldung am Admin-Client und für zeitgesteuerte Backups. Die Schulleitung muss diese Zugangsdaten erhalten.
+2. Notieren Sie sich Benutzernamen und Kennwort des Datenbankbenutzers für den administrativen Zugriff auf die einzelne Datenbank. Diesen Benutzer verwendet das Programm SchILD 3 für den Zugriff auf die Datenbank. Er wird beim generieren der Connection-Datei angegeben. Die Schulleitung muss diese Zugangsdaten erhalten.
+3. Notieren Sie sich den Namen des Servers für den Zugriff auf den SVWS-Client. Der Client wird in einem beliebigen Browser über https://servername gestartet.
+4. Installieren sie die [SVWS-Tools](https://github.com/SVWS-NRW/SVWS-Tools/releases) und verknüpfen Sie die Tools mit dem SVWS-Server durch einen Eintrag in die svwsconfig.json, welche Sie im Installationsordner des SVWS-Server im Unterordner `\res` finden. Eine genaue Anleitung zur Installation [finden Sie hier](https://doku.svws-nrw.de/deployment/svws-tools/#svws-tools). Die Tools bringen eine praktische Startseite mit, welche den schnellen Zugriff auf den SVWS-Client, den SVWS-Adminclient und die Tools erleichtern. Diese Startseite erreichen Sie über einen Aufruf im Browser unter https://servername/app/start/. Starten Sie den Dienst svws_server_service im Task-Manaer nach der Installation neu, damit die Tools über die Startseite aufgerufen werden können.
+5. Wir empfehlen die Installation eines Programms für den Zugriff auf die Datenbank. Wir empfehlen hier das Programm [DBeaver](https://dbeaver.io/), da es die gleiche Zugriffstechnik wie der SVWS-Server nutzt. Hierüber lassen sich auch Backups der Datenbank vornehmen.
+6. Eine optionale Bereitstellung des [TeamViewer Quick Support](https://www.teamviewer.com/de/solutions/use-cases/quicksupport/) kann die Arbeit mit dem Fachberater erleichtern. Das Programm besteht aus einer einzelnen Datei, deren Aufruf über einen Link auf dem Desktop erleichtert werden kann. Tipp: Richten Sie im SchILD3-Installationsverzeichnis einen Unterordner OnlineSupport ein und legen Sie hier die Datei `TeamViewerQS_x64.exe`hinein. Benennen Sie diese anschließend in `TeamViewerQS.exe` um. Die Anwender finden nun in SchILD3 unter Verwaltung ein neues Ribbon-Icon `Fernwartung`, über dass der TeamViewer QuickSupport aus SchILD heraus gestartet werden kann.
 
 ## Einzelplatzinstallation
 
