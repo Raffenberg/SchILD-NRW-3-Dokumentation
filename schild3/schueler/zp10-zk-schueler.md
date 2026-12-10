@@ -103,7 +103,3 @@ Auf der Webseite des MSB für Schulverwaltungssoftware finden Sie Reports zur Mi
 Diese Abläufe werden üblicherweise durch die entsprechenden *Gruppenprozesse* jahrgansweise soweit wie möglich automatisiert vorbereitet.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=ZP10_ZK_(Sch%C3%BCler))

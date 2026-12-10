@@ -15,7 +15,3 @@ Wurden alle Leistungsdaten und Prüfungsleistungen im Reiter *Schüler ➜ BK-Ab
 Sinnvolle Ergebnisse werden nur bei einer passenden Auswahl der Schülergruppe erzeugt. Bei Bedarf wird der Haken bei **Mdl. Prüfung** in *Schüler ➜ BK-Abschluss* gesetzt.
 
 Die *Freiwilligen mündlichen Prüfungen*, sofern sie nach der Prüfungsordnung vorgesehen sind, werden zusätzlich manuell im Reiter *BK-Abschluss* gesetzt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Mdl._Pr%C3%BCfungen_festlegen_(Gruppenprozesse_BK-Abschluss))

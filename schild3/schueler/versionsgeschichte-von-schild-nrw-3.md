@@ -283,7 +283,3 @@ Port=
 - Eine öffentliche Beta-Version steht zum Download auf der Homepage zur Verfügung:
 
 [https://www.svws.nrw.de/download/schild-nrw3](<https://www.svws.nrw.de/download/schild-nrw3>)
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Versionsgeschichte_von_SchILD-NRW_3)

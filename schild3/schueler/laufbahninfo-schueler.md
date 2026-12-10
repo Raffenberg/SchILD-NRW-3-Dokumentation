@@ -71,7 +71,3 @@ Wurde etwa an der Gesamtschule schon schon ein *"Erster Schulabschluss"*  oder *
 :::
 
 Bei Sprachprüfungen steht die zusätzliche Angabe **Zeugnisbezeichnung** zur Verfügung. Bei Weiterbildungskollegs kann in der Sprachenfolge angegeben werden, ob ein Eintrag als **Nachweis** gilt. Die fachlichen Voraussetzungen erläutert [Sprachen und Sprachprüfungen](/zeugnisse/sprachen).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Laufbahninfo_(Sch%C3%BCler))

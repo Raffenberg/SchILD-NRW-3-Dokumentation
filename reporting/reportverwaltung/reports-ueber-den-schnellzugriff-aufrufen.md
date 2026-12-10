@@ -29,7 +29,3 @@ Kopieren Sie die gewünschten Reportdateien in den Ordner `Standard/Schnellzugri
 Öffnen Sie **Verwaltung → Individuelle Einstellungen → Reporteinstellungen** und wählen Sie die gewünschten Reports aus.
 
 Die weiteren Einstellungen erläutert [Individuelle Einstellungen](/administration/benutzer-einstellungen/individuelle-einstellungen-verwaltung-einstellungen).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Reports_%C3%BCber_den_Schnellzugriff_aufrufen)

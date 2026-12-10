@@ -45,7 +45,3 @@ Wenn der Datenbankserver läuft, SchILD-NRW 3 aber keine Verbindung herstellen k
 Zum nachträglichen Erstellen starten Sie `SchILD_DBConfig.exe` aus dem Installationsverzeichnis von SchILD-NRW 3 als Windows-Administrator. Tragen Sie die Verbindungsdaten ein. Im Bereich **Datenbank** steht vor der Adresse kein `https://`; im Bereich **SVWS-Server** ist dieser Zusatz erforderlich.
 
 Entscheidend ist das von SchILD verwendete **Arbeitsverzeichnis**: Die `.con`-Datei muss dort im Unterordner `Connection-Files` liegen. Bei einem gemeinsamen Arbeitsverzeichnis verwenden die Clients dieselbe Datei. Prüfen Sie außerdem die UTF-8-Kodierung und die exakte Groß- und Kleinschreibung des Schemanamens; siehe [Verbindungskonfiguration in der SVWS-Dokumentation](https://doku.svws-nrw.de/deployment/Schild-NRW3/).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Troubleshooting_Installation_SchILD-NRW_3)

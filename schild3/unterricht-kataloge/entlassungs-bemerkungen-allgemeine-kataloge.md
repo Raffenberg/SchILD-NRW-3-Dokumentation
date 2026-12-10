@@ -17,7 +17,3 @@ Sollten sie weitere Einträge ergänzen wollen - wie zum Beispiel *"Bildungsabbr
 Eine benutzerdefinierte Sortierreihenfolge kann durch Wechsel auf *Benutzerdefiniert* in der Schaltfläche *Sortierung* erfolgen.
 
 Verschieben Sie hierzu mit Hilfe der Pfeile am linken Rand Ihre Favoriten nach oben.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Entlassungs-Bemerkungen_(Allgemeine_Kataloge))

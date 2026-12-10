@@ -39,7 +39,3 @@ Jeder neue Eintrag ist ein neues Objekt, die mit einem Komma getrennt werden.
 Manche Editoren erlauben das besser lesbare Anzeigen von json-Files:
 
 Hier im Screenshot wurde das Programm Notepad++ mit dem Plugin JSON Viewer verwendet.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Das_JSON-Dateiformat_(Tutorial))

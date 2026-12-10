@@ -21,7 +21,3 @@ In diesem Ordner wird eine Datei *AbiturExport.txt* erzeugt, in der die Kopfzeil
      SchulNR;SchuelerNr;Geschlecht;Fach;Kursart;Fremdspr_fortgef;Vornote;PruefNote;AbiNote;Bestanden;PruefOrdn;SGL
 
 Es wird für jedes Abiturfach eine eigene Zeile erzeugt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abiturdaten_(Verwaltung_Export))

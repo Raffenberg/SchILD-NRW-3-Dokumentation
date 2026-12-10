@@ -23,7 +23,3 @@ Kontrollieren Sie zuvor das korrekte Vorliegen der notwendigen Leistungsdaten.
 Die Prüfung von SchILD-NRW ist als Unterstützung ohne Gewähr zu verstehen. Die Verantwortung für die Korrektheit der Ergebnisse liegt bei der Schule.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fachhochschulreife_pr%C3%BCfen_(Gruppenprozesse_Allgemein))

@@ -245,7 +245,3 @@ Kontrollieren Sie die formalen Daten auf Zeugnisse ein letztes Mal auf Fehler, S
 Der Abiturprozess ist abschlossen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Komplette_Abiturberechnungen_durchf%C3%BChren_(Tutorial))

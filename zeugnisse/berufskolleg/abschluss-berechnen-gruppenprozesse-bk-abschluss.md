@@ -22,13 +22,4 @@ Ein Protokolleintrag könnte wie folgt aussehen:
      Prüfungsordnung: ESA: Erster Schulabschluss nach APO-BK-15, Anl.A
      Nicht ausreichende Leistung in Mathematik, Ausgleichsfach Naturwissenschaften (mit gleichem Stundenumfang)
      Ergebnis:
-     Erster Schulabschluss und berufliche Kenntnisse, Fähigkeiten und Fertigkeiten erreicht!   
-
-
-
-
-
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abschluss_berechnen_(Gruppenprozesse_BK-Abschluss))
+     Erster Schulabschluss und berufliche Kenntnisse, Fähigkeiten und Fertigkeiten erreicht!

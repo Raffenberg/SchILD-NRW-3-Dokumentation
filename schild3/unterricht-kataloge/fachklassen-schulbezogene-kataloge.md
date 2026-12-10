@@ -67,7 +67,3 @@ Der Editor bietet die üblichen Funktionen für einfache formatierte Texte.
 Wählen Sie dazu **Datei** und laden Sie das gewünschte .rtf-Dokument.
 
 Der grüne Pfeil im Screenshot weist auf die Funktion zum `Speichern & schließen`.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fachklassen_(Schulbezogene_Kataloge))

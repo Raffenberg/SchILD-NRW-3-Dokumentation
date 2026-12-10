@@ -17,7 +17,3 @@ Weitere Bereiche sind:
 - **Globale Einstellungen:** Diese Vorgaben gelten für alle Benutzer. Sie sind in **Allgemeines**, **Fächer und Noten**, **Dokumentenverwaltung** und **E-Mail-Versand** gegliedert.
 - **Reporteinstellungen** steuern das Verhalten der Reportverwaltung.
 - **Interne Texte** gelten für den Versand von E-Mails, falls SchILD hierfür konfiguriert und verwendet wird.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Einstellungen_(Verwaltung))

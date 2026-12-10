@@ -136,7 +136,3 @@ Diese Funktion kann erst ausgeführt werden, wenn der Kurs einmal gespeichert wu
 
 - **Jahrgänge zuweisen**: Hier können nachträglich Eintragungen in "Mehrere Jahrgänge" gemacht werden.
 - **Fortschreibungsart ändern**: Hier kann gleichzeitig für alle markierten Kurse die Fortschreibungsart umgestellt werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Kurse_(Schulbezogene_Kataloge))

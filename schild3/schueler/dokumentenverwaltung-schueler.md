@@ -40,7 +40,3 @@ Mit der `Rechten Maustaste` kann das übliche Kontextmenü von Windows geöffnet
 Für die Dokumentenablage gilt keine einheitliche gesetzliche Zehnjahresfrist. Nach [§ 9 VO-DV I](https://bass.schule.nrw/101.htm) unterscheiden sich die Fristen nach Dokumentart: Zweitschriften von Abgangs- und Abschlusszeugnissen 50 Jahre, Schülerstammblätter 20 Jahre, die dort genannten übrigen Zeugnis- und Prüfungsunterlagen 10 Jahre, alle übrigen Daten 5 Jahre. Vor einer Löschung sind Dokumentart, Fristbeginn und gegebenenfalls die Anbietung an das zuständige Archiv zu berücksichtigen. Die Programmauswahl ersetzt diese Zuordnung nicht.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Dokumentenverwaltung_(Sch%C3%BCler))

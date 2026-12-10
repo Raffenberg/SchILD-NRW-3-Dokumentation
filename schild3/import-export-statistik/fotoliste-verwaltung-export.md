@@ -33,7 +33,3 @@ Diese Liste wurde häufig bei Schulfotografen genutzt, damit die Fotos später w
 Für den automatischen Foto-Import gibt es ein kostenpflichtiges Programm der Firma Ribeka.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fotoliste_(Verwaltung_Export))

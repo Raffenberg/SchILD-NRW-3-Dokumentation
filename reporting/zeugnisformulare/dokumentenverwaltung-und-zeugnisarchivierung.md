@@ -135,7 +135,3 @@ Gehen Sie über *Bericht*, um über *Datenquellen* die Datenquelle *Schueler* ei
 Die Gruppe *Schueler.ID* erzeugt einen Gruppenwechsel bei Wechsel des Schülers, so dass der Dokumentenverwaltung signalisiert wird, den Ordner zu wechseln.
 
 Die Gruppe kann auch ansonsten im Report "unsichtbar" sein, das heißt, dass sie im eigentlichen Report nicht weiter verwendet wird.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Dokumentenverwaltung_und_Zeugnisarchivierung)

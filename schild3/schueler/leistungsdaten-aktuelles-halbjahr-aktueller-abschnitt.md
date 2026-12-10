@@ -130,8 +130,3 @@ Mit einem Sternchen gekennzeichnete Einträge sind statistikrelevant und müssen
 In der gymnasialen Oberstufe würden den normalen Kursen die Kursarten *"Grundkurs (schriftlich)"*, also *"GKS"* oder *"Grundkurs (mündlich)"* für *"GKM"* zugeordnet. Ab der Wahl der 3. und 4. Abiturfächer würden diese durch die Kursart *"AB3"* und *"AB4"* ausgezeichnet.
 
 :::
-
----
-
-[Originalartikel im Wiki](<https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Leistungsdaten_(Aktuelles_Halbjahr_/_Aktueller_Abschnitt>)
-

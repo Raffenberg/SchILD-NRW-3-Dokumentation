@@ -77,7 +77,3 @@ Dieser Abschnitt behandelt ausschließlich den Einsatz von Code innerhalb von Re
 - [Serienbriefe einrichten und drucken](/reporting/serienbriefe/basisreportsammlung-serienbriefe)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Designrichtlinien)

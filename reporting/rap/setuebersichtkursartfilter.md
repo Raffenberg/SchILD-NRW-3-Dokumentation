@@ -33,7 +33,3 @@ Procedure ReportBeforePrint;
 Damit werden in der Leistungsübersicht nur Fächer mit den Kursarten AGGT und ZUV nach Kursbezeichnung unterschieden.
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=SetUebersichtKursartFilter)

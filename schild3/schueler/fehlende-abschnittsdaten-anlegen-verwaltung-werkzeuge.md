@@ -13,7 +13,3 @@ Prüfen Sie auf fehlende Lernabschnitte und lassen Sie diese ergänzen, damit di
 Sucht bei Lernenden nach in der Vergangenheit und für den aktuellen Abschnitt fehlende Abschnittsdaten und legt diese gegebenenfalls an, damit die Datenbank konsistent ist.
 
 Nach einem Halbjahres- oder Schuljahreswechsel sollten für alle aktuellen Schülerinnen und Schüler die zugehörigen Lernabschnitte vorhanden sein.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fehlende_Abschnittsdaten_anlegen_(Verwaltung_Werkzeuge))

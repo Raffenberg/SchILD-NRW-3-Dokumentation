@@ -133,7 +133,3 @@ Mit dem Parameter SchulbesuchsjahreAusgeben wird gesteuert, ob die Anzahl der Sc
 - [Leistungsübersichten für Q1 und Q2](/reporting/basisreports/basisreportsammlung-leistungsuebersichten-jg-q1-bis-q2)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Leistungs%C3%BCbersichten_Halbjahr-Schuljahr)

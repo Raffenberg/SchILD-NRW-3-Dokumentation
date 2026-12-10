@@ -71,7 +71,3 @@ Klicken Sie auf **Testen**, um die zusammengestellten Bedingungen zu prüfen. Mi
 ## Videotutorial zum Schülerfilter
 
 <iframe data-extension="youtube" width="560" height="315" src="//www.youtube-nocookie.com/embed/Scrgk2y0w9s?" frameborder="0" allowfullscreen="" v-pre=""></iframe>
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Benutzung_des_Sch%C3%BClerfilters_(Tutorial))

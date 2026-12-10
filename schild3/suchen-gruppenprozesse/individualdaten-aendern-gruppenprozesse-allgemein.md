@@ -61,7 +61,3 @@ Eine gruppenweise Änderung der Individualdaten lässt sich nicht mehr rückgän
 :::
 
 Bei Berufskollegs können auch **Fachklasse und Schwerpunkt** per Gruppenprozess geändert werden. Prüfen Sie zuvor die dazugehörige Gliederung und die Zielgruppe.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Individualdaten_%C3%A4ndern_(Gruppenprozesse_Allgemein))

@@ -19,7 +19,3 @@ In der Lehrkräfteverwaltung gab es dafür den Schalter **Daten importieren aus 
 Wurde dieser Importweg verwendet, konnte die Datei `Lehrkraefte.dat` entfallen. Der Import der Abteilungsdaten musste dann **vor den übrigen Importen** erfolgen, damit die benötigten Lehrkräfte bereits vorhanden waren.
 
 Diese Beschreibung dient der Einordnung früherer Datenübernahmen. Der damalige Schalter steht für den aktuellen Arbeitsablauf nicht mehr zur Verfügung.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schnittstellenbeschreibung)

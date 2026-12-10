@@ -8,7 +8,7 @@ Dieser Artikel bewahrt die bisher dokumentierte Planung mit Original- und Duplik
 
 ::: warning Wichtig – Verfahren noch fachlich zu klären
 
-Auch der [aktuelle Wiki-Artikel](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Umgang_mit_Bildungsgangswechlsern_am_BK_(Tutorial)) bezeichnet das Verfahren als unfertig. Klären Sie vor einer Anwendung mit Ihrer Fachberatung, wie Original und Duplikat behandelt werden und welche Daten beim Abgleich erhalten bleiben.
+Das bisher dokumentierte Verfahren ist als unfertig gekennzeichnet. Klären Sie vor einer Anwendung mit Ihrer Fachberatung, wie Original und Duplikat behandelt werden und welche Daten beim Abgleich erhalten bleiben.
 
 :::
 
@@ -189,7 +189,3 @@ Fand der Abgleich statt, wird das *Duplikat* automatisch gelöscht.
 :::
 
 ::::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Umgang_mit_Bildungsgangswechlsern_am_BK_(Tutorial))

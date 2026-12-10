@@ -29,7 +29,3 @@ Label1.Caption:=Zahlwort('3,51');
 Ergebnis: 'Drei-Komma-Fünf-Eins'
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zahlwort)

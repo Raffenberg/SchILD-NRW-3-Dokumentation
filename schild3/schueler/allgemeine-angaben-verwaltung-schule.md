@@ -142,7 +142,3 @@ Geben Sie hier die Informationen zur *Schulleitung* und zur *stellvertretenden* 
 Über das **+** oberhalb der Tabelle können Sie eine neue Zeile anlegen. Wählen Sie dann aus, für welche Funktion Sie einen Eintrag machen. In der zweiten Spalte können Sie eintragen, welche Lehrkraft diese Funktion ausübt.
 
 Um den Zeitraum, in dem diese Lehrkraft diese Funktion ausgefüllt hat eintragen zu können, muss links neben der Eintragung auf das kleine **+** geklickt werden. Dies erleichtert nach einem Leitungswechsel den nachträglichen Druck von Zeugnissen aus vergangenen Schuljahren.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Allgemeine_Angaben_(Verwaltung_Schule))

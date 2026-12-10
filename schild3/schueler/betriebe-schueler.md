@@ -45,7 +45,3 @@ Die Auswertung von **Anschreiben** hängt vom verwendeten Report und dessen Date
 Fehlt ein Betrieb in der Auswahl, erfassen Sie ihn im [Katalog Betriebe](/schild3/unterricht-kataloge/betriebe-allgemeine-kataloge). Im Auswahlfenster steht dafür auch **Neueintrag** zur Verfügung. Ordnen Sie den Betrieb anschließend der Schülerin oder dem Schüler zu.
 
 Die benötigte **Adress-Art** muss zuvor unter [Kataloge → Adressarten](/schild3/unterricht-kataloge/adress-arten-allgemeine-kataloge) angelegt sein.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Weitere_Adressen_(Sch%C3%BCler))

@@ -17,7 +17,3 @@ Dazu ist zuerst auszuwählen, ob ein *Vermerk* oder ein *Merkmal* gelöscht werd
 Dann kann das jeweils zu löschende Element aus dem zweiten Dropdown-Menü ausgewählt werden, hierbei bietet SchILD die in den *Katalogen* definierten Vermerke beziehungsweise Merkmale an.
 
 Abschließend muss die Ausführung des Gruppenprozesses über den Knopf `Prozess` angestoßen und die Sicherheitsfrage bestätigt werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Vermerke/Merkmale_l%C3%B6schen_(Gruppenprozesse_Allgemein))

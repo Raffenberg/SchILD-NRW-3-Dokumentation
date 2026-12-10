@@ -17,7 +17,3 @@ Bietet die Möglichkeit zur Auswahl einer Notendefinitionsdatei, lädt diese und
 Siehe auch : [LoadNotenliste](/reporting/rap/loadnotenliste)
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=SelectNotenliste)

@@ -75,7 +75,3 @@ Filtern Sie zuerst auf die zu bearbeitenden Schülermenge, also typischerweise d
 Starten Sie die Berechnung der Referenzniveaus über *Gruppenprozesse ➜ Allgemein* ➜ **Sprach-Referenzniveaus ermitteln**.
 
 Diese wurde nun in *Laufbahninfo ➜ Sprachenfolgen* erzeugt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Eingabe_der_GeR-Niveaus_(Tutorial))

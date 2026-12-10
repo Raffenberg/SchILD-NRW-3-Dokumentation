@@ -37,7 +37,3 @@ Zeugnis, Abgangs- und Abschlusszeugnis, Bescheinigungen für Weiterbildungskolle
 Erfahren Sie in folgendem Artikel Schritt für Schritt, wie Sie [Zeugnisformulare herunterladen und bereitstellen](</reporting/zeugnisformulare/zeugnisformulare-herunterladen-und-aktualisieren>).
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zeugnispakete_auf_GitHub)

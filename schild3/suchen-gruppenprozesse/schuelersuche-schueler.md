@@ -32,7 +32,3 @@ In der Kopfzeile des Suchfensters kann auf den Reiter *Nach Erziehernamen suchen
 ## Videotutorial
 
 <iframe data-extension="youtube" width="560" height="315" src="//www.youtube-nocookie.com/embed/vF1j_7-74hM?" frameborder="0" allowfullscreen="" v-pre=""></iframe>
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sch%C3%BClersuche_(Sch%C3%BCler))

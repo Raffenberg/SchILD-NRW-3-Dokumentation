@@ -41,7 +41,3 @@ Die Löschaktion wird durchgeführt und die Schüler sind dauerhaft aus der Date
 Die Prüfung auf abgelaufene **Löschfristen** kann auch mit Löschmarkierung versehene Datensätze erfassen. Prüfen Sie die angezeigte Auswahl vor der endgültigen Löschung. Das Setzen einer Löschmarkierung hebt Aufbewahrungs- und Archivierungspflichten nicht auf.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sch%C3%BCler-Datens%C3%A4tze_l%C3%B6schen_(Gruppenprozesse_Allgemein))

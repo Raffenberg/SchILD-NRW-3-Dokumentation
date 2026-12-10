@@ -55,7 +55,3 @@ Eine Grafik wird nicht angezeigt? Erfahren Sie hier, wie Sie das Problem lösen.
 - [Schriftarten und Sonderzeichen in PDF-Ausgaben](/reporting/reportdesigner/probleme-mit-fehlenden-schriftarten-im-pdf-dokument-tutorial)
 
 Ein gedrucktes PDF-Dokument enthält eine seltsame Schrift? Erfahren Sie hier, wie sie Schriftarten einbetten.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Reportdesigner_Hilfe_%26_Wissen_Themen%C3%BCbersicht)

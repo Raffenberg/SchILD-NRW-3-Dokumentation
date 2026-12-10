@@ -24,13 +24,4 @@ Beispiel eines Gymnasiums:
      "08";"";"";"163"
      "Q1";"";"";"000"
      "06";"";"";"000"
-     "09";"";"";"252" 
-
-
-
-
-
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Jahrgang_und_Nationalit%C3%A4t_(Verwaltung_Export))
+     "09";"";"";"252"

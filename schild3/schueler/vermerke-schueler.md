@@ -45,7 +45,3 @@ Ein `Doppelklick` auf das Feld *Bemerkung* öffnet den Editor für Floskeln, so 
 *Ein- und Ausblenden des Reiter Schüler ➜ Vermerke.*
 
 Falls Sie an Ihrer Schule Vermerke nicht verwenden möchten, kann der Reiter über *Verwaltung ➜ Einstellungen ➜ Globale Einstellungen ➜ Allgemeines ➜ Ansicht* über den Haken bei **Karteireiter "Vermerke" zeigen** ausgeblendet werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Vermerke_(Sch%C3%BCler))

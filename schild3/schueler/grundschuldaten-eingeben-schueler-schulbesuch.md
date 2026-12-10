@@ -19,7 +19,3 @@ Die Grundschuldaten sind gegliedert in die Bereiche *Einzelnoten*, *Durchschnitt
 - Unter "**Sonstige Grundschulangaben**" können der Name der Klassenleitung, die zuletzt besuchte Klasse, die Angabe, ob es sich um Geschwisterkind handelt und Bemerkungen hinterlegt werden.
 
 Mit der Schaltfläche "**OK**" werden die eingegebenen Daten übernommen, mit der Schaltfläche "**Abbrechen**" wird die Eingabe ohne Übernahme der Daten beendet.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Grundschuldaten_eingeben_(Sch%C3%BCler_Schulbesuch))

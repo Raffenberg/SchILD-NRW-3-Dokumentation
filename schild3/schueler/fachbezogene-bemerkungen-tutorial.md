@@ -65,7 +65,3 @@ Unter **Kataloge ➜ Floskeln bearbeiten** können Sie in der **Floskel-Gruppe "
 Klicken Sie hierzu auf **Bearb.**, so dass sich das von den Individualeintragungen bekannte Fenster öffnet. Über dieses werden eigene Eintragungen vorgenommen oder Floskeln ausgewählt.
 
 Ein Klick auf **Prozess** oben links bei den Gruppenprozessen startet die Eintragung.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fachbezogene_Bemerkungen_(Tutorial))

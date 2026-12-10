@@ -118,7 +118,3 @@ Es wird hierbei der Report, also der „Bauplan“, gespeichert. Nicht gespeiche
 Reports können nur verwendet werden, wenn sie im SchILD-Reportverzeichnis – oder in dessen Unterordnern – abgelegt werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Einen_neuen_Report_erstellen)

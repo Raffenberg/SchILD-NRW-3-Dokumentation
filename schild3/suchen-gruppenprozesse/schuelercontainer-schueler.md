@@ -118,7 +118,3 @@ Mit dieser Option kann die Sperrung aufgehoben werden.
 ## Videotutorial
 
 <iframe data-extension="youtube" width="560" height="315" src="//www.youtube-nocookie.com/embed/Scrgk2y0w9s?" frameborder="0" allowfullscreen="" v-pre=""></iframe>
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sch%C3%BClercontainer_(Sch%C3%BCler))

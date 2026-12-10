@@ -35,7 +35,3 @@ Halten Sie bitte Rücksprache mit Ihrer Fachberatung!
 Für eigenmächtig veränderte Datenbanken können u.U. keine Garantie oder Support mehr übernommen werden!
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=SQL-Befehle_eingeben_(Verwaltung_Werkzeuge))

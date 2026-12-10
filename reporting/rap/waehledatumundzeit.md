@@ -26,7 +26,3 @@ If WaehleDatum('Bitte Beginn der Veranstaltung
 ```
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=WaehleDatumUndZeit)

@@ -39,7 +39,3 @@ Unter diesem findet sich eine Zusammenstellung von Informationen und Hinweisen w
 - Muster für Verarbeitungsverzeichnisse
 
 und mehr.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Datenschutzhinweise_(Verwaltung_Hilfe))

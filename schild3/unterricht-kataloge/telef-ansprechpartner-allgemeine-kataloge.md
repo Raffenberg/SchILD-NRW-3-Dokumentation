@@ -27,7 +27,3 @@ Die Bezeichnung soll zeigen, welche Person unter der Nummer erreichbar ist. **Mu
 *Karteireiter Schüler / Erziehungsberechtigte*
 
 Auf dem Karteireiter *Schüler ➜ Erziehungsberechtigte* können nun weitere Telefonnummern mit den Ansprechpartnern aus dem Katalog eingetragen werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Telef._Ansprechpartner_(Allgemeine_Kataloge))

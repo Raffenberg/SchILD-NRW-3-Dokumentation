@@ -45,8 +45,3 @@ Unter *Gruppenprozesse* werden dann ebenfalls Felder für Abitur und FHR eingebl
 Die Ergebnisse der Berechnungen werden für jeden Lernabschnitt gespeichert. Entsprechend ist es auch möglich, nachträglich für Lernabschnitte diese Berechnungen durchzuführen.
 
 :::
-
----
-
-[Originalartikel im Wiki](<https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Ergebnis_Versetzungs-/Abschluss-Berechnung_(Aktuelles_Halbjahr_/_Aktueller_Abschnitt>)
-

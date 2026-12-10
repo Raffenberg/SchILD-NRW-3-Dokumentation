@@ -45,7 +45,3 @@ Mit dieser Option bleiben vorhandene Einträge erhalten. Der Prozess ergänzt nu
 So wird der Abschluss einer Fremdsprache mit dem richtigen Halbjahr eingetragen, wenn dort vorher keine Angabe war.
 
 Fremdspracheneinträge, die nicht in den Leistungsdaten auftauchen, werden nicht verändert.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sprachenfolge_aus_Leistungsdaten_ermitteln_(Gruppenprozesse_Allgemein))

@@ -13,7 +13,3 @@ Finden Sie die Kataloge für die schulinterne Organisation. Ihre Bedienung folgt
 Die schulbezogenen Listen öffnen Sie über den Reiter **Kataloge**. Dazu gehören zum Beispiel Unterrichtsfächer, Jahrgänge, Klassen, Kurse und schulinterne Funktionen.
 
 Die Steuerung der Kataloge, also das Festlegen der Reihenfolge der Einträge, der Sichtbarkeit usw., ist analog zu den allgemeinen Katalogen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schulbezogene_Kataloge_(Kataloge))

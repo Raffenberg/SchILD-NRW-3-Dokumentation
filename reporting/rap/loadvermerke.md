@@ -33,7 +33,3 @@ Alle Vermerke der gewählten Art, durch den Delimiter voneinander getrennt.
 ```
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=LoadVermerke)

@@ -15,7 +15,3 @@ Die Lernstandsberichte funktionieren nach dem gleichen Prinzip, wie die Textzeug
 Laden Sie Lernstandsberichte bitte auf der [Seite für Schulverwaltungssoftware des MSB](<https://www.svws.nrw.de>) herunter.
 
 Nachdem der Report entpackt und in der Ordnerstruktur unterhalb von *Schild-Reports* angelegt wurde und nachdem die passenden Floskeln generiert wurden, können die Lernstandsberichte verwendet werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Grundschulzeugnisse_Lernstandsberichte_(Tutorial))

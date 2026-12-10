@@ -15,7 +15,3 @@ Wenn mehrere Schülerinnen oder Schüler in einem Betrieb ihr Praktikum oder ihr
 Hierbei werden die erforderlichen Daten erfragt und anschließend den Schülern zugewiesen.
 
 Klicken Sie auf **Auswahl**, um eine vorhandene Adresse zu wählen. Neue Adressen legen Sie unter **Kataloge → Betriebe** an; siehe [Betriebe](/schild3/unterricht-kataloge/betriebe-allgemeine-kataloge).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Betrieb/Adresse_zuweisen_(Gruppenprozesse_Allgemein))

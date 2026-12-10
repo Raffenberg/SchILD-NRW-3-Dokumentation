@@ -38,7 +38,3 @@ und so weiter.
 Tragen Sie die Noten wie vorliegend und benötigt ein, klicken Sie dann auf `In Datenbank übernehmen`.
 
 Ein Klick auf `Abbrechen` beendet den Gruppenprozess, ohne dass Änderungen an der Datenbank vorgenommen werden und eventuell hier vorgenommene Eintragungen werden verworfen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Noten_eingeben_(Gruppenprozesse_Zentrale_Klausuren))

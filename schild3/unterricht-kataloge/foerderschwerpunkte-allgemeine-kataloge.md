@@ -66,7 +66,3 @@ Folgende Bezeichnungen stehen hier zur Verfügung:
 - Sprache
 - Hören und Kommunikation (Schwerhörige)
 - Sehen (Sehbehinderte)
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=F%C3%B6rderschwerpunkte_(Allgemeine_Kataloge))

@@ -39,7 +39,3 @@ Für einen einzelnen Schüler kann der Prozess auch unter dem Karteireiter "Abit
 Hier kann auch per Haken die *Überprüfung der Fremdsprache in der Sekundarstufe I* von Hand gesetzt werden.
 
 Es schließt sich hier der Gruppenprozess **Abiturzulassung berechnen** an, der eine korrekte Markierung voraussetzt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Kurse_algorithmisch_markieren_(Gruppenprozesse_Abitur))

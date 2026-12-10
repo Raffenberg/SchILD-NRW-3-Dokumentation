@@ -42,7 +42,3 @@ Im Kontextmenü stehen zwei Möglichkeiten zur Verfügung:
 - **Ausgewähltes abgeschlossenes Fach holen**
 
 Die Noten aus vorherigen Jahren werden dann mit vor- und nachgestelltem \* markiert (z.B. \*3\*).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abgeschlossene_F%C3%A4cher_holen_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

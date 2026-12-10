@@ -50,7 +50,3 @@ Neue Kurse werden über das Pluszeichen im oberen Bereich angelegt:
 - **Zeugnisbezeichnung:** Geben Sie hier eine Zeugnisbezeichnung ein, wenn das Kursfach eine andere Bezeichnung als das "normale" Fach haben soll.
 
 Prüfen Sie vor der Schülerzuweisung Fach, Jahrgang, Kursart und Abschnitt. Ein bereits belegter Kurs kann nicht einfach auf einen anderen Jahrgang umgestellt werden; siehe [Kurskatalog](/schild3/unterricht-kataloge/kurse-schulbezogene-kataloge).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Kursunterrichte_anlegen_(Tutorial))

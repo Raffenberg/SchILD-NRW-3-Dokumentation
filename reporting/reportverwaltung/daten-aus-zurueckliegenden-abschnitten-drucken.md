@@ -29,7 +29,3 @@ Stellen Sie nach der Ausgabe wieder auf den aktuellen Abschnitt zurück. Sonst k
 :::
 
 Die Auswahl des Abschnitts und das Zurückstellen sind auch im [Menüband der Reportverwaltung](/reporting/reportverwaltung/menueband-reportverwaltung) beschrieben.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Daten_aus_zur%C3%BCckliegenden_Abschnitten_drucken)

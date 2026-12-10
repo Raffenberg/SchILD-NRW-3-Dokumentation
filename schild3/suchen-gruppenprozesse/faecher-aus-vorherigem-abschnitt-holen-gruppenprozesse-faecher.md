@@ -25,7 +25,3 @@ Mit den weiteren Häkchen wählen Sie die zu übernehmenden **Fächer** aus. Sie
 Ist im Zielabschnitt bereits Unterricht erfasst, aktivieren Sie die angebotene Prüfung vorhandener Einträge. Kontrollieren Sie nach der Übernahme, ob Fach- und Kurszuordnungen vollständig und ohne unbeabsichtigte Doppelungen vorliegen.
 
 Starten Sie dann den `Prozess` mit dem Schalter in der Gruppenprozess-Kopfzeile.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=F%C3%A4cher_aus_vorherigem_Abschnitt_holen_(Gruppenprozesse_F%C3%A4cher))

@@ -31,13 +31,4 @@ Die im Fenster **Prüfung auf fehlende Noten** erstellte Liste der fehlenden Not
      Klasse aufsteigend,
      Nachname [alphabetisch],
      Vorname [alphabetisch],
-     Fach [alphabetisch])  
-
-
-
-
-
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=F%C3%A4cher_ohne_Noten_suchen_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))
+     Fach [alphabetisch])

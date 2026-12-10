@@ -13,7 +13,3 @@ Prüfen Sie, welche Benutzer aktuell an der Datenbank angemeldet sind und seit w
 Über *Verwaltung ➜ Benutzer* ➜ **Aktuelle Benutzer anzeigen** werden alle aktuell eingeloggten Benutzer mit ihrem Login-Datum angezeigt.
 
 Schließen Sie das Fenster mit **OK**.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Aktuelle_Datenbankbenutzer_zeigen_(Verwaltung_Schule))

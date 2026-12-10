@@ -23,7 +23,3 @@ Ebenso lässt sich SchILD-NRW wie jedes Windows-Programm mit einem Klick auf das
 Das Beenden nicht mehr genutzter Programme zur Beschränkung des Zugriffs ist Teil von Datensicherheit und Datenschutzes. Dies gilt umso mehr, je umfangreicher die Zugriffsrechte des eingeloggten Benutzers sind.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Programm_beenden_(Verwaltung))

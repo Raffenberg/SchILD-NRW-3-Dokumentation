@@ -31,7 +31,3 @@ Liegen ganz oder teilweise keine Noten vor, gibt es hier keinen Fehler, der dara
 Somit kann dieses *Prüfungsprotokoll* nicht dazu dienen, auf die Schnelle zu überprüfen, ob es "alles in Ordnung" sei oder ob noch einzelne Fehler mit den Noten vorliegen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=M%C3%BCndliche_Pr%C3%BCfungen_festlegen_(Gruppenprozesse_Zentrale_Klausuren))

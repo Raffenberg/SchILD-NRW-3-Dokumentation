@@ -72,7 +72,3 @@ In diesem Fenster kann gewählt werden, aus welchen Lernabschnitten gedruckt wer
 - **Datenquelle Schueler ➜ Lernabschnitte ➜ SchuelerFoerdermassnahmen**:
 
 Diese Datenquelle verknüpft die Fördermaßnahmen mit den Schülerdaten. Gedruckt werden die Maßnahmen für den im Report-Explorer ausgewählten Lernabschnitt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=F%C3%B6rderma%C3%9Fnahmen_(Sch%C3%BCler))

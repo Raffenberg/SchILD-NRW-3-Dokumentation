@@ -25,7 +25,3 @@ Prüfungen, die durchgeführt werden, sind zum Beispiel:
 Ein falsches Systemdatum von Windows kann zu unerwünschten Ergebnissen führen!
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Automatische_Prozesse_ausf%C3%BChren_(Verwaltung_Werkzeuge))

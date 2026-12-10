@@ -15,7 +15,3 @@ Unter **Kataloge ➜ Fahrschülerarten** hinterlegen Sie die an Ihrer Schule ben
 Wie in Katalogen üblichen sind Einträge über das "**+**" und "**-**" zu setzen beziehungsweise zu entfernen.
 
 Der Eintrag wird dann in den *Individualdaten I* unter *Zusatzdaten* gesetzt und es kann über den *Filter I* auf diese Fahrschülerarten gefiltert werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fahrsch%C3%BCler-Arten_(Allgemeine_Kataloge))

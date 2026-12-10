@@ -97,7 +97,3 @@ Auf der Internetseite des Herstellers finden Sie gute deutschsprachige Anleitung
 
 - [Grafikfehler in Reports beheben](/reporting/reportdesigner/problem-bei-der-verwendung-von-grafiken-tutorial)
 - [Schriftarten und Sonderzeichen in PDF-Ausgaben](/reporting/reportdesigner/probleme-mit-fehlenden-schriftarten-im-pdf-dokument-tutorial)
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Reportdesigner)

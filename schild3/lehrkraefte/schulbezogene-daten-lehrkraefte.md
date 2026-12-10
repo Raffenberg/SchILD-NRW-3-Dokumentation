@@ -29,8 +29,3 @@ Führen Sie regelmäßig SchILD- und SVWS-Server-Updates aus, um die aktuellen O
 **Statistikschlüssel nachschlagen**
 
 Welche Einträge für die Statistik benötigt werden und wie sie anzugeben sind, steht in den Schlüsselverzeichnissen von IT.NRW. Diese können Sie auf der [Webseite für Schulverwaltungssoftware](https://www.svws.nrw.de) herunterladen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schulbezogene_Daten_(Lehrkr%C3%A4fte))
-

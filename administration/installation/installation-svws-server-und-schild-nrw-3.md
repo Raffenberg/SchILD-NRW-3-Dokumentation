@@ -616,8 +616,3 @@ Beschreiben Sie den Fehler bitte so genau, wie möglich. Präzise Angaben zur Ve
 Bitte schreiben Sie alle Fehlermeldungen in das Ticketsystem bei Github, es sei denn, es handelt sich um sensible sicherheitsrelevante oder datenschutz-technische Probleme. Melden Sie solche Probleme bitte unbedingt per E-Mail an die Support-Adresse.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Installation_SVWS-Server_und_SchILD-NRW_3)
-

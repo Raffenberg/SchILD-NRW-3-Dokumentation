@@ -25,7 +25,3 @@ Dies kann zum Beispiel notwendig sein, wenn sich zum Halbjahr die Unterrichtsver
 Ebenso lässt sich Epochalunterricht über Gruppenprozesse zuweisen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Einzelne_F%C3%A4cher_bei_Sch%C3%BClern_hinzuf%C3%BCgen_(Gruppenprozesse_F%C3%A4cher))

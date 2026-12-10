@@ -21,7 +21,3 @@ Um bereits gespeicherte Fotos an die eingestellte Größe anzupassen, wählen Si
 *Setzen der gewünschten Größe von Fotos in den Einstellungen.*
 
 Anpassen der Standardgröße für Fotos in den Einstellungen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fotos_neu_skalieren_(Verwaltung_Werkzeuge))

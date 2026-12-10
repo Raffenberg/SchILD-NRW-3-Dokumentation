@@ -46,7 +46,3 @@ Darüber lässt sich die Fächerreihenfolge festlegen, ebenso ab welchem Jahrgan
 - [Zeugnisformulare herunterladen und bereitstellen](/reporting/zeugnisformulare/zeugnisformulare-herunterladen-und-aktualisieren)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Grundschulzeugnisse_Hybridzeugnis_(Tutorial))

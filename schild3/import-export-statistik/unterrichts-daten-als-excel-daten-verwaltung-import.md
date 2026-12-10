@@ -89,14 +89,3 @@ Beispiel 4: 4-stündiger Sportkurs "Sport-1-07a" in Jahrgang 07 im 2. Hj. 2022/2
 Beispiel 5: 2-stündiger Sportkurs "Hockey" in Jahrgang 08 im 2. Hj. 2022/23, wird an Partnerschule mit Schulnr. 123456 gegeben
 
     Hockey |   | 2006 | 2 | 08 | SP | AGGT | 2 |   |   | N | 123456
-
-  
-
-
-
-
-
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Unterrichts-Daten_(als_Excel-Daten)_(Verwaltung_Import))
