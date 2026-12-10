@@ -11,7 +11,7 @@ Die Anleitung [Neue Schülerinnen und Schüler aufnehmen](/einstieg/erste-schrit
 | Namen, Anschrift und persönliche Basisdaten pflegen | [Individualdaten I](/schild3/schueler/individualdaten-i-schueler) |
 | Einwanderungsgeschichte, Förderung und Merkmale erfassen | [Individualdaten II](/schild3/schueler/individualdaten-ii-schueler) |
 | Erziehungsberechtigte und Kontakte pflegen | [Erziehungsberechtigte](/schild3/schueler/erz-berechtigte-telefonnummern-schueler) |
-| Betriebe und weitere Kontaktadressen zuordnen | [Weitere Adressen](/schild3/schueler/weitere-adressen-schueler) |
+| Betriebe und weitere Kontaktadressen zuordnen | [Betriebe](/schild3/schueler/betriebe-schueler) |
 
 ## Schulbesuch und besondere Situationen erfassen
 

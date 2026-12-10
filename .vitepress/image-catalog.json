@@ -7655,17 +7655,17 @@
     ]
   },
   {
-    "path": "/bilder/schueler/weitere-adressen1.png",
-    "title": "weitere adressen1",
-    "original": "SchILD Schueler WeitereAdressen1.png",
+    "path": "/bilder/schueler/betriebe-schueler.png",
+    "title": "Betriebe zuordnen",
+    "original": "betriebe-schueler.png",
     "folder": "schueler",
     "captions": [
-      "Das Verwaltungsfenster zu \"Weitere Adressen\"."
+      "Betriebe zuordnen"
     ],
     "articles": [
       {
-        "title": "Betriebe und weitere Adressen zuordnen",
-        "link": "/schild3/schueler/weitere-adressen-schueler"
+        "title": "Betriebe zuordnen",
+        "link": "/schild3/schueler/betriebe-schueler"
       }
     ]
   },
@@ -7679,8 +7679,8 @@
     ],
     "articles": [
       {
-        "title": "Betriebe und weitere Adressen zuordnen",
-        "link": "/schild3/schueler/weitere-adressen-schueler"
+        "title": "Betriebe zuordnen",
+        "link": "/schild3/schueler/betriebe-schueler"
       }
     ]
   },
@@ -7694,8 +7694,8 @@
     ],
     "articles": [
       {
-        "title": "Betriebe und weitere Adressen zuordnen",
-        "link": "/schild3/schueler/weitere-adressen-schueler"
+        "title": "Betriebe zuordnen",
+        "link": "/schild3/schueler/betriebe-schueler"
       }
     ]
   },
@@ -7709,8 +7709,8 @@
     ],
     "articles": [
       {
-        "title": "Betriebe und weitere Adressen zuordnen",
-        "link": "/schild3/schueler/weitere-adressen-schueler"
+        "title": "Betriebe zuordnen",
+        "link": "/schild3/schueler/betriebe-schueler"
       }
     ]
   },
@@ -9985,17 +9985,17 @@
     ]
   },
   {
-    "path": "/bilder/unterricht-kataloge/kataloge-allgemeine-adressen.png",
-    "title": "kataloge allgemeine adressen",
-    "original": "SchILD Kataloge AllgemeineAdressen.png",
+    "path": "/bilder/unterricht-kataloge/katalog-betriebe.png",
+    "title": "Betriebe im Katalog verwalten",
+    "original": "katalog-betriebe.png",
     "folder": "unterricht-kataloge",
     "captions": [
-      "Eintragung von Allgemeinen Adressen, z.B. Ausbildungsbetriebe für ein BK."
+      "Betriebe im Katalog verwalten"
     ],
     "articles": [
       {
-        "title": "Betriebe und allgemeine Adressen verwalten",
-        "link": "/schild3/unterricht-kataloge/allgemeine-adressen-allgemeine-kataloge"
+        "title": "Betriebe im Katalog verwalten",
+        "link": "/schild3/unterricht-kataloge/betriebe-allgemeine-kataloge"
       }
     ]
   },
