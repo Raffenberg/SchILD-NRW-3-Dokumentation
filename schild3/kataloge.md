@@ -25,7 +25,7 @@ Die Anleitung [Katalogeinträge anlegen, sortieren und anzeigen](/schild3/unterr
 | Verhältnis zum Schulkind bezeichnen | [Erzieherarten](/schild3/unterricht-kataloge/erzieher-arten-allgemeine-kataloge) |
 | Arten telefonischer Kontakte festlegen | [Telefonische Ansprechpartner](/schild3/unterricht-kataloge/telef-ansprechpartner-allgemeine-kataloge) |
 | Kategorien für weitere Adressen anlegen | [Adressarten](/schild3/unterricht-kataloge/adress-arten-allgemeine-kataloge) |
-| Betriebe und allgemeine Kontakte pflegen | [Allgemeine Adressen](/schild3/unterricht-kataloge/allgemeine-adressen-allgemeine-kataloge) |
+| Betriebe und allgemeine Kontakte pflegen | [Betriebe](/schild3/unterricht-kataloge/betriebe-allgemeine-kataloge) |
 
 Individuelle Schülergruppen werden unter [Auswahl und Suche](/schild3/suchen-gruppenprozesse) angelegt und verwendet.
 

@@ -1497,19 +1497,19 @@
         },
         {
           "id": "schueler-86",
-          "text": "Weitere Adressen",
-          "link": "/schild3/schueler/weitere-adressen-schueler",
-          "source_title": "Weitere Adressen (Schüler)",
+          "text": "Betriebe",
+          "link": "/schild3/schueler/betriebe-schueler",
+          "source_title": "Betriebe (Schüler)",
           "sections": [
             {
               "id": "schueler-86-section-0",
-              "text": "Adressen einem Lernenden zuordnen",
-              "link": "/schild3/schueler/weitere-adressen-schueler#adressen-einem-lernenden-zuordnen"
+              "text": "Betriebe zuordnen",
+              "link": "/schild3/schueler/betriebe-schueler#betriebe-zuordnen"
             },
             {
               "id": "schueler-86-section-1",
-              "text": "Anlegen einer neuen Adresse",
-              "link": "/schild3/schueler/weitere-adressen-schueler#anlegen-einer-neuen-adresse"
+              "text": "Neuen Betrieb anlegen",
+              "link": "/schild3/schueler/betriebe-schueler#neuen-betrieb-anlegen"
             }
           ]
         },
@@ -2789,9 +2789,9 @@
             },
             {
               "id": "kataloge-194",
-              "text": "Allgemeine Adressen",
-              "link": "/schild3/unterricht-kataloge/allgemeine-adressen-allgemeine-kataloge",
-              "source_title": "Allgemeine Adressen (Allgemeine Kataloge)",
+              "text": "Betriebe",
+              "link": "/schild3/unterricht-kataloge/betriebe-allgemeine-kataloge",
+              "source_title": "Betriebe (Allgemeine Kataloge)",
               "sections": []
             },
             {

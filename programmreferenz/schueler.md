@@ -13,7 +13,7 @@ Die Schülersuche und der Schülercontainer bestimmen, welchen Datensatz Sie bea
 - [Individualdaten II](/schild3/schueler/individualdaten-ii-schueler?referenz=schueler-82)
 - [Erz.-Berechtigte / Telefonnummern](/schild3/schueler/erz-berechtigte-telefonnummern-schueler?referenz=schueler-83)
 - [Schulbesuch](/schild3/schueler/schulbesuch-schueler?referenz=schueler-84)
-- [Weitere Adressen](/schild3/schueler/weitere-adressen-schueler?referenz=schueler-86)
+- [Betriebe](/schild3/schueler/betriebe-schueler?referenz=schueler-86)
 - [Aktuelles Halbjahr / Aktueller Abschnitt](/schild3/schueler/aktuelles-halbjahr-aktueller-abschnitt-schueler?referenz=schueler-87)
 - [Vermerke](/schild3/schueler/vermerke-schueler?referenz=schueler-92)
 - [Laufbahninfo](/schild3/schueler/laufbahninfo-schueler?referenz=schueler-93)

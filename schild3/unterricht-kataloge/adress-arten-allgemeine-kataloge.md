@@ -6,9 +6,9 @@ title: "Adressarten im Katalog vorbereiten"
 
 Legen Sie die Kategorien für weitere Adressen fest, etwa Ausbildungsbetriebe oder andere schulische Kontakte. Anschließend stehen die Adressarten in den zugehörigen Auswahllisten bereit.
 
-Adressarten beschreiben, welche Funktion eine gespeicherte Adresse hat, zum Beispiel **Ausbildungsbetrieb** unter **Schüler → Weitere Adressen**. Legen Sie die benötigten Adressarten hier im Katalog an. Anschließend stehen sie in den Auswahllisten der Adressfelder zur Verfügung.
+Adressarten beschreiben, welche Funktion eine gespeicherte Adresse hat, zum Beispiel **Ausbildungsbetrieb** unter **Schüler → Betriebe**. Legen Sie die benötigten Adressarten hier im Katalog an. Anschließend stehen sie in den Auswahllisten der Adressfelder zur Verfügung.
 
-Hier erfassen Sie die **Adressarten**, nicht die einzelnen Anschriften. Die zugehörigen Kontakte legen Sie unter [Allgemeine Adressen](/schild3/unterricht-kataloge/allgemeine-adressen-allgemeine-kataloge) an und ordnen sie bei Bedarf unter [Weitere Adressen](/schild3/schueler/weitere-adressen-schueler) einem Schülerdatensatz zu.
+Hier erfassen Sie die **Adressarten**, nicht die einzelnen Anschriften. Die zugehörigen Kontakte legen Sie unter [Betriebe](/schild3/unterricht-kataloge/betriebe-allgemeine-kataloge) an und ordnen sie bei Bedarf unter [Betriebe](/schild3/schueler/betriebe-schueler) einem Schülerdatensatz zu.
 
 ::: tip Tipp
 
