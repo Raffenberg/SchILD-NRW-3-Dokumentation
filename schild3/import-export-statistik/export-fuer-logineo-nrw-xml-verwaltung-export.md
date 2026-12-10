@@ -66,7 +66,3 @@ Für den Import in Logineo NRW ist ein Administratorzugang erforderlich.
 
 Klicken Sie auf **Datei auswählen**, wählen Sie die zuvor exportierte ZIP-Datei und geben Sie das beim Export festgelegte **Kennwort** ein.
 Es folgt der Importprozess, bei dem durch Logineo NRW auch Lösungen für auftretende Importkonflikte vorgeschlagen werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Export_f%C3%BCr_Logineo_NRW_(XML)_(Verwaltung_Export))

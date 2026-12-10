@@ -86,7 +86,3 @@ Wählen Sie für den Bearbeitungsmodus **Löschen** zuerst das betreffende **Fac
 Danach bewirkt das *Anklicken der Spaltenüberschrift* beziehungsweise einer einzelnen *Zelle*, dass das ausgewählte Fach bei den Schülerinnen und Schülern gelöscht wird.
 
 Haben Sie ihre Änderungen vorgenommen, klicken Sie links über der Tabelle auf **In Leistungsdaten übernehmen**. Andernfalls verlassen Sie den Gruppenprozess - und verwerfen eventuelle Änderungen - über einen Klick auf **Schließen**.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=F%C3%A4cher_zuweisen_(tabellarisch)_(Gruppenprozesse_F%C3%A4cher))

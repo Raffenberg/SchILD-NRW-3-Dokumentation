@@ -88,7 +88,3 @@ Zusätzlich können eine Excel-Übersicht und eine LibreCalc-Übersicht herunter
 - [Serienbrief zur Mahnung bei gefährdeter Versetzung](/reporting/serienbriefe/basisreportsammlung-serienbrief-mahnung-gefaehrdete-versetzung)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Serienbrief_Nichtversetzung)

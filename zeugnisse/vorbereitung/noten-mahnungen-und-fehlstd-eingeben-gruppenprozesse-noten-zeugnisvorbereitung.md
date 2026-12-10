@@ -59,7 +59,3 @@ Nach Abschluss der Eingabe werden die Daten durch Kick auf die Schaltfläche `In
 *Die Eingabe von erweiterten Noten in der SI erlauben.*
 
 Möchten Sie in der Sekundarstufe I *Noten mit Tendenz* geben, können Sie diese Möglichkeit über *"Verwaltung Einstellungen Fächer, Noten"* mit dem Haken in dem Kasten *Fächer, Noten* bei **Erweiterte Noten in Sek. I zulassen** ermöglichen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Noten,_Mahnungen_und_Fehlstd._eingeben_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

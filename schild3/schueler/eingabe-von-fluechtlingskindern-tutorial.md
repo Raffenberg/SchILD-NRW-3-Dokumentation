@@ -137,7 +137,3 @@ Diese Schüler können dann entsprechend der oben ausgeführten und in den *Indi
 ## Flüchtlingskinder in der Grundschule
 
 Trennen Sie auch hier den Jahrgang **01 bis 04** vom zusätzlichen **EP-Jahr E1 bis E3**. Die Zuordnung wird in den Jahrgängen 01 und 02 in jedem Halbjahr gepflegt; siehe [EP-Jahre](/schild3/schueler/eintragung-der-ep-jahre-tutorial).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Eingabe_von_Fl%C3%BCchtlingskindern_(Tutorial))

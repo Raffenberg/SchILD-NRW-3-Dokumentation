@@ -28,7 +28,3 @@ procedure ReportBeforePrint;
 Hinweis: Wenn der RTF-Text aus einer externen Datei geladen wird, so wird deren Dateiname verwendet, eine manuelle Eingabe erfolgt dann nicht.
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=DateinameFuerDVAuswaehlen)

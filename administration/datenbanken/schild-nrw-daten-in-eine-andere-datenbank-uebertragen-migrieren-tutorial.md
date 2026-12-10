@@ -169,7 +169,3 @@ Beachten Sie, dass in diesem Modus kein Fenster mit weiteren Informationen und e
 :::
 
 ::::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schild-NRW-Daten_in_eine_andere_Datenbank_%C3%BCbertragen_(migrieren)_(Tutorial))

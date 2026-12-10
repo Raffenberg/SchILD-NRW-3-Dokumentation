@@ -43,7 +43,3 @@ Während des Exports kann es unter Umständen zu Fehlern kommen, zum Beispiel au
 Bitte nutzen Sie die Dokumentation und den Support Ihrer Lernplattform für den Import. Klären Sie bitte ebenfalls mit dem Anbieter, welche Optionen beim Export zu wählen sind, um die Daten wie beabsichtigt verwenden zu können.
 
 Alle ausgewählten **Schülerstatus** werden berücksichtigt. Im zweiten Halbjahr werden Epochenfächer beim Export zu IServ und Microsoft 365 nicht mehr berücksichtigt. Kontrollieren Sie bei abweichenden Gruppen deshalb auch Programmversion und Exportabschnitt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Export_f%C3%BCr_iServ_(Verwaltung_Export))

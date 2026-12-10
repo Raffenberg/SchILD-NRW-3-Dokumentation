@@ -153,7 +153,3 @@ Nutzen Sie hierzu die Anleitung für Ankreuzzeugnisse in der Grundschule.
 5.  Holen Sie per Klick in diesem Reiter oder über *Gruppenprozesse ➜ Noten/Zeugnisvorbereitung ➜* **Ankreuzkompetenzen eintragen** die Kompetenzen zu den Schülern.
 6.  Haken Sie nun bei den Schülern die jeweiligen Kompetenzen an.
 7.  Führen Sie die übliche Zeugnisvorbereitung und den Zeugnisdruck mit den Reports für Ankreuzzeugnisse durch.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Ankreuzkompetenzen_(Schulbezogene_Kataloge))

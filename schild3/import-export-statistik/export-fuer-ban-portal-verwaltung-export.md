@@ -111,7 +111,3 @@ Im Feld **voraussichtlich erreichter Abschluss** finden sich die Buchstabenkürz
 - U - *Erweiterter Erster Schulabschluss (mit Berechtigung zum Besuch der gymnasialen Oberstufe; § 41 Abs. 2 APO-SI i.V.m. § 40 Abs. 2 APO-GOSt)*
 
 Felder ohne Eintrag werden als *A - Ohne Abschluss* gewertet.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Export_f%C3%BCr_BAN-Portal_(Verwaltung_Export))

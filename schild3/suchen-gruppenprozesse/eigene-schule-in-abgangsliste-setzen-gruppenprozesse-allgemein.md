@@ -51,7 +51,3 @@ Wenn Sie die Schule manuell bei *Schüler ➜ Schulbesuch* eintragen, müssen Si
 **Videotutorial**
 
 <iframe data-extension="youtube" width="560" height="315" src="//www.youtube-nocookie.com/embed/lpuRtzolF_w?" frameborder="0" allowfullscreen="" v-pre=""></iframe>
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Eigene_Schule_in_Abgangsliste_setzen_(Gruppenprozesse_Allgemein))

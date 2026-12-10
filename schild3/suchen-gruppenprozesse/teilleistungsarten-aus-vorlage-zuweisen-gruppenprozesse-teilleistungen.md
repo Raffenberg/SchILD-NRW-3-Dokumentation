@@ -59,7 +59,3 @@ Die Zuweisung orientiert sich dabei automatisch an der Kursart, in der das Fach 
 *Ansicht der eingetragenen Teilleistungsarten im aktuellen Abschnitt des Schülers.*
 
 Im Beispiel sind den Schülern der Klasse 5a fünf vorbereitete Teilleistungsarten zugewiesen worden, die bei Klick auf das **+** beim Fach im *aktuellen Abschnitt* sichtbar werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Teilleistungsarten_aus_Vorlage_zuweisen_(Gruppenprozesse_Teilleistungen))

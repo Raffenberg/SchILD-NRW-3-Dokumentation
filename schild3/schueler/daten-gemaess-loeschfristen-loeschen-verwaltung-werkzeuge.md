@@ -101,7 +101,3 @@ Dies kann hilfreich sein, wenn die automatische Prüfung beim Systemstart deakti
 In diesem Beispiel finden sich keine zu löschenden Daten, da diese gerade durchgeführt wurde.
 
 Mit der Option **Basisdaten für die Ehemaligenverwaltung behalten** steuern Sie den Erhalt der betreffenden Basisdaten. Eine Programmauswahl allein begründet jedoch keine zusätzliche Aufbewahrungsbefugnis.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Daten_gem%C3%A4%C3%9F_l%C3%B6schfristen_l%C3%B6schen_(Verwaltung_Werkzeuge))

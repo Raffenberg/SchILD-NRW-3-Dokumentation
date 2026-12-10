@@ -30,7 +30,3 @@ SchuljahrStr:=SchuljahrToStr(Schueler['AktSchuljahr'],Schueler['AktAbschnitt'])
 Ergebnis (z.B.): lSchuljahrStr = '2005/06.2'
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=SchuljahrToStr)

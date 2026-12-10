@@ -33,7 +33,3 @@ Innerhalb Ihrer Schule sollten Sie sich einigen, welche Bezeichnungen Sie für d
 In Schulen, in denen verschiedene Personen Daten im Sekretariat eingeben, sollte diese Einheitlichkeit hergestellt werden. Blenden Sie die nicht gewünschten Bezeichnungen aus, indem sie diese auf **nicht-sichtbar** stellen. Die Verwendung von Suchfunktionen, wie zum Beispiel im Filter I, wird so deutlich effektiver.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Konfessionen_(Allgemeine_Kataloge))

@@ -23,7 +23,3 @@ Eine detaillierte Erläuterung ist oben in dem Fenster nachzulesen, das hier als
 Neueingaben von Fächern erfolgt über den gesonderten *Gruppenprozesse ➜ Fächer'* ➜ **Einzelne Fächer bei Schülern hinzufügen**.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Klassenunterrichte_bearbeiten_(Gruppenprozesse_F%C3%A4cher))

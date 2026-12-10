@@ -135,7 +135,3 @@ Vergeben Sie eine frei wählbare **Schalterbezeichnung**, dann wählen Sie die *
 Nach einem `Neustart` von SchILD-NRW 3 steht der Reportschnellzugriff mit den eingestellten Reportvorlagen zur Verfügung.
 
 Ein Klick auf den Report öffnet den gewohnten Druckdialog.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Individuelle_Einstellungen_(Verwaltung_Einstellungen))

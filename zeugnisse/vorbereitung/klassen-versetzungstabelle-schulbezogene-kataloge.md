@@ -97,7 +97,3 @@ Die folgenden zwei Felder werden in Jahrgängen angezeigt, die Primarstufe sind.
 Sind einer Klasse noch Schüler zugeordnet, kann die Klasse nicht gelöscht werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Klassen-/Versetzungstabelle_(Schulbezogene_Kataloge))

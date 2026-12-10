@@ -21,7 +21,3 @@ Der Gruppenprozess passt dieses Merkmal anhand der vorhandenen Einträge an.
 **Videotutorial**
 
 <iframe data-extension="youtube" width="560" height="315" src="//www.youtube-nocookie.com/embed/8mvm87KEehE?" frameborder="0" allowfullscreen="" v-pre=""></iframe>
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Migrationshintergrund_automatisch_setzen_(Gruppenprozesse_Allgemein))

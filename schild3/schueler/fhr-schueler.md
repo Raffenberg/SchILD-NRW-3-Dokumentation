@@ -64,7 +64,3 @@ Am beruflichen Gymnasium wird der **schulische Teil der Fachhochschulreife** im 
 Die automatische Berechnung durch SchILD-NRW ist als Unterstützung ohne Gewähr zu verstehen. Die Verantwortung für die Korrektheit der Berechnungen trägt die Schule.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=FHR_(Sch%C3%BCler))

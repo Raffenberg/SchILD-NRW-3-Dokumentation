@@ -17,7 +17,3 @@ Der frühere Wiki-Hinweis empfiehlt, diesen Parameter bei Verwendung der Basisre
 Als Alternative wurde die Fächertabelle so sortiert, dass die betreffenden Kurse am Ende standen. Dadurch mussten keine ausgeblendeten Fächer übersprungen werden. Anschließend mussten die Fächer auch in den Leistungsdaten der Schülerinnen und Schüler neu sortiert werden.
 
 Diese Einschränkung bezieht sich auf die frühere Sammlung und den Reportdesigner von SchILD-NRW 2; sie ist keine allgemeine Vorgabe für die aktuelle Basisreportsammlung.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Leistungs%C3%BCbersichten_Halbjahr)

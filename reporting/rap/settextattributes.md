@@ -29,7 +29,3 @@ SetTextattributes(Richtext1);
 Formatiert den gesamten Text des Richtextelementes in dem gewünschten Zeichensatz.
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=SetTextAttributes)

@@ -357,7 +357,3 @@ Ausführliche Anleitungen zu diesen Zeugnisformen finden Sie unter [Zeugnisse un
 Nehmen Sie das Tutorial zu den *Häufigen Fehlern beim Zeugnisdruck* zur Kenntnis.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zeugnisvorbereitungen_und_Zeugnisdruck_(Einf%C3%BChrung_in_SchILD-NRW))

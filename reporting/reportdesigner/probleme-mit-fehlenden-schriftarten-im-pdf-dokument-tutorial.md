@@ -34,7 +34,3 @@ Die folgende Tabelle enthält die beschriebenen Kombinationen und ihre Auswirkun
 | feUnicode | \[efAllFonts\] | ja | ja | groß |
 | feUnicode | \[efAllFonts, efUseSubset\] | ja | ja | mittel |
 | feUnicode | \[efUseSubset\] | ja | ja | mittel |
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Probleme_mit_fehlenden_Schriftarten_im_pdf-Dokument_(Tutorial))

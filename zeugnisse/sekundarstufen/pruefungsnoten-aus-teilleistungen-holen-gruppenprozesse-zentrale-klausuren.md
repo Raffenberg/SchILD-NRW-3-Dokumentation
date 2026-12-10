@@ -45,7 +45,3 @@ Dieser Vorgang ist für alle im konkreten Prozess der Schule verwendeten Teillei
 Dann ist diese Vorbereitung abgeschlossen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Pr%C3%BCfungsnoten_aus_Teilleistungen_holen_(Gruppenprozesse_Zentrale_Klausuren))

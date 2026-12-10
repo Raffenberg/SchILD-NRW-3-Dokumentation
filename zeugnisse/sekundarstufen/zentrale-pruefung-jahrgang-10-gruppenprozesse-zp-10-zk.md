@@ -33,7 +33,3 @@ Folgende Gruppenprozesse stehen zur Verfügung. Diese bilden von oben nach unten
 - **Abschlussnoten in Leistungsdaten übertragen**: Schreibt nach Abschluss der Notenfindung diese als die Note in das aktuelle Halbjahr zurück.
 
 Nach dem Abschluss des ZP-10-Prozesses sind die Notenmitteilungen zu drucken. Um dies mit SchILD-NRW durchzuführen, stehen Formulare auf der Seite des [MSB zu Schulverwaltungssoftware](<https://www.svws.nrw.de>) unter der Rubrik Downloads ➜ SchILD-Reports bei den Einzelreports ➜ Sekundarstufe1 ➜ ZP10 zum Download zur Verfügung.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zentrale_Pr%C3%BCfung_Jahrgang_10_(Gruppenprozesse_ZP_10/ZK))

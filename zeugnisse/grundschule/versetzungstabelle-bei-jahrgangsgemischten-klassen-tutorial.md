@@ -154,7 +154,3 @@ Förderschulen haben über die Grundschulen hinaus die Ansicht von weiterführen
 - Ohne Jahrgang lässt sich auch keine **Prüfungsordnung** zuordnen, dieser Eintrag bleibt somit ebenfalls leer.
 - Die **Vorgängerklasse** und die **Folgeklasse** sind wieder identisch zur aktuellen Klasse.
 - Die **Klassenart** ist eine *Regelklasse*.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Versetzungstabelle_bei_jahrgangsgemischten_Klassen_(Tutorial))

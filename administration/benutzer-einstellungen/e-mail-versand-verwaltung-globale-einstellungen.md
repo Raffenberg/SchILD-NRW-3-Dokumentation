@@ -45,7 +45,3 @@ Die Nachrichten werden nicht zwischengespeichert.
 :::
 
 Bei den individuellen Einstellungen wird dann die "SMTP-Schaltfläche" sichtbar und die Konto-Zugangsdaten des jeweiligen Users können eingetragen werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=E-Mail-Versand_(Verwaltung_Globale_Einstellungen))

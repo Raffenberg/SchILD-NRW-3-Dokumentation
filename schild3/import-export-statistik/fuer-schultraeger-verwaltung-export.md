@@ -41,7 +41,3 @@ Schlussendlich wählen Sie, welche Daten exportiert werden sollen:
 Diese kann mit dem verwendeten Passwort beziehungsweise über das Schulträgermodul entpackt werden.
 
 Das Format entspricht den Schnittstellendateien und kann in einem Tabellenkalkulationsprogramm weiterverarbeitet werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=F%C3%BCr_Schultr%C3%A4ger_(Verwaltung_Export))

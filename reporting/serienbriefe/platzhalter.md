@@ -212,7 +212,3 @@ Der Reportdesigner enthält von Haus aus eine Serienbrieffunktion, welche weiter
 Der Reportdesigner liefert eine komfortable Möglichkeit, diese Platzhalter einzufügen. Klicken Sie hierzu mit der rechten Maustaste auf den Brieftext und wählen im Kontextmenü „Bearbeiten“. Sie gelangen in den RichText‑Editor, welcher auf der rechten Seite die Platzhalter für die Serienbrief (Mail Merge)-Funktion bereithält. Wählen Sie hier eine geeignete Pipeline und das gewünschte Feld. Im Bereich „Display Format“ können Sie zudem das Aussehen des einzufügenden Textes manipulieren. Ein Doppelklick auf das gewünschte Feld fügt den Platzhalter an der Position des Cursors im RTF-Text ein. Im gezeigten Beispiel wird das Alter eines Schulkindes durch den Platzhalter \<dbtext\>Alter\</dbtex\> eingefügt.
 
 Sie können so gestaltete RTF-Texte auch in eine externe RTF-Datei abspeichern und beim Aufruf des Serienbriefs laden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Serienbriefe_Platzhalter)

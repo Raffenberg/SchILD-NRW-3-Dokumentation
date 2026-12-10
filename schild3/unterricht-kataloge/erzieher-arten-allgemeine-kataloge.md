@@ -13,7 +13,3 @@ Legen Sie die Bezeichnungen fest, mit denen das Verhältnis einer erziehungsbere
 Im Katalog *Erzieherarten* können Bezeichnungen für die Art der Erziehungsberechtigten im Karteireiter *Schüler ➜ Erz.-Berechtigte/Telefonnummern* eingetragen werden.
 
 Diese definierten Arten können dann über Dropdownmenüs verwendet werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Erzieher-Arten_(Allgemeine_Kataloge))

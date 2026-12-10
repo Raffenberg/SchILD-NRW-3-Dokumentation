@@ -131,7 +131,3 @@ Dafür müssen Einstellungen unter mehreren Reitern getätigt werden:
 Entfernen Sie hier auch mit dem **X** die Angabe, ob eine Prüfung angesetzt wurde oder nicht. Im Beispiel des Screenshots wird nur gezeigt, wenn zusätzlich auch eine nündliche Prüfung *nicht* angesetzt war.  
 
 **Testen** und **Übernehmen** übernimmt die gefunden Schüler in den Container zur Weiterarbeit.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sch%C3%BClerfilter_(Auswahl))

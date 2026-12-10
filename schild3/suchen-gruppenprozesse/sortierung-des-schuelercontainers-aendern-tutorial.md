@@ -41,7 +41,3 @@ Die festgelegte Sortierung bleibt erhalten, auch wenn in SchILD nun weitergearbe
 ## Videotutorial
 
 <iframe data-extension="youtube" width="560" height="315" src="//www.youtube-nocookie.com/embed/kR7eZ8JbEIM?" frameborder="0" allowfullscreen="" v-pre=""></iframe>
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sortierung_des_Sch%C3%BClercontainers_%C3%A4ndern_(Tutorial))

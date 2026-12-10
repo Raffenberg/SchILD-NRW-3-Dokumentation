@@ -65,7 +65,3 @@ Beachten Sie, dass ein Klick auf *Leistungsdaten holen* oder *Zulassung berechne
 Die automatische Kursmarkierung und die Berechnung von Zulassung und Abiturergebnis unterstützen die Prüfung. Die Schule bleibt dafür verantwortlich, dass die Ergebnisse den geltenden Vorgaben entsprechen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abitur_(Sch%C3%BCler))

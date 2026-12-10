@@ -31,7 +31,3 @@ Nach diesem Gruppenprozess steht das neu berechnete Abschlussdatum auf der Regis
 **Videotutorial**
 
 <iframe data-extension="youtube" width="560" height="315" src="//www.youtube-nocookie.com/embed/xFFvSDb6HWU?" frameborder="0" allowfullscreen="" v-pre=""></iframe>
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abschlussdatum_neu_berechnen_(Gruppenprozesse_Allgemein))

@@ -28,7 +28,3 @@ Nach einer Bestätigung mit **Ok** werden dann alle Schülerfotos der gefilterte
 Für den automatischen Foto-Import gibt es ein kostenpflichtiges Programm der Firma Ribeka.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fotos_(Verwaltung_Export))

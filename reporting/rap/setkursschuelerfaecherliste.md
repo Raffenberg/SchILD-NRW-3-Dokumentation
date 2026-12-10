@@ -28,7 +28,3 @@ Procedure ReportBeforePrint;
 In einer KursListe können in einem Subreport die Leistungsdaten in diesen Fächern ausgegeben werden.
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=SetKursSchuelerFaecherListe)

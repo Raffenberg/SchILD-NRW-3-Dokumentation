@@ -69,7 +69,3 @@ Nachfolgend sehen Sie ein Beispiel der zweiten Seite einer englischsprachigen bi
 - [Basisreports auswählen und verwenden](/reporting/basisreports/basisreports-downloads-themenuebersicht)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Bescheinigungen_des_Bilingualen_Bildungsgangs)

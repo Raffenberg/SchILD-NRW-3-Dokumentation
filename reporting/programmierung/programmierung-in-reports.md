@@ -140,7 +140,3 @@ Zur Orientierung empfiehlt es sich, programmierte Teile von Zeugnisreports anzus
 Siehe auch: [Auflistung aller unterstützten RAP-Funktionen](</reporting/> "Kategorie:RAP-Funktionen").
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Programmierung_in_Reports)

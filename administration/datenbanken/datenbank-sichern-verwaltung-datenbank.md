@@ -53,7 +53,3 @@ Es empfiehlt sich darüber nachzudenken, mit den IT-Verantwortlichen eine modern
 :::
 
 Die SVWS-Dokumentation beschreibt zusätzlich [manuelle und automatisierte Datensicherungen](https://doku.svws-nrw.de/deployment/Datensicherung/). SQLite-Sicherungen können dort auch über den AdminClient erzeugt werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Datenbank_sichern_(Verwaltung_Datenbank))

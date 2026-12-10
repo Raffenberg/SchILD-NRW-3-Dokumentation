@@ -76,7 +76,3 @@ Die hier aufgeführten Beispiele sollen Sie motivieren, die Basisreportsammlung 
 - [Serienbriefe einrichten und drucken](/reporting/serienbriefe/basisreportsammlung-serienbriefe)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Ein_%C3%9Cberblick)

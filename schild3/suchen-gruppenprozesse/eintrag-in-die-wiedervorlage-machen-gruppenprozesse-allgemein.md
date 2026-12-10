@@ -57,7 +57,3 @@ Beim Erst-Start von SchILD an einem nächstfolgenden Tag werden die Wiedervorlag
 ## Videotutorial
 
 <iframe data-extension="youtube" width="560" height="315" src="//www.youtube-nocookie.com/embed/8hKaUTORfpU?" frameborder="0" allowfullscreen="" v-pre=""></iframe>
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Eintrag_in_die_Wiedervorlage_machen_(Gruppenprozesse_Allgemein))

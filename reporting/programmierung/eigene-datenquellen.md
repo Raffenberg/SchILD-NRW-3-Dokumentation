@@ -99,7 +99,3 @@ Auf diese Art und Weise können beliebig viele eigene Datenquellen für einen Re
 Nachdem eine oder mehrere Datenquellen definiert wurden, stehen diese für die Erstellung des Reports zur Verfügung.
 
 Somit können beispielsweise DBTextfelder basierend auf der eigenen Datenquelle erstellt werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Eigene_Datenquellen_definieren)

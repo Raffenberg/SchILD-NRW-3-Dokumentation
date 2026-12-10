@@ -254,7 +254,3 @@ Es können vier unterschiedliche Dateien erzeugt werden, die je nach Schulform u
 :::
 
 Beachten Sie den Artikel [Statistikdaten für ASDPC exportieren](/schild3/import-export-statistik/daten-exportieren-verwaltung-statistik-fuer-it-nrw) für den detaillierten Vorgang.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Vorbereitende_Ma%C3%9Fnahmen_zur_Statistik_in_SchILD-NRW_(Tutorial))

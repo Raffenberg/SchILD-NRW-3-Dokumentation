@@ -96,7 +96,3 @@ Eine *"0"* bedeutet, dass es keine Begrenzung gibt.
 Unter dieser Einstellungen lassen sich Einfärbungen der Fächergruppen setzen.
 
 Dies kann die Lesbarkeit und den Überblick in den Leistungsdaten deutlich verbessern.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=F%C3%A4cher,_Noten_(Verwaltung_Globale_Einstellungen))

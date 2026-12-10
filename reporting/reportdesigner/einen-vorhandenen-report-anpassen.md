@@ -92,7 +92,3 @@ Beispiele für mögliche Weiterentwicklungen:
 - ein zusätzliches Textfeld mit der Beschriftung »Alter«
 - weitere Datenfelder (z. B. Erziehungsberechtigte)
 - Layout-Optimierung für gleichmäßige Abstände
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Einen_vorhandenen_Report_anpassen)

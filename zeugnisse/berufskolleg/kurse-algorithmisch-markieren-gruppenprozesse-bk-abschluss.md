@@ -23,7 +23,3 @@ Die **Zugehörige Teilleistung** enthält die in SchILD-NRW definierten Teilleis
 Über den Schalter **Vorhandene Noten überschreiben** lässt sich einstellen, ob vorhandene Noten behalten oder neu aus den Teilleistungen gesetzt werden.
 
 Klicken Sie dann auf `Noten holen`, um den Prozess zu beginnen. Über *Abbrechen* wird der Prozess beendet, ohne dass eine Änderung an den Daten durchgeführt wird.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Kurse_algorithmisch_markieren_(Gruppenprozesse_BK-Abschluss))

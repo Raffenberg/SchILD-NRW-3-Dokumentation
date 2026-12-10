@@ -35,7 +35,3 @@ Solche Eintragungen werden in SchILD-NRW nicht über die *Individualdaten I* dir
 Sie können die Organisationsform über einen Gruppenprozess setzen. Wählen Sie den ***Gruppenprozess*** ***Individualdaten ändern ➜ Individualdaten I.*** Sie können in der Rubrik ***Aktuelle Laufbahndaten*** die ***Klassen-Organisationsform*** gruppenweise setzen.
 
 Merkmale für Halbtagskinder können ebenfalls über einen Gruppenprozess gesetzt werden. ***Gruppenprozess*** ***Individualdaten ändern ➜ Individualdaten II.*** Sie können in der Rubrik ***Sonstiges*** das passende Merkmal setzen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Eintragung_der_Sch%C3%BCler_im_offenen_Ganztag_(Tutorial))

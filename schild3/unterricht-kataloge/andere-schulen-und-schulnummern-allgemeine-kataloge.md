@@ -29,7 +29,3 @@ Haben Schüler vor dem Besuch der Schulform *BK* oder *WBK* keine Schule besucht
 In der Statistik wird diese Herkunftsart mit dem Kürzel *XS* erfasst. Gleiches gilt unter Verwendung dieser Schulnummer für die Herkunft aus Wehr-, Zivil- oder Bundesfreiwilligendienst mit dem Statistikkürzel *WZ*.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Andere_Schulen_und_Schulnummern_(Allgemeine_Kataloge))

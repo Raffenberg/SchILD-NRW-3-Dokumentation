@@ -21,7 +21,3 @@ Sie können anschließend auf dem Reiter der Erzieher einen Klick mit der **rech
 [![Hinzufügen zu einer Personengruppe über das Kontextmenü](/bilder/schueler/zur-personengruppe-hinzufuegen.png)](/bilder/schueler/zur-personengruppe-hinzufuegen.png "Hinzufügen zu einer Personengruppe über das Kontextmenü")
 
 *Hinzufügen zu einer Personengruppe über das Kontextmenü*
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Erzieher_mit_Funktionen_(Tutorial))

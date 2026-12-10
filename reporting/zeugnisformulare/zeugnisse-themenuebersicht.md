@@ -57,7 +57,3 @@ Drucken Sie Zeugnisse passend zu den Jahrgängen
 - [Zeugnisse drucken und Schüler ausschulen](/zeugnisse/vorbereitung/zeugnisse-drucken-und-schueler-ausschulen-gruppenprozesse-noten-zeugnisvorbereitung "Zeugnisse drucken und Schüler ausschulen (Gruppenprozesse Noten, Zeugnisvorbereitung)")
 
 Zeugnisdruck und Statusänderung in einem Vorgang
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zeugnisse_Themen%C3%BCbersicht)

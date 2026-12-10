@@ -103,7 +103,3 @@ Nach dem Versand sollten Sie innerhalb der Arbeitszeiten von IT.NRW eine Eingang
 - der Maileingang bei IT.NRW wird erst am folgenden Werktag bearbeitet.
 - die Mail befindet sich noch im Postausgang der Mailsoftware.
 - die Statistik wurde an die falsche E-Mailadresse geschickt. Kontrollieren Sie bitte, ob Ihre E-Mail korrekt verschickt wurde und ob Sie die korrekten Datei angehängt haben.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fehleranalyse_zur_Statistik_(Tutorial))

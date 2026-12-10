@@ -18,7 +18,3 @@ Zu jeder Veröffentlichung finden Sie die Änderungen gegenüber den vorherigen 
 ## Frühere Versionsgeschichte
 
 Für SchILD-NRW 2 verweist die übernommene Dokumentation außerdem auf eine Versionsgeschichte vor November 2025. Der dazu überlieferte [Versionsgeschichte der Basisreportsammlung](/reporting/archiv/basisreportsammlung-versionsgeschichte) führt auf diese Seite. Ein davon getrenntes historisches Ziel ist im übernommenen Stand nicht angegeben.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Versionsgeschichte)

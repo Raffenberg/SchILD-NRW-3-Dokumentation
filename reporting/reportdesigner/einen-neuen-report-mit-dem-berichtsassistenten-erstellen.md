@@ -304,7 +304,3 @@ Das Hochkomma findet sich auf derselben Taste wie »#«.
 Das Ergebnis ist eine nach Klassen getrennte Liste mit Zeilennummerierung. Welche Klassen oder Gruppen verarbeitet werden, wird zuvor in SchILD-NRW 3 über den Container ausgewählt.
 
 Je nach Bedarf können weitere Anpassungen erfolgen (z. B. größere Zeilenhöhe).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Einen_neuen_Report_mit_dem_Berichtsassistenten_erstellen)

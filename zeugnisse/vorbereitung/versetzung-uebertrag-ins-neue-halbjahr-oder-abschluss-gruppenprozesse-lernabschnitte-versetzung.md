@@ -66,7 +66,3 @@ Versetzt zum Beispiel jede Abteilung gesondert, würden ihre Jahrgangsstufen ind
 Dann ist wie bei der generellen Versetzung zu konfigurieren, wie Fächer zu übernehmen sind.
 
 Ein Klick auf `Übernehmen` startet den Gruppenprozess und führt den Abschnittswechsel so aus, wie es den Versetzungsvermerken bei den Schülern entspricht und wie die Klassen in *Kataloge ➜ Klassen- und Versetzungstabelle* eingestellt wurden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Versetzung/%C3%9Cbertrag_ins_neue_Halbjahr_oder_Abschluss_(Gruppenprozesse_Lernabschnitte,_Versetzung))

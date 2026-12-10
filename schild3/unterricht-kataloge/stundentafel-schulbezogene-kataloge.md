@@ -45,7 +45,3 @@ Die Einrichtung der Stundentafeln legt noch keine Datensätze in den Leistungsda
 Erst mit dem Gruppenprozess Stundentafeln zuweisen werden diese bei den Schülern aktiviert. In aller Regel werden dann die fehlenden Angaben zum unterrichtenden Lehrer über den Gruppenprozess Klassenunterrichte bearbeiten vervollständigt.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Stundentafel_(Schulbezogene_Kataloge))

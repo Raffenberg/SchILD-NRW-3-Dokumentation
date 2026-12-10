@@ -209,7 +209,3 @@ Speichern Sie den Brieftext im Ordner *SchILD-Reports\Serienbriefe\RTF-Serienbri
 *MailMerge im Beispiel.*
 
 Der Serienbrief wird nun mit den über MailMerge geladenen Daten aus der Datenbank erzeugt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Einen_Serienbrieftext_erstellen_-_Schritt_f%C3%BCr_Schritt)

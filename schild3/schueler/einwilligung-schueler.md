@@ -39,7 +39,3 @@ Ebenso wie für die Einwilligungen kann auch für die von der Schule verwendeten
 *Bearbeitung der Einwilligung für Schülerinnen und Schüler per Gruppenprozess.*
 
 Für zuvor ausgewählte Klassen, Jahrgänge oder andere Gruppen können Sie die Angaben per Gruppenprozess setzen. Ändern Sie **Abgefragt** und **Zustimmung** getrennt; mit **keine Änderung** bleibt die jeweilige bestehende Angabe erhalten. Markieren Sie für eine gemeinsame Zustimmung nur Personen, für die tatsächlich der entsprechende Nachweis vorliegt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Einwilligung_(Sch%C3%BCler))

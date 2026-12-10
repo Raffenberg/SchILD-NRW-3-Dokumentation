@@ -15,7 +15,3 @@ title: "Benutzerfunktionen aufrufen"
 - **Benutzerverwaltung:** Legen Sie Benutzer an und ordnen Sie ihnen über **Benutzergruppen** die passenden Berechtigungen zu.
 - **Kennwort ändern**: Hiermit kann der *aktuelle Benutzer* das *eigene Kennwort* ändern.
 - **Aktuelle Datenbanknutzer anzeigen** zeigt alle *aktuell eingeloggten Benutzer* an und seit wann sie angemeldet sind.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Benutzer_(Verwaltung_Schule))

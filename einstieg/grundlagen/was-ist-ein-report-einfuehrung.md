@@ -37,7 +37,3 @@ Fertige Reports können Sie über die Webseite des [MSB für Schulverwaltungssof
 In dieser Dokumentation finden sich ausführliche Tutorials zur Verwendung, Veränderung und Erstellung von Reports.
 
 Die Abbildungen auf dieser Seite zeigen Beispiele für die unterschiedlichen Ausgaben des Reportbaukastens.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Was_ist_ein_Report%3F_(Einf%C3%BChrung))

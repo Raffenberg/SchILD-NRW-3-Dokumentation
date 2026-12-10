@@ -51,7 +51,3 @@ Ein Klick auf das "**-**" löscht ein fälschlich zugeordnetes Merkmal.
 *Anlegen von absolvierten Modulen per Gruppenprozess unter Gruppenprozesse: Allgemein ➜ KAoA.*
 
 Da häufig Klassen oder Jahrgangsstufen zusammen die Module von KAoA absolvieren, bietet es sich an, die Merkmale wie im Beispiel dargestellt per Gruppenprozess zuzuweisen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=KAoA_(Sch%C3%BCler))

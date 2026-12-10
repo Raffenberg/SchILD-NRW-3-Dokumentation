@@ -31,7 +31,3 @@ Beachten Sie den Unterschied von *Logineo NRW LMS* und *Logineo NRW*. Diese Ange
 :::
 
 Konsultieren Sie zum Import die Dokumentation von Logineo LMS.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Export_f%C3%BCr_Logineo_LMS_(CSV)_(Verwaltung_Export))

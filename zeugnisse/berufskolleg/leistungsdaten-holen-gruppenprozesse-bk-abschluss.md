@@ -58,7 +58,3 @@ Nehmen Sie die Warnung bezüglich der im Reiter *Schüler ➜ BK-Abschluss* übe
 Mit **Prüfungsnoten aus Teilleistungen holen** können Sie auch andere vorbereitete Noten, etwa **Vornoten**, in den Reiter **BK-Abschluss** übernehmen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Leistungsdaten_holen_(Gruppenprozesse_BK-Abschluss))

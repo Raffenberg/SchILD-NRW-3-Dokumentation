@@ -28,7 +28,3 @@ Einträge könne mit dem "**+**" und "**-**" erstellt und entfernt werden, weite
 Auch lässt sich die Sortierreihenfolge für die Anzeige im Dropdown-Menü über die schwarzen Pfeile links oder direkt über die Indizes unter *"Sortierung"* vorgeben.
 
 Ob ein Eintrag zwar im Katalog vorhanden, im Dropdown-Menü aber ausgeblendet wird, lässt sich wie in anderen Katalogen auch mit *"Sichtbar"* steuern.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Adress-Arten_(Allgemeine_Kataloge))

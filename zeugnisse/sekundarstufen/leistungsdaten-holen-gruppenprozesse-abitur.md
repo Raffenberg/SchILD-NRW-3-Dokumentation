@@ -36,7 +36,3 @@ Dort schon vorhandene Daten werden überschrieben.
 Wenn Sie später die Leistungsdaten einer einzelnen Person ändern, können Sie deren Abiturdaten auch einzeln aktualisieren. Öffnen Sie dazu **Abitur** und klicken Sie auf **Leistungsdaten holen**.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Leistungsdaten_holen_(Gruppenprozesse_Abitur))

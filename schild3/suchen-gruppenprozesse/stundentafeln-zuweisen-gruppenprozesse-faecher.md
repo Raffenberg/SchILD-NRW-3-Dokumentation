@@ -40,7 +40,3 @@ Mit **ausgewählte Fächer beim Schüler löschen** entfernen Sie die angehakten
 ## 3. Die Zuweisung übernehmen
 
 Die gewählten Fächer werden je nach Einstellung mit einem Mausklick auf `Übernehmen` bei den Schülern im aktuellen Halbjahr eingetragen oder entfernt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Stundentafeln_zuweisen_(Gruppenprozesse_F%C3%A4cher))

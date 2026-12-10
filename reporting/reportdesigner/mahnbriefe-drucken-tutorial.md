@@ -115,7 +115,3 @@ Im zweiten Halbjahr unterscheidet der Serienbrief anhand des Mahndatums:
 - Ist das Mahndatum leer oder wurde das Fach erst im zweiten Halbjahr gemahnt, wird das Fach im Brief einzeln aufgeführt.
 
 Anhand der Schulform, des Jahrgangs, der Prüfung auf Wiederholer und Verweildauer überprüft der Serienbrief zudem wiederum, ob ein Hinweis auf gefährdete Versetzung, gefährdeten Abschluss oder Schulformwechsel gegeben werden muss.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Mahnbriefe_drucken_(Tutorial))

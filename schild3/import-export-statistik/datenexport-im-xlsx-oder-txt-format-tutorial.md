@@ -155,7 +155,3 @@ Ist der Serienbrief zufriedenstellend erstellt worden, klicken Sie auf **Fertig 
 Bei der Erstellung kann in Word angewählt werden, ob die Briefe direkt gedruckt, erst in Word geöffnet oder per E-Mail verschickt werden sollen. Weiterhin lässt sich der Bereich anwählen, in dem die Briefe generiert werden sollen, also *"Alle", "Den aktuellen Datensatz"* oder einen *"Bereich von... bis..."*.
 
 Beim Text- und Excel-Export stehen auch Angaben zur **Klassenleitung und stellvertretenden Klassenleitung** zur Verfügung. Kontrollieren Sie vor der Ausgabe Schülerauswahl, Abschnitt und gewählte Felder.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Datenexport_im_xlsx-_oder_txt-Format_(Tutorial))

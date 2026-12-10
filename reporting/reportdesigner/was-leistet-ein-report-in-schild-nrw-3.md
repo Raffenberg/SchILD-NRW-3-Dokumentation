@@ -125,7 +125,3 @@ Auf der zweiten Seite erscheinen die im **aktuellen Halbjahr** erfassten Bemerku
 Ein häufiges Fehlerbild: Das Entlassdatum erscheint als „30. Dezember 1899“. Dieses Datum bedeutet, dass für den aktuellen Abschnitt kein gültiges Datum gesetzt ist. Reports geben grundsätzlich das aus, was in der Datenbank hinterlegt ist.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Was_leistet_ein_Report_in_SchILD-NRW_3%3F)

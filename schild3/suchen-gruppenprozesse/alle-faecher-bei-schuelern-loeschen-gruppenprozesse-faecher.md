@@ -23,7 +23,3 @@ Ein Neuaufbau kann bei einer fehlerhaften Unterrichtszuweisung **vor der Erfassu
 Denkbar wäre dieser Prozess für Schüler, denen schon Unterricht zugewiesen wurde und die nun nachträglich in eine andere Lerngruppe oder einen anderen Jahrgang wechseln.
 
 Damit in der neuen Klasse der korrekte Unterricht eingetragen werden kann, könnte eine leere Fächerübersicht sinnvoll sein.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Alle_F%C3%A4cher_bei_Sch%C3%BClern_l%C3%B6schen_(Gruppenprozesse_F%C3%A4cher))

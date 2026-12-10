@@ -75,7 +75,3 @@ Legen Sie sich im Reportverzeichnis einen Ordner wie „Standard“ an und kopie
 - [Reports über den Schnellzugriff aufrufen](/reporting/reportverwaltung/reports-ueber-den-schnellzugriff-aufrufen)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Herunterladen_und_aktualisieren)

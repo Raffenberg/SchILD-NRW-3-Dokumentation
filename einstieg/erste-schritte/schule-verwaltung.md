@@ -18,7 +18,3 @@ Die Unterpunkte von *Schule* sind
 - Unter **Allgemeine Angaben** können die Grundeinstellungen zur Schule, wie die Anschrift und Einstellungen zur Gliederung oder andere organisatorische Angaben gemacht werden.
 - Über **Weitere Angaben** können Angaben zu Teilstandorten oder besondere Merkmale der Schule erfasst werden.
 - **Halbjahreswechsel** ruft ein Fenster auf, mit dem der Übertrag in einen neuen Abschnitt vorgenommen werden kann.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schule_(Verwaltung))

@@ -28,7 +28,3 @@ Procedure ReportBeforePrint;
 z.B. in einem Zeugnis: Fächer ohne Noten erscheinen nicht auf dem Zeugnis. Damit Übersichten etc. funktionieren, sollte diese Option in ReportAfterPrint wieder zurückgesetzt werden
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=NurFaecherMitNoten)

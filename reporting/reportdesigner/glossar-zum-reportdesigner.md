@@ -135,7 +135,3 @@ Eigenschaft, die ein Element an die Höhe seines Inhalts anpasst.
 ### Seitenwechsel
 
 Erzeugt eine neue Seite, z. B. bei Gruppen oder Datensatzwechseln.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Glossar_zum_Reportdesigner)

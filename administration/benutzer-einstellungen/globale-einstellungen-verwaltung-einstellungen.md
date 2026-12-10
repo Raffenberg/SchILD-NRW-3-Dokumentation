@@ -90,7 +90,3 @@ Hier lassen sich Regeln für von Nutzern vergebene Kennwörter festlegen. Achten
 
 - **Minimale Länge** gibt die minimale Länge des Passworts in Zeichen an.
 - **Komplexität** gibt an, aus was für Zeichentypen das Passwort bestehen muss. Komplexität "2" bedeutet, dass Groß- und Kleinbuchstaben enthalten sein müssen, Komplexität "4" bedeutet, dass Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen angegeben sein müssen. Wird ein Passwort vergeben, das der Komplexität nicht entspricht, wird bei der Passwortänderung ein Fehler ausgegeben.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Globale_Einstellungen_(Verwaltung_Einstellungen))

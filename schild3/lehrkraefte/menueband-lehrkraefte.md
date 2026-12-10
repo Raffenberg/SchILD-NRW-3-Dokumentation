@@ -46,7 +46,3 @@ Die angezeigten Spalten lassen sich über das Kontextmenü der Lehrkräftetabell
 *Das Menüband im Bereich Lehrkräfte.*
 
 ::::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Men%C3%BCband_(Lehrkr%C3%A4fte))

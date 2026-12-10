@@ -43,7 +43,3 @@ Führen Sie im Anschluss den Halbjahreswechsel über *Verwaltung* ➜ `Halbjahre
 :::
 
 Hierzu lassen sich die allgemeinen Tutorials hinzuziehen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Halbjahreswechsel_am_BK_(Tutorial))

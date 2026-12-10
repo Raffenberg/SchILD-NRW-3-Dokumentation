@@ -50,7 +50,3 @@ Mit **Schüler zeigen** rufen Sie die dem ausgewählten Betrieb zugeordneten Sch
 Unterhalb der Betriebsangaben verwalten Sie die **Ansprechpartner**. Legen Sie mit **+** einen Eintrag an und bestätigen Sie die Eingaben mit dem Haken. Die Tabelle enthält unter anderem **Name**, **Vorname**, **Anrede**, **Titel** und **Abteilung**. Ergänzen Sie die Kontaktdaten der jeweiligen Person.
 
 Die erfassten Ansprechpartner stehen bei der [Zuordnung eines Betriebs zu einer Schülerin oder einem Schüler](/schild3/schueler/betriebe-schueler) zur Auswahl bereit. Beschäftigungsdaten wie Vertragsbeginn und Vertragsende erfassen Sie dort für die jeweilige Person.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Allgemeine_Adressen_(Allgemeine_Kataloge))

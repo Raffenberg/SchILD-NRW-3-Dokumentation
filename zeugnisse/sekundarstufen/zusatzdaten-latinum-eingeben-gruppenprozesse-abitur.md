@@ -27,7 +27,3 @@ Diese Auswahl nach dem Unterrichtsfach prüft nicht, ob die rechtlichen Erwerbsv
 Wählen Sie nun die Checkboxen entsprechend der aktuell gültigen Vorgaben zur Erlangen der Sprachqualifikation an und klicken Sie dann auf `In Datenbank übernehmen`.
 
 Ein Klick auf `Abbrechen` beendet die Operation, ohne Daten zu verändern.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zusatzdaten_(Latinum...)_eingeben_(Gruppenprozesse_Abitur))

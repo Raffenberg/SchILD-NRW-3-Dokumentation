@@ -26,7 +26,3 @@ Der Report ermittelt mögliche Konsequenzen abhängig von Schulform und Jahrgang
 Folgen Sie der Anleitung [Mahnbriefe drucken](/reporting/reportdesigner/mahnbriefe-drucken-tutorial). Sie beschreibt Mahnhäkchen, Mahndatum, Filter und die Unterschiede zwischen den beiden Schulhalbjahren.
 
 Die allgemeine Verwendung von Briefvorlagen erläutert [Serienbriefe einrichten und drucken](/reporting/serienbriefe/basisreportsammlung-serienbriefe).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Serienbrief_Mahnung_gef%C3%A4hrdete_Versetzung)

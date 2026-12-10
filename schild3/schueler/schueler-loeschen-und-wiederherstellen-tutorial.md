@@ -101,7 +101,3 @@ Der Schüler ist nun wiederhergestellt.
 Der Schülercontainer filtert aber noch immer auf den Papierkorb.
 
 Klicken Sie auf das rote Filtersymbol, um die Standardeinstellung des Filters im Schülercontainer wiederherzustellen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sch%C3%BCler_l%C3%B6schen_und_wiederherstellen_(Tutorial))

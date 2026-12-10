@@ -110,7 +110,3 @@ Anstelle dass bei jedem einzelnen Schüler der **Status** verändert werden muss
 ### Klasse per Gruppenprozess zuweisen
 
 <iframe data-extension="youtube" width="560" height="315" src="//www.youtube-nocookie.com/embed/BLH3x_G72JU?" frameborder="0" allowfullscreen="" v-pre=""></iframe>
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Einf%C3%BChrung_in_die_Gruppenprozesse_(Einf%C3%BChrung_in_SchILD-NRW))

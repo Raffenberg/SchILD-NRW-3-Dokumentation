@@ -45,7 +45,3 @@ Manche Tabellenkalkulationsprogramme haben beim Import von CSV-Dateien die Eigen
 Eine nachträgliche Korrektur solcher automatischen Umdeutungen ist mitunter nicht mehr zuverlässig möglich.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Im-_und_Export_(Verwaltung))

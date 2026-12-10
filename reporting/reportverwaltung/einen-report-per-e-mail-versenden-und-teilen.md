@@ -30,7 +30,3 @@ Sie können eine Reportausgabe als E-Mail-Anhang vorbereiten. Dabei lassen sich 
 Der im Dialog vorbelegte Text wird unter **Verwaltung → Einstellungen → Interne Texte** festgelegt. Weitere Angaben finden Sie unter [Interne Texte](/reporting/reportdesigner/interne-texte-verwaltung-einstellungen).
 
 Wenn Sie schülerindividuelle Reportausgaben gesammelt versenden möchten, verwenden Sie die Anleitung [Serien-E-Mail-Versand](/reporting/reportdesigner/serien-e-mail-versand).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Einen_Report_per_E-Mail_versenden_und_teilen)

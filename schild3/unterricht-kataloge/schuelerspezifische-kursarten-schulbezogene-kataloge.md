@@ -35,7 +35,3 @@ Bitte informieren Sie sich über das Schlüsselverzeichnis von IT.NRW zu den an 
 Die Kursarten können nach ihrem *internen Kürzel*, ihrer *Bezeichnung* oder *benutzerdefiniert* sortiert werden. Bei letzter Wahl ist wie üblich über die roten Pfeile links oder die Indizes rechts die Sortierreihenfolge festlegbar.
 
 Benötigte Einträge werden über **+** aus den angebotenen Kursarten aufgenommen und mit **-** entfernt. Dabei werden keine neuen amtlichen Statistikschlüssel erfunden. Unter *"Sichtbar*" wird gesteuert, ob die Einträge im Katalog zwar vorhanden sind, aber in der Dropdown-Menü-Auswahl nicht angezeigt werden sollen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sch%C3%BClerspezifische_Kursarten_(Schulbezogene_Kataloge))
