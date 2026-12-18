@@ -76,7 +76,7 @@ Sofern Sie einen Wechsel von SchILD-NRW 2 nach SchILD-NRW 3 mit SVWS-Server durc
 4.  **Datensätze reduzieren:** Rufen Sie den Menüpunkt *Extras ➜ Löschfristen prüfen* auf. Löschen Sie alle Daten gemäß VO-DV I und VO-DV II um die Vorgaben einzuhalten und die Datenmenge zu reduzieren.
 5.  **Datenbank automatisch prüfen:** Rufen Sie den Menüpunkt *Extras ➜ Automatische Prozesse ausführen* auf. Die Datenbank wird in der Folge auf grundlegende Konsistenzen überprüft. Fehlende Konsistenzen werden angelegt.
 6.  **Datenbank komprimieren und reparieren:** Rufen Sie den Menüpunkt *Datei ➜ Datenbank komprimieren und reparieren* auf. Dieser Prozess entfernt unnötigen Ballast, der sich bei der Arbeit mit der Datenbank angesammelt hat.
-7.  **Optional - Migrationstool verwenden:** Die Migration in eine neue SchILD-NRW 2 Access-Datenbank kann hertnäckige Probleme beheben.
+7.  **Optional - Migrationstool verwenden:** Die Migration in eine neue SchILD-NRW 2 Access-Datenbank kann hartnäckige Probleme beheben.
 
 ## Was sollte nach der Installation vorhanden sein?
 
