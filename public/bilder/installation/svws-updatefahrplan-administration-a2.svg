@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1683.78" height="1190.55" viewBox="0 0 1683.78 1190.55" role="img"><title>SVWS-System aktualisieren</title><rect x="0" y="0" width="1683.78" height="1190.55" rx="0" fill="#F2F6F8"/>
+<rect x="0" y="0" width="1683.78" height="174" rx="0" fill="#12283D"/>
+<rect x="0" y="0" width="14" height="174" rx="0" fill="#007D82"/>
+<text x="47" y="41.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#7DE1DD" text-anchor="start">TECHNISCHER UPDATEFAHRPLAN  /  ADMINISTRATION</text>
+<text x="47" y="100.52" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" fill="#FFFFFF" text-anchor="start">SVWS-System aktualisieren</text>
+<text x="49" y="142.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#D2E4ED" text-anchor="start">SVWS-Server · passende SchILD-NRW 3-Version · SVWS-Tools  |  Windows</text>
+<rect x="43" y="190" width="507.9266666666667" height="421" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="43" y="190" width="507.9266666666667" height="57" rx="11" fill="#007D82"/>
+<rect x="43" y="223" width="507.9266666666667" height="24" rx="0" fill="#007D82"/>
+<rect x="53" y="200" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="72" y="223.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#007D82" text-anchor="middle">1</text>
+<text x="99" y="226.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">Update planen</text>
+<text x="58" y="270.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">1</text>
+<text x="94" y="272.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Wartungsfenster abstimmen</text>
+<text x="94" y="295.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Schule informieren; offene Notendateien und laufende</text>
+<text x="94" y="315.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Prozesse abschließen.</text>
+<text x="58" y="340.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">2</text>
+<text x="94" y="342.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Zielversionen abgleichen</text>
+<text x="94" y="365.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Release-Hinweise lesen: SVWS-Server, passende</text>
+<text x="94" y="385.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">SchILD-Version und kompatible SVWS-Tools</text>
+<text x="94" y="406.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">festlegen.</text>
+<text x="58" y="430.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">3</text>
+<text x="94" y="433.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Pakete herunterladen</text>
+<text x="94" y="455.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Windows-Installer, SchILD-3-ZIP bzw. Installer und</text>
+<text x="94" y="476.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">svws-tools-x.x.x.zip aus den offiziellen Releases.</text>
+<text x="58" y="500.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">4</text>
+<text x="94" y="503.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Rückfallplan festlegen</text>
+<text x="94" y="525.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Bei mehreren Servern zunächst Testinstanz.</text>
+<text x="94" y="546.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Windows-Updates separat planen.</text>
+<rect x="55" y="570" width="483.9266666666667" height="30" rx="6" fill="#FFF1DF"/>
+<text x="65" y="588.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A65813" text-anchor="start">PRÜFPUNKT: Versionen passen zusammen?</text>
+<rect x="587.9266666666667" y="190" width="507.9266666666667" height="421" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="587.9266666666667" y="190" width="507.9266666666667" height="57" rx="11" fill="#007D82"/>
+<rect x="587.9266666666667" y="223" width="507.9266666666667" height="24" rx="0" fill="#007D82"/>
+<rect x="597.9266666666667" y="200" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="616.93" y="223.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#007D82" text-anchor="middle">2</text>
+<text x="643.93" y="226.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">Sichern &amp; Zugriffe stoppen</text>
+<text x="602.93" y="270.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">5</text>
+<text x="638.93" y="272.04" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">Alle Anwendungen schließen</text>
+<text x="638.93" y="293.31" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">SchILD 3 überall schließen, Web-Nutzer abmelden,</text>
+<text x="638.93" y="312.76" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Zugriffe sperren und Schnittstellen pausieren.</text>
+<text x="602.93" y="336.53" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">6</text>
+<text x="638.93" y="338.29" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">Datenbanksicherung erstellen</text>
+<text x="638.93" y="359.56" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Alle betroffenen MariaDB-Schemata bei laufender DB</text>
+<text x="638.93" y="379.01" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">sichern. Dump prüfen und geschützt extern ablegen.</text>
+<text x="638.93" y="398.46" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Optional SQLite-Export im Admin-Client.</text>
+<text x="602.93" y="422.23" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">7</text>
+<text x="638.93" y="423.99" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">Konfiguration und Dateien sichern</text>
+<text x="638.93" y="445.26" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">svwsconfig.json, Keystore/Zertifikate,</text>
+<text x="638.93" y="464.71" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">SchILD-Programmordner inkl. CON/Admin.ini,</text>
+<text x="638.93" y="484.16" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Arbeitsverzeichnis und Tools.</text>
+<text x="602.93" y="507.93" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">8</text>
+<text x="638.93" y="509.69" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">Bei VM: Snapshot erstellen</text>
+<text x="638.93" y="530.96" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">SVWS- und MariaDB-Dienste anhalten; konsistenten</text>
+<text x="638.93" y="550.41" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">VM-Snapshot erstellen.</text>
+<rect x="599.9266666666667" y="570" width="483.9266666666667" height="30" rx="6" fill="#FFF1DF"/>
+<text x="609.93" y="588.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A65813" text-anchor="start">PRÜFPUNKT: Rücksicherung ist möglich?</text>
+<rect x="1132.8533333333335" y="190" width="507.9266666666667" height="421" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="1132.8533333333335" y="190" width="507.9266666666667" height="57" rx="11" fill="#007D82"/>
+<rect x="1132.8533333333335" y="223" width="507.9266666666667" height="24" rx="0" fill="#007D82"/>
+<rect x="1142.8533333333335" y="200" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="1161.85" y="223.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#007D82" text-anchor="middle">3</text>
+<text x="1188.85" y="226.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">SVWS-Server aktualisieren</text>
+<text x="1147.85" y="270.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">9</text>
+<text x="1183.85" y="272.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Windows-Installer ausführen</text>
+<text x="1183.85" y="295.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">win64-installer-x.y.z.exe als Administrator starten;</text>
+<text x="1183.85" y="315.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">bestehendes Installationsziel verwenden.</text>
+<text x="1147.85" y="340.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="1183.85" y="342.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Nur geplante Komponenten aktualisieren</text>
+<text x="1183.85" y="365.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">SVWS-Server inkl. passendem JDK; angebotenes</text>
+<text x="1183.85" y="385.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">MariaDB-Update gemäß Freigabe und Planung.</text>
+<text x="1147.85" y="410.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="1183.85" y="412.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Kein neues Schema / keine</text>
+<text x="1183.85" y="435.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">SchILD-2-Migration</text>
+<text x="1183.85" y="458.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Optionen zum Neuanlegen eines Schemas und zur</text>
+<text x="1183.85" y="478.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">SchILD-2-Migration deaktiviert lassen.</text>
+<text x="1147.85" y="503.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">10</text>
+<text x="1183.85" y="505.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Dienste und Admin-Client prüfen</text>
+<text x="1183.85" y="528.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">MariaDB und SVWS-Dienst laufen; Startlog prüfen, im</text>
+<text x="1183.85" y="548.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Admin-Client Revisionen aller Schemata kontrollieren.</text>
+<rect x="1144.8533333333335" y="570" width="483.9266666666667" height="30" rx="6" fill="#FFF1DF"/>
+<text x="1154.85" y="588.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A65813" text-anchor="start">PRÜFPUNKT: Server und Schemata fehlerfrei?</text>
+<rect x="1132.8533333333335" y="642" width="507.9266666666667" height="421" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="1132.8533333333335" y="642" width="507.9266666666667" height="57" rx="11" fill="#007D82"/>
+<rect x="1132.8533333333335" y="675" width="507.9266666666667" height="24" rx="0" fill="#007D82"/>
+<rect x="1142.8533333333335" y="652" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="1161.85" y="675.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#007D82" text-anchor="middle">4</text>
+<text x="1188.85" y="678.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">SchILD-NRW 3 aktualisieren</text>
+<text x="1147.85" y="722.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">11</text>
+<text x="1183.85" y="724.04" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">Passendes Update bereitstellen</text>
+<text x="1183.85" y="745.31" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">SchILD-3-ZIP ins bestehende Programmverzeichnis</text>
+<text x="1183.85" y="764.76" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">entpacken und Programmdateien ersetzen bzw. Installer</text>
+<text x="1183.85" y="784.21" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">verwenden.</text>
+<text x="1147.85" y="807.98" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">12</text>
+<text x="1183.85" y="809.74" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">Konfiguration erhalten</text>
+<text x="1183.85" y="831.01" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">CON-Dateien, Admin.ini und eigene Einstellungen</text>
+<text x="1183.85" y="850.46" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">kontrollieren; Arbeitsverzeichnis mit Reports und</text>
+<text x="1183.85" y="869.91" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Dokumenten nicht überschreiben.</text>
+<text x="1147.85" y="893.68" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">13</text>
+<text x="1183.85" y="895.44" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">Arbeitsplätze aktualisieren</text>
+<text x="1183.85" y="916.71" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Bei zentraler Freigabe Programm dort aktualisieren; bei</text>
+<text x="1183.85" y="936.16" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">lokalen Installationen alle Clients umstellen.</text>
+<text x="1147.85" y="959.93" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="1183.85" y="961.69" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">SchILD 3 starten</text>
+<text x="1183.85" y="982.96" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Anmeldung, korrekte Version und Verbindung zum</text>
+<text x="1183.85" y="1002.41" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">SVWS-Server testen.</text>
+<rect x="1144.8533333333335" y="1022" width="483.9266666666667" height="30" rx="6" fill="#FFF1DF"/>
+<text x="1154.85" y="1040.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A65813" text-anchor="start">PRÜFPUNKT: Passende SchILD-Version aktiv?</text>
+<rect x="587.9266666666667" y="642" width="507.9266666666667" height="421" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="587.9266666666667" y="642" width="507.9266666666667" height="57" rx="11" fill="#007D82"/>
+<rect x="587.9266666666667" y="675" width="507.9266666666667" height="24" rx="0" fill="#007D82"/>
+<rect x="597.9266666666667" y="652" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="616.93" y="675.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#007D82" text-anchor="middle">5</text>
+<text x="643.93" y="678.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">SVWS-Tools aktualisieren</text>
+<text x="602.93" y="722.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">14</text>
+<text x="638.93" y="724.55" font-family="Arial, Helvetica, sans-serif" font-size="19.7" font-weight="700" fill="#142D43" text-anchor="start">Neues ZIP-Paket entpacken</text>
+<text x="638.93" y="746.52" font-family="Arial, Helvetica, sans-serif" font-size="17.7" font-weight="400" fill="#142D43" text-anchor="start">Bisherigen tools-Ordner sichern. Alte Paketdateien</text>
+<text x="638.93" y="766.67" font-family="Arial, Helvetica, sans-serif" font-size="17.7" font-weight="400" fill="#142D43" text-anchor="start">durch neues Tool-Paket ersetzen; keine eigenen</text>
+<text x="638.93" y="786.82" font-family="Arial, Helvetica, sans-serif" font-size="17.7" font-weight="400" fill="#142D43" text-anchor="start">Dateien löschen.</text>
+<text x="602.93" y="811.18" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">15</text>
+<text x="638.93" y="813.45" font-family="Arial, Helvetica, sans-serif" font-size="19.7" font-weight="700" fill="#142D43" text-anchor="start">AppsPath kontrollieren</text>
+<text x="638.93" y="835.42" font-family="Arial, Helvetica, sans-serif" font-size="17.7" font-weight="400" fill="#142D43" text-anchor="start">In ProgramData/SVWS-Server/res/svwsconfig.json</text>
+<text x="638.93" y="855.57" font-family="Arial, Helvetica, sans-serif" font-size="17.7" font-weight="400" fill="#142D43" text-anchor="start">muss AppsPath weiter auf den tools-Ordner des</text>
+<text x="638.93" y="875.72" font-family="Arial, Helvetica, sans-serif" font-size="17.7" font-weight="400" fill="#142D43" text-anchor="start">SVWS-Arbeitsverzeichnisses zeigen.</text>
+<text x="602.93" y="900.08" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">16</text>
+<text x="638.93" y="902.35" font-family="Arial, Helvetica, sans-serif" font-size="19.7" font-weight="700" fill="#142D43" text-anchor="start">SVWS-Dienst neu starten</text>
+<text x="638.93" y="924.32" font-family="Arial, Helvetica, sans-serif" font-size="17.7" font-weight="400" fill="#142D43" text-anchor="start">Im Taskmanager unter Dienste: svws_server_service.</text>
+<text x="602.93" y="948.68" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="638.93" y="950.95" font-family="Arial, Helvetica, sans-serif" font-size="19.7" font-weight="700" fill="#142D43" text-anchor="start">Startseite testen</text>
+<text x="638.93" y="972.92" font-family="Arial, Helvetica, sans-serif" font-size="17.7" font-weight="400" fill="#142D43" text-anchor="start">https://servername/app/start öffnen; bei Bedarf</text>
+<text x="638.93" y="993.07" font-family="Arial, Helvetica, sans-serif" font-size="17.7" font-weight="400" fill="#142D43" text-anchor="start">Browser-Cache aktualisieren. Installierte Tools starten.</text>
+<rect x="599.9266666666667" y="1022" width="483.9266666666667" height="30" rx="6" fill="#FFF1DF"/>
+<text x="609.93" y="1040.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A65813" text-anchor="start">PRÜFPUNKT: Tools sind aktuell und erreichbar?</text>
+<rect x="43" y="642" width="507.9266666666667" height="421" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="43" y="642" width="507.9266666666667" height="57" rx="11" fill="#246D4F"/>
+<rect x="43" y="675" width="507.9266666666667" height="24" rx="0" fill="#246D4F"/>
+<rect x="53" y="652" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="72" y="675.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#246D4F" text-anchor="middle">6</text>
+<text x="99" y="678.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">Abnehmen &amp; freigeben</text>
+<text x="58" y="722.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#246D4F" text-anchor="start">17</text>
+<text x="94" y="724.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Systemtest durchführen</text>
+<text x="94" y="747.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">HTTPS und Anmeldung an SVWS-Client und SchILD</text>
+<text x="94" y="767.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">3 prüfen; Schülerdaten, typische Prozesse, Reports</text>
+<text x="94" y="788.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">und Dokumentenverwaltung testen.</text>
+<text x="58" y="812.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#246D4F" text-anchor="start">18</text>
+<text x="94" y="815.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Anbindungen und Backup prüfen</text>
+<text x="94" y="837.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">WeNoM und weitere Schnittstellen (falls genutzt);</text>
+<text x="94" y="858.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">nächtliche Sicherungsaufgabe kontrollieren.</text>
+<text x="58" y="882.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#246D4F" text-anchor="start">19</text>
+<text x="94" y="885.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Produktivbetrieb freigeben</text>
+<text x="94" y="907.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Versionen und Ergebnis dokumentieren, Schule</text>
+<text x="94" y="928.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">informieren, Zugriffe und Schnittstellen freigeben.</text>
+<text x="58" y="952.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#246D4F" text-anchor="start"></text>
+<text x="94" y="955.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Nachkontrolle</text>
+<text x="94" y="977.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">VM-Snapshot nach stabiler Betriebsphase entfernen;</text>
+<text x="94" y="998.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Sicherungen aufbewahren.</text>
+<rect x="55" y="1022" width="483.9266666666667" height="30" rx="6" fill="#E7F5F3"/>
+<text x="65" y="1040.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#246D4F" text-anchor="start">BETRIEBSBEREIT: Freigabe nach erfolgreichem Test.</text>
+<path d="M554.9266666666667 400.5L582.9266666666667 400.5" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M582.9266666666667 400.5L569.9845606089453 408.08300011807273" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M582.9266666666667 400.5L569.9845606089453 392.91699988192727" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1099.8533333333335 400.5L1127.8533333333335 400.5" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1127.8533333333335 400.5L1114.911227275612 408.08300011807273" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1127.8533333333335 400.5L1114.911227275612 392.91699988192727" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1386.8166666666668 614L1386.8166666666668 638" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1386.8166666666668 638L1379.233666548594 625.0578939422786" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1386.8166666666668 638L1394.3996667847396 625.0578939422786" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1128.8533333333335 852.5L1100.8533333333335 852.5" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1100.8533333333335 852.5L1113.795439391055 844.9169998819273" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1100.8533333333335 852.5L1113.795439391055 860.0830001180727" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M583.9266666666667 852.5L555.9266666666667 852.5" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M555.9266666666667 852.5L568.8687727243881 844.9169998819273" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M555.9266666666667 852.5L568.8687727243881 860.0830001180727" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<rect x="43" y="1077" width="1597.78" height="64" rx="9" fill="#12283D"/>
+<text x="61" y="1106.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#7DE1DD" text-anchor="start">FEHLER?</text>
+<text x="185" y="1105.96" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#FFFFFF" text-anchor="start">Nicht freigeben. Logs sichern, Ursache eingrenzen und erneut testen. Bei Rückfall Server, DB und Clients gemeinsam zurücksetzen.</text>
+<text x="185" y="1128.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#D2DDE7" text-anchor="start">Keine alte Programmversion gegen eine bereits aktualisierte DB betreiben. Rückfall vor der Freigabe durchführen; nachträgliche Änderungen könnten sonst verloren gehen.</text>
+<text x="43" y="1161.76" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#486274" text-anchor="start">RELEASES:</text>
+<text x="126" y="1161.76" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1D5C97" text-anchor="start">SVWS-Server</text>
+<text x="247.66" y="1161.76" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1D5C97" text-anchor="start">SchILD-NRW 3</text>
+<text x="378.51" y="1161.76" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1D5C97" text-anchor="start">SVWS-Tools</text>
+<text x="492.64" y="1161.76" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#486274" text-anchor="start">| DOKUMENTATION:</text>
+<text x="647.64" y="1161.76" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1D5C97" text-anchor="start">Update-Dokumentation</text>
+<text x="830.38" y="1161.76" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1D5C97" text-anchor="start">SchILD-Update</text>
+<text x="961.26" y="1161.76" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1D5C97" text-anchor="start">Tools-Dokumentation</text>
+<text x="43" y="1181.92" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#486274" text-anchor="start">Releases: github.com/SVWS-NRW · Anleitungen: doku.svws-nrw.de und schild3.svws-nrw.de</text></svg>

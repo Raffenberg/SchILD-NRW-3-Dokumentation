@@ -4,9 +4,11 @@ Richten Sie zunächst SchILD-NRW 3 ein und stellen Sie anschließend die benöti
 
 ## Installation von SchILD-NRW 3
 
-SchILD-NRW 3 benötigt den SVWS-Server. Installieren Sie deshalb zuerst den Server und anschließend das Windows-Programm. Die Anleitung beschreibt die Einrichtung am Einzelplatz oder im Netzwerk sowie die Verbindung zur Datenbank.
+SchILD-NRW 3 benötigt den SVWS-Server. Installieren Sie deshalb zuerst den Server und anschließend das Windows-Programm. Wählen Sie passend zur Infrastruktur eine Einzelplatz- oder Server-Client-Installation.
 
-[Zur Anleitung: SVWS-Server und SchILD-NRW 3 installieren](/administration/installation/installation-svws-server-und-schild-nrw-3)
+- [Installation und Betrieb im Überblick](/administration/installation)
+- [Einzelplatzinstallation](/administration/installation/einzelplatzinstallation)
+- [Windows-Server und Clients](/administration/installation/installation-svws-server-und-schild-nrw-3)
 
 ## Installation der Basisreportsammlung
 

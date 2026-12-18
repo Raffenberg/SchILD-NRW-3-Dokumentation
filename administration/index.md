@@ -4,7 +4,7 @@ Richten Sie Programme, Schuldaten und Benutzerrechte ein. Verwalten Sie Datenban
 
 ## Die passende Aufgabe wählen
 
-- [Installation und Betrieb vorbereiten](/administration/installation)
+- [Installation und Betrieb](/administration/installation)
 - [Schuldaten und schulische Organisation einrichten](/administration/schuldaten)
 - [Benutzer, Berechtigungen und Einstellungen verwalten](/administration/benutzer-einstellungen)
 - [Datenbanken verbinden, sichern und wiederherstellen](/administration/datenbanken)

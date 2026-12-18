@@ -1,0 +1,245 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1683.78 1190.55] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 21265 >>
+stream
+0.95 0.96 0.97 rg  0 0 1683.78 1190.55 re f
+0.07 0.16 0.24 rg  0 1016.55 1683.78 174 re f
+0 0.49 0.51 rg  0 1016.55 14 174 re f
+BT /F2 20 Tf 0.49 0.88 0.87 rg 1 0 0 1 47 1148.75 Tm (TECHNISCHER UPDATEFAHRPLAN  /  ADMINISTRATION) Tj ET
+BT /F2 53 Tf 1 1 1 rg 1 0 0 1 47 1090.03 Tm (SVWS-System aktualisieren) Tj ET
+BT /F1 23 Tf 0.82 0.89 0.93 rg 1 0 0 1 49 1048.23 Tm (SVWS-Server \267 passende SchILD-NRW 3-Version \267 SVWS-Tools  |  Windows) Tj ET
+1 1 1 rg 0.8 0.86 0.89 RG 1.5 w 55 579.55 m 538.93 579.55 l 545.55 579.55 550.93 584.92 550.93 591.55 c 550.93 988.55 l 550.93 995.18 545.55 1000.55 538.93 1000.55 c 55 1000.55 l 48.37 1000.55 43 995.18 43 988.55 c 43 591.55 l 43 584.92 48.37 579.55 55 579.55 c h B
+0 0.49 0.51 rg  54 943.55 m 539.93 943.55 l 546 943.55 550.93 948.47 550.93 954.55 c 550.93 989.55 l 550.93 995.63 546 1000.55 539.93 1000.55 c 54 1000.55 l 47.92 1000.55 43 995.63 43 989.55 c 43 954.55 l 43 948.47 47.92 943.55 54 943.55 c h f
+0 0.49 0.51 rg  43 943.55 507.93 24 re f
+1 1 1 rg  72 952.55 m 72 952.55 l 82.49 952.55 91 961.06 91 971.55 c 91 971.55 l 91 982.04 82.49 990.55 72 990.55 c 72 990.55 l 61.51 990.55 53 982.04 53 971.55 c 53 971.55 l 53 961.06 61.51 952.55 72 952.55 c h f
+BT /F2 20 Tf 0 0.49 0.51 rg 1 0 0 1 66.02 966.75 Tm (1) Tj ET
+BT /F2 27 Tf 1 1 1 rg 1 0 0 1 99 963.87 Tm (Update planen) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 58 920.27 Tm (1) Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 917.75 Tm (Wartungsfenster abstimmen) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 895.43 Tm (Schule informieren; offene Notendateien und laufende) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 874.93 Tm (Prozesse abschlie\337en.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 58 850.27 Tm (2) Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 847.75 Tm (Zielversionen abgleichen) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 825.43 Tm (Release-Hinweise lesen: SVWS-Server, passende) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 804.93 Tm (SchILD-Version und kompatible SVWS-Tools) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 784.43 Tm (festlegen.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 58 759.77 Tm (3) Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 757.25 Tm (Pakete herunterladen) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 734.93 Tm (Windows-Installer, SchILD-3-ZIP bzw. Installer und) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 714.43 Tm (svws-tools-x.x.x.zip aus den offiziellen Releases.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 58 689.77 Tm (4) Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 687.25 Tm (R\374ckfallplan festlegen) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 664.93 Tm (Bei mehreren Servern zun\344chst Testinstanz.) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 644.43 Tm (Windows-Updates separat planen.) Tj ET
+1 0.95 0.87 rg  61 590.55 m 532.93 590.55 l 536.24 590.55 538.93 593.24 538.93 596.55 c 538.93 614.55 l 538.93 617.86 536.24 620.55 532.93 620.55 c 61 620.55 l 57.69 620.55 55 617.86 55 614.55 c 55 596.55 l 55 593.24 57.69 590.55 61 590.55 c h f
+BT /F2 16 Tf 0.65 0.35 0.07 rg 1 0 0 1 65 602.11 Tm (PR\334FPUNKT: Versionen passen zusammen?) Tj ET
+1 1 1 rg 0.8 0.86 0.89 RG 1.5 w 599.93 579.55 m 1083.85 579.55 l 1090.48 579.55 1095.85 584.92 1095.85 591.55 c 1095.85 988.55 l 1095.85 995.18 1090.48 1000.55 1083.85 1000.55 c 599.93 1000.55 l 593.3 1000.55 587.93 995.18 587.93 988.55 c 587.93 591.55 l 587.93 584.92 593.3 579.55 599.93 579.55 c h B
+0 0.49 0.51 rg  598.93 943.55 m 1084.85 943.55 l 1090.93 943.55 1095.85 948.47 1095.85 954.55 c 1095.85 989.55 l 1095.85 995.63 1090.93 1000.55 1084.85 1000.55 c 598.93 1000.55 l 592.85 1000.55 587.93 995.63 587.93 989.55 c 587.93 954.55 l 587.93 948.47 592.85 943.55 598.93 943.55 c h f
+0 0.49 0.51 rg  587.93 943.55 507.93 24 re f
+1 1 1 rg  616.93 952.55 m 616.93 952.55 l 627.42 952.55 635.93 961.06 635.93 971.55 c 635.93 971.55 l 635.93 982.04 627.42 990.55 616.93 990.55 c 616.93 990.55 l 606.43 990.55 597.93 982.04 597.93 971.55 c 597.93 971.55 l 597.93 961.06 606.43 952.55 616.93 952.55 c h f
+BT /F2 20 Tf 0 0.49 0.51 rg 1 0 0 1 610.95 966.75 Tm (2) Tj ET
+BT /F2 27 Tf 1 1 1 rg 1 0 0 1 643.93 963.87 Tm (Sichern & Zugriffe stoppen) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 602.93 920.27 Tm (5) Tj ET
+BT /F2 19.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 918.51 Tm (Alle Anwendungen schlie\337en) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 897.24 Tm (SchILD 3 \374berall schlie\337en, Web-Nutzer abmelden,) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 877.79 Tm (Zugriffe sperren und Schnittstellen pausieren.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 602.93 854.02 Tm (6) Tj ET
+BT /F2 19.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 852.26 Tm (Datenbanksicherung erstellen) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 830.99 Tm (Alle betroffenen MariaDB-Schemata bei laufender DB) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 811.54 Tm (sichern. Dump pr\374fen und gesch\374tzt extern ablegen.) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 792.09 Tm (Optional SQLite-Export im Admin-Client.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 602.93 768.32 Tm (7) Tj ET
+BT /F2 19.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 766.56 Tm (Konfiguration und Dateien sichern) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 745.29 Tm (svwsconfig.json, Keystore/Zertifikate,) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 725.84 Tm (SchILD-Programmordner inkl. CON/Admin.ini,) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 706.39 Tm (Arbeitsverzeichnis und Tools.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 602.93 682.62 Tm (8) Tj ET
+BT /F2 19.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 680.86 Tm (Bei VM: Snapshot erstellen) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 659.59 Tm (SVWS- und MariaDB-Dienste anhalten; konsistenten) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 640.14 Tm (VM-Snapshot erstellen.) Tj ET
+1 0.95 0.87 rg  605.93 590.55 m 1077.85 590.55 l 1081.17 590.55 1083.85 593.24 1083.85 596.55 c 1083.85 614.55 l 1083.85 617.86 1081.17 620.55 1077.85 620.55 c 605.93 620.55 l 602.61 620.55 599.93 617.86 599.93 614.55 c 599.93 596.55 l 599.93 593.24 602.61 590.55 605.93 590.55 c h f
+BT /F2 16 Tf 0.65 0.35 0.07 rg 1 0 0 1 609.93 602.11 Tm (PR\334FPUNKT: R\374cksicherung ist m\366glich?) Tj ET
+1 1 1 rg 0.8 0.86 0.89 RG 1.5 w 1144.85 579.55 m 1628.78 579.55 l 1635.41 579.55 1640.78 584.92 1640.78 591.55 c 1640.78 988.55 l 1640.78 995.18 1635.41 1000.55 1628.78 1000.55 c 1144.85 1000.55 l 1138.23 1000.55 1132.85 995.18 1132.85 988.55 c 1132.85 591.55 l 1132.85 584.92 1138.23 579.55 1144.85 579.55 c h B
+0 0.49 0.51 rg  1143.85 943.55 m 1629.78 943.55 l 1635.86 943.55 1640.78 948.47 1640.78 954.55 c 1640.78 989.55 l 1640.78 995.63 1635.86 1000.55 1629.78 1000.55 c 1143.85 1000.55 l 1137.78 1000.55 1132.85 995.63 1132.85 989.55 c 1132.85 954.55 l 1132.85 948.47 1137.78 943.55 1143.85 943.55 c h f
+0 0.49 0.51 rg  1132.85 943.55 507.93 24 re f
+1 1 1 rg  1161.85 952.55 m 1161.85 952.55 l 1172.35 952.55 1180.85 961.06 1180.85 971.55 c 1180.85 971.55 l 1180.85 982.04 1172.35 990.55 1161.85 990.55 c 1161.85 990.55 l 1151.36 990.55 1142.85 982.04 1142.85 971.55 c 1142.85 971.55 l 1142.85 961.06 1151.36 952.55 1161.85 952.55 c h f
+BT /F2 20 Tf 0 0.49 0.51 rg 1 0 0 1 1155.88 966.75 Tm (3) Tj ET
+BT /F2 27 Tf 1 1 1 rg 1 0 0 1 1188.85 963.87 Tm (SVWS-Server aktualisieren) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 1147.85 920.27 Tm (9) Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 917.75 Tm (Windows-Installer ausf\374hren) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 895.43 Tm (win64-installer-x.y.z.exe als Administrator starten;) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 874.93 Tm (bestehendes Installationsziel verwenden.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 1147.85 850.27 Tm () Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 847.75 Tm (Nur geplante Komponenten aktualisieren) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 825.43 Tm (SVWS-Server inkl. passendem JDK; angebotenes) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 804.93 Tm (MariaDB-Update gem\344\337 Freigabe und Planung.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 1147.85 780.27 Tm () Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 777.75 Tm (Kein neues Schema / keine) Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 754.75 Tm (SchILD-2-Migration) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 732.43 Tm (Optionen zum Neuanlegen eines Schemas und zur) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 711.93 Tm (SchILD-2-Migration deaktiviert lassen.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 1147.85 687.27 Tm (10) Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 684.75 Tm (Dienste und Admin-Client pr\374fen) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 662.43 Tm (MariaDB und SVWS-Dienst laufen; Startlog pr\374fen, im) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 641.93 Tm (Admin-Client Revisionen aller Schemata kontrollieren.) Tj ET
+1 0.95 0.87 rg  1150.85 590.55 m 1622.78 590.55 l 1626.09 590.55 1628.78 593.24 1628.78 596.55 c 1628.78 614.55 l 1628.78 617.86 1626.09 620.55 1622.78 620.55 c 1150.85 620.55 l 1147.54 620.55 1144.85 617.86 1144.85 614.55 c 1144.85 596.55 l 1144.85 593.24 1147.54 590.55 1150.85 590.55 c h f
+BT /F2 16 Tf 0.65 0.35 0.07 rg 1 0 0 1 1154.85 602.11 Tm (PR\334FPUNKT: Server und Schemata fehlerfrei?) Tj ET
+1 1 1 rg 0.8 0.86 0.89 RG 1.5 w 1144.85 127.55 m 1628.78 127.55 l 1635.41 127.55 1640.78 132.92 1640.78 139.55 c 1640.78 536.55 l 1640.78 543.18 1635.41 548.55 1628.78 548.55 c 1144.85 548.55 l 1138.23 548.55 1132.85 543.18 1132.85 536.55 c 1132.85 139.55 l 1132.85 132.92 1138.23 127.55 1144.85 127.55 c h B
+0 0.49 0.51 rg  1143.85 491.55 m 1629.78 491.55 l 1635.86 491.55 1640.78 496.47 1640.78 502.55 c 1640.78 537.55 l 1640.78 543.63 1635.86 548.55 1629.78 548.55 c 1143.85 548.55 l 1137.78 548.55 1132.85 543.63 1132.85 537.55 c 1132.85 502.55 l 1132.85 496.47 1137.78 491.55 1143.85 491.55 c h f
+0 0.49 0.51 rg  1132.85 491.55 507.93 24 re f
+1 1 1 rg  1161.85 500.55 m 1161.85 500.55 l 1172.35 500.55 1180.85 509.06 1180.85 519.55 c 1180.85 519.55 l 1180.85 530.04 1172.35 538.55 1161.85 538.55 c 1161.85 538.55 l 1151.36 538.55 1142.85 530.04 1142.85 519.55 c 1142.85 519.55 l 1142.85 509.06 1151.36 500.55 1161.85 500.55 c h f
+BT /F2 20 Tf 0 0.49 0.51 rg 1 0 0 1 1155.88 514.75 Tm (4) Tj ET
+BT /F2 27 Tf 1 1 1 rg 1 0 0 1 1188.85 511.87 Tm (SchILD-NRW 3 aktualisieren) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 1147.85 468.27 Tm (11) Tj ET
+BT /F2 19.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 466.51 Tm (Passendes Update bereitstellen) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 445.24 Tm (SchILD-3-ZIP ins bestehende Programmverzeichnis) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 425.79 Tm (entpacken und Programmdateien ersetzen bzw. Installer) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 406.34 Tm (verwenden.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 1147.85 382.57 Tm (12) Tj ET
+BT /F2 19.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 380.81 Tm (Konfiguration erhalten) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 359.54 Tm (CON-Dateien, Admin.ini und eigene Einstellungen) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 340.09 Tm (kontrollieren; Arbeitsverzeichnis mit Reports und) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 320.64 Tm (Dokumenten nicht \374berschreiben.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 1147.85 296.87 Tm (13) Tj ET
+BT /F2 19.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 295.11 Tm (Arbeitspl\344tze aktualisieren) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 273.84 Tm (Bei zentraler Freigabe Programm dort aktualisieren; bei) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 254.39 Tm (lokalen Installationen alle Clients umstellen.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 1147.85 230.62 Tm () Tj ET
+BT /F2 19.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 228.86 Tm (SchILD 3 starten) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 207.59 Tm (Anmeldung, korrekte Version und Verbindung zum) Tj ET
+BT /F1 17.099999999999998 Tf 0.08 0.18 0.26 rg 1 0 0 1 1183.85 188.14 Tm (SVWS-Server testen.) Tj ET
+1 0.95 0.87 rg  1150.85 138.55 m 1622.78 138.55 l 1626.09 138.55 1628.78 141.24 1628.78 144.55 c 1628.78 162.55 l 1628.78 165.86 1626.09 168.55 1622.78 168.55 c 1150.85 168.55 l 1147.54 168.55 1144.85 165.86 1144.85 162.55 c 1144.85 144.55 l 1144.85 141.24 1147.54 138.55 1150.85 138.55 c h f
+BT /F2 16 Tf 0.65 0.35 0.07 rg 1 0 0 1 1154.85 150.11 Tm (PR\334FPUNKT: Passende SchILD-Version aktiv?) Tj ET
+1 1 1 rg 0.8 0.86 0.89 RG 1.5 w 599.93 127.55 m 1083.85 127.55 l 1090.48 127.55 1095.85 132.92 1095.85 139.55 c 1095.85 536.55 l 1095.85 543.18 1090.48 548.55 1083.85 548.55 c 599.93 548.55 l 593.3 548.55 587.93 543.18 587.93 536.55 c 587.93 139.55 l 587.93 132.92 593.3 127.55 599.93 127.55 c h B
+0 0.49 0.51 rg  598.93 491.55 m 1084.85 491.55 l 1090.93 491.55 1095.85 496.47 1095.85 502.55 c 1095.85 537.55 l 1095.85 543.63 1090.93 548.55 1084.85 548.55 c 598.93 548.55 l 592.85 548.55 587.93 543.63 587.93 537.55 c 587.93 502.55 l 587.93 496.47 592.85 491.55 598.93 491.55 c h f
+0 0.49 0.51 rg  587.93 491.55 507.93 24 re f
+1 1 1 rg  616.93 500.55 m 616.93 500.55 l 627.42 500.55 635.93 509.06 635.93 519.55 c 635.93 519.55 l 635.93 530.04 627.42 538.55 616.93 538.55 c 616.93 538.55 l 606.43 538.55 597.93 530.04 597.93 519.55 c 597.93 519.55 l 597.93 509.06 606.43 500.55 616.93 500.55 c h f
+BT /F2 20 Tf 0 0.49 0.51 rg 1 0 0 1 610.95 514.75 Tm (5) Tj ET
+BT /F2 27 Tf 1 1 1 rg 1 0 0 1 643.93 511.87 Tm (SVWS-Tools aktualisieren) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 602.93 468.27 Tm (14) Tj ET
+BT /F2 19.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 466 Tm (Neues ZIP-Paket entpacken) Tj ET
+BT /F1 17.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 444.03 Tm (Bisherigen tools-Ordner sichern. Alte Paketdateien) Tj ET
+BT /F1 17.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 423.88 Tm (durch neues Tool-Paket ersetzen; keine eigenen) Tj ET
+BT /F1 17.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 403.73 Tm (Dateien l\366schen.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 602.93 379.37 Tm (15) Tj ET
+BT /F2 19.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 377.1 Tm (AppsPath kontrollieren) Tj ET
+BT /F1 17.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 355.13 Tm (In ProgramData/SVWS-Server/res/svwsconfig.json) Tj ET
+BT /F1 17.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 334.98 Tm (muss AppsPath weiter auf den tools-Ordner des) Tj ET
+BT /F1 17.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 314.83 Tm (SVWS-Arbeitsverzeichnisses zeigen.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 602.93 290.47 Tm (16) Tj ET
+BT /F2 19.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 288.2 Tm (SVWS-Dienst neu starten) Tj ET
+BT /F1 17.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 266.23 Tm (Im Taskmanager unter Dienste: svws_server_service.) Tj ET
+BT /F2 17 Tf 0 0.49 0.51 rg 1 0 0 1 602.93 241.87 Tm () Tj ET
+BT /F2 19.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 239.6 Tm (Startseite testen) Tj ET
+BT /F1 17.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 217.63 Tm (https://servername/app/start \366ffnen; bei Bedarf) Tj ET
+BT /F1 17.7 Tf 0.08 0.18 0.26 rg 1 0 0 1 638.93 197.48 Tm (Browser-Cache aktualisieren. Installierte Tools starten.) Tj ET
+1 0.95 0.87 rg  605.93 138.55 m 1077.85 138.55 l 1081.17 138.55 1083.85 141.24 1083.85 144.55 c 1083.85 162.55 l 1083.85 165.86 1081.17 168.55 1077.85 168.55 c 605.93 168.55 l 602.61 168.55 599.93 165.86 599.93 162.55 c 599.93 144.55 l 599.93 141.24 602.61 138.55 605.93 138.55 c h f
+BT /F2 16 Tf 0.65 0.35 0.07 rg 1 0 0 1 609.93 150.11 Tm (PR\334FPUNKT: Tools sind aktuell und erreichbar?) Tj ET
+1 1 1 rg 0.8 0.86 0.89 RG 1.5 w 55 127.55 m 538.93 127.55 l 545.55 127.55 550.93 132.92 550.93 139.55 c 550.93 536.55 l 550.93 543.18 545.55 548.55 538.93 548.55 c 55 548.55 l 48.37 548.55 43 543.18 43 536.55 c 43 139.55 l 43 132.92 48.37 127.55 55 127.55 c h B
+0.14 0.43 0.31 rg  54 491.55 m 539.93 491.55 l 546 491.55 550.93 496.47 550.93 502.55 c 550.93 537.55 l 550.93 543.63 546 548.55 539.93 548.55 c 54 548.55 l 47.92 548.55 43 543.63 43 537.55 c 43 502.55 l 43 496.47 47.92 491.55 54 491.55 c h f
+0.14 0.43 0.31 rg  43 491.55 507.93 24 re f
+1 1 1 rg  72 500.55 m 72 500.55 l 82.49 500.55 91 509.06 91 519.55 c 91 519.55 l 91 530.04 82.49 538.55 72 538.55 c 72 538.55 l 61.51 538.55 53 530.04 53 519.55 c 53 519.55 l 53 509.06 61.51 500.55 72 500.55 c h f
+BT /F2 20 Tf 0.14 0.43 0.31 rg 1 0 0 1 66.02 514.75 Tm (6) Tj ET
+BT /F2 27 Tf 1 1 1 rg 1 0 0 1 99 511.87 Tm (Abnehmen & freigeben) Tj ET
+BT /F2 17 Tf 0.14 0.43 0.31 rg 1 0 0 1 58 468.27 Tm (17) Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 465.75 Tm (Systemtest durchf\374hren) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 443.43 Tm (HTTPS und Anmeldung an SVWS-Client und SchILD) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 422.93 Tm (3 pr\374fen; Sch\374lerdaten, typische Prozesse, Reports) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 402.43 Tm (und Dokumentenverwaltung testen.) Tj ET
+BT /F2 17 Tf 0.14 0.43 0.31 rg 1 0 0 1 58 377.77 Tm (18) Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 375.25 Tm (Anbindungen und Backup pr\374fen) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 352.93 Tm (WeNoM und weitere Schnittstellen \050falls genutzt\051;) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 332.43 Tm (n\344chtliche Sicherungsaufgabe kontrollieren.) Tj ET
+BT /F2 17 Tf 0.14 0.43 0.31 rg 1 0 0 1 58 307.77 Tm (19) Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 305.25 Tm (Produktivbetrieb freigeben) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 282.93 Tm (Versionen und Ergebnis dokumentieren, Schule) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 262.43 Tm (informieren, Zugriffe und Schnittstellen freigeben.) Tj ET
+BT /F2 17 Tf 0.14 0.43 0.31 rg 1 0 0 1 58 237.77 Tm () Tj ET
+BT /F2 20 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 235.25 Tm (Nachkontrolle) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 212.93 Tm (VM-Snapshot nach stabiler Betriebsphase entfernen;) Tj ET
+BT /F1 18 Tf 0.08 0.18 0.26 rg 1 0 0 1 94 192.43 Tm (Sicherungen aufbewahren.) Tj ET
+0.91 0.96 0.95 rg  61 138.55 m 532.93 138.55 l 536.24 138.55 538.93 141.24 538.93 144.55 c 538.93 162.55 l 538.93 165.86 536.24 168.55 532.93 168.55 c 61 168.55 l 57.69 168.55 55 165.86 55 162.55 c 55 144.55 l 55 141.24 57.69 138.55 61 138.55 c h f
+BT /F2 16 Tf 0.14 0.43 0.31 rg 1 0 0 1 65 150.11 Tm (BETRIEBSBEREIT: Freigabe nach erfolgreichem Test.) Tj ET
+0 0.49 0.51 RG 4 w 1 J 554.93 790.05 m 582.93 790.05 l S
+0 0.49 0.51 RG 4 w 1 J 582.93 790.05 m 569.98 782.47 l S
+0 0.49 0.51 RG 4 w 1 J 582.93 790.05 m 569.98 797.63 l S
+0 0.49 0.51 RG 4 w 1 J 1099.85 790.05 m 1127.85 790.05 l S
+0 0.49 0.51 RG 4 w 1 J 1127.85 790.05 m 1114.91 782.47 l S
+0 0.49 0.51 RG 4 w 1 J 1127.85 790.05 m 1114.91 797.63 l S
+0 0.49 0.51 RG 4 w 1 J 1386.82 576.55 m 1386.82 552.55 l S
+0 0.49 0.51 RG 4 w 1 J 1386.82 552.55 m 1379.23 565.49 l S
+0 0.49 0.51 RG 4 w 1 J 1386.82 552.55 m 1394.4 565.49 l S
+0 0.49 0.51 RG 4 w 1 J 1128.85 338.05 m 1100.85 338.05 l S
+0 0.49 0.51 RG 4 w 1 J 1100.85 338.05 m 1113.8 345.63 l S
+0 0.49 0.51 RG 4 w 1 J 1100.85 338.05 m 1113.8 330.47 l S
+0 0.49 0.51 RG 4 w 1 J 583.93 338.05 m 555.93 338.05 l S
+0 0.49 0.51 RG 4 w 1 J 555.93 338.05 m 568.87 345.63 l S
+0 0.49 0.51 RG 4 w 1 J 555.93 338.05 m 568.87 330.47 l S
+0.07 0.16 0.24 rg  52 49.55 m 1631.78 49.55 l 1636.75 49.55 1640.78 53.58 1640.78 58.55 c 1640.78 104.55 l 1640.78 109.52 1636.75 113.55 1631.78 113.55 c 52 113.55 l 47.03 113.55 43 109.52 43 104.55 c 43 58.55 l 43 53.58 47.03 49.55 52 49.55 c h f
+BT /F2 22 Tf 0.49 0.88 0.87 rg 1 0 0 1 61 84.07 Tm (FEHLER?) Tj ET
+BT /F1 19 Tf 1 1 1 rg 1 0 0 1 185 84.59 Tm (Nicht freigeben. Logs sichern, Ursache eingrenzen und erneut testen. Bei R\374ckfall Server, DB und Clients gemeinsam zur\374cksetzen.) Tj ET
+BT /F1 17 Tf 0.82 0.87 0.91 rg 1 0 0 1 185 62.27 Tm (Keine alte Programmversion gegen eine bereits aktualisierte DB betreiben. R\374ckfall vor der Freigabe durchf\374hren; nachtr\344gliche \304nderungen k\366nnten sonst verloren gehen.) Tj ET
+BT /F2 14 Tf 0.28 0.38 0.45 rg 1 0 0 1 43 28.79 Tm (RELEASES:) Tj ET
+BT /F2 14 Tf 0.11 0.36 0.59 rg 1 0 0 1 126 28.79 Tm (SVWS-Server) Tj ET
+BT /F2 14 Tf 0.11 0.36 0.59 rg 1 0 0 1 247.66 28.79 Tm (SchILD-NRW 3) Tj ET
+BT /F2 14 Tf 0.11 0.36 0.59 rg 1 0 0 1 378.51 28.79 Tm (SVWS-Tools) Tj ET
+BT /F2 14 Tf 0.28 0.38 0.45 rg 1 0 0 1 492.64 28.79 Tm (| DOKUMENTATION:) Tj ET
+BT /F2 14 Tf 0.11 0.36 0.59 rg 1 0 0 1 647.64 28.79 Tm (Update-Dokumentation) Tj ET
+BT /F2 14 Tf 0.11 0.36 0.59 rg 1 0 0 1 830.38 28.79 Tm (SchILD-Update) Tj ET
+BT /F2 14 Tf 0.11 0.36 0.59 rg 1 0 0 1 961.26 28.79 Tm (Tools-Dokumentation) Tj ET
+BT /F1 13 Tf 0.28 0.38 0.45 rg 1 0 0 1 43 8.63 Tm (Releases: github.com/SVWS-NRW \267 Anleitungen: doku.svws-nrw.de und schild3.svws-nrw.de) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [126 23.55 219.66 41.55] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SVWS-NRW/SVWS-Server/releases) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [247.66 23.55 350.51 41.55] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SVWS-NRW/Schild-NRW-3/releases) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [378.51 23.55 464.64 41.55] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SVWS-NRW/SVWS-Tools/releases) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [647.64 23.55 802.38 41.55] /Border [0 0 0] /A << /S /URI /URI (https://doku.svws-nrw.de/deployment/UpdateSVWS/) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [830.38 23.55 933.26 41.55] /Border [0 0 0] /A << /S /URI /URI (https://schild3.svws-nrw.de/administration/installation/installation-svws-server-und-schild-nrw-3.html) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [961.26 23.55 1104.29 41.55] /Border [0 0 0] /A << /S /URI /URI (https://doku.svws-nrw.de/deployment/svws-tools/) >> >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000308 00000 n 
+0000000405 00000 n 
+0000000507 00000 n 
+0000021824 00000 n 
+0000021993 00000 n 
+0000022166 00000 n 
+0000022337 00000 n 
+0000022509 00000 n 
+0000022736 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+22909
+%%EOF
