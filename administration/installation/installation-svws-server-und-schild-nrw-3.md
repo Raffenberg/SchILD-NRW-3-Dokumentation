@@ -62,7 +62,7 @@ Die Schule sollte den Zeitpunkt des Umstiegs in den Produktivbetrieb bewusst wä
 
 - wurden alle Notendateien eingespielt?
 - wurde die Blockung in die Leistungsdaten überführt?
-- müssen noch Daten nach SchILD 2 zurückgesüielt werden?
+- müssen noch Daten nach SchILD 2 zurückgespielt werden?
 - müssen noch Daten aus einem gewohnten Prozess aus Schild 2 exportiert werden?
 - steht noch ein komplexer Prozess kurz bevor?
 
