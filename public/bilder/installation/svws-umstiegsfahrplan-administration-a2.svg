@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1683.78" height="1190.55" viewBox="0 0 1683.78 1190.55" role="img"><title>SVWS-Server &amp; SchILD-NRW 3</title><rect x="0" y="0" width="1683.78" height="1190.55" rx="0" fill="#F2F6F8"/>
+<rect x="0" y="0" width="1683.78" height="174" rx="0" fill="#12283D"/>
+<rect x="0" y="0" width="14" height="174" rx="0" fill="#007D82"/>
+<text x="47" y="41.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#7DE1DD" text-anchor="start">TECHNISCHER UMSTIEGSFAHRPLAN  /  ADMINISTRATION</text>
+<text x="47" y="100.52" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" fill="#FFFFFF" text-anchor="start">SVWS-Server &amp; SchILD-NRW 3</text>
+<text x="49" y="142.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#D2E4ED" text-anchor="start">Windows-Installation · Migration aus SchILD-NRW 2 · Reihenfolge entlang der Pfeile</text>
+<rect x="43" y="190" width="507.9266666666667" height="436" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="43" y="190" width="507.9266666666667" height="57" rx="11" fill="#007D82"/>
+<rect x="43" y="223" width="507.9266666666667" height="24" rx="0" fill="#007D82"/>
+<rect x="53" y="200" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="72" y="223.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#007D82" text-anchor="middle">1</text>
+<text x="99" y="226.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">Quelldatenbank vorbereiten</text>
+<text x="58" y="270.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">1</text>
+<text x="94" y="272.04" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">SchILD 2 sichern</text>
+<text x="94" y="293.31" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Keine weiteren Datenbankzugriffe.</text>
+<text x="58" y="317.08" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">2</text>
+<text x="94" y="318.84" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">Datenbank bereinigen</text>
+<text x="94" y="340.11" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Klassen-/Versetzungstabelle: $$$$-Klassen (auch</text>
+<text x="94" y="359.56" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">unsichtbare) und SuS darin löschen. Auswahl ›</text>
+<text x="94" y="379.01" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Papierkorb zeigen: leeren.</text>
+<text x="58" y="402.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="94" y="404.54" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">Extras › Löschfristen prüfen</text>
+<text x="94" y="425.81" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Daten gemäß VO-DV I / II löschen.</text>
+<text x="58" y="449.58" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="94" y="451.34" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">Extras › Automatische Prozesse ausführen</text>
+<text x="94" y="472.61" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Anschließend Datei › Datenbank komprimieren und</text>
+<text x="94" y="492.06" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">reparieren.</text>
+<text x="58" y="515.83" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="94" y="517.59" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">Optional: Migrationstool</text>
+<text x="94" y="538.86" font-family="Arial, Helvetica, sans-serif" font-size="17.099999999999998" font-weight="400" fill="#142D43" text-anchor="start">Bei Problemen in neue SchILD-2-Access-DB migrieren.</text>
+<text x="58" y="562.63" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">3</text>
+<text x="94" y="564.39" font-family="Arial, Helvetica, sans-serif" font-size="19.099999999999998" font-weight="700" fill="#142D43" text-anchor="start">SchILD 2 erneut sichern</text>
+<rect x="55" y="585" width="483.9266666666667" height="30" rx="6" fill="#FFF1DF"/>
+<text x="65" y="603.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A65813" text-anchor="start">VOR MIGRATION: Datenänderungen stoppen.</text>
+<rect x="587.9266666666667" y="190" width="507.9266666666667" height="436" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="587.9266666666667" y="190" width="507.9266666666667" height="57" rx="11" fill="#007D82"/>
+<rect x="587.9266666666667" y="223" width="507.9266666666667" height="24" rx="0" fill="#007D82"/>
+<rect x="597.9266666666667" y="200" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="616.93" y="223.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#007D82" text-anchor="middle">2</text>
+<text x="643.93" y="226.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">Server &amp; Migration</text>
+<text x="602.93" y="270.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">4</text>
+<text x="638.93" y="272.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">SVWS-Server installieren</text>
+<text x="638.93" y="295.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Ohne Datenbank anzulegen. Benutzer und</text>
+<text x="638.93" y="315.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Passwörter für root und svwsadmin sicher</text>
+<text x="638.93" y="336.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">dokumentieren; Serveradresse festhalten.</text>
+<text x="602.93" y="360.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">5</text>
+<text x="638.93" y="363.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">SSL-Zertifikat installieren</text>
+<text x="638.93" y="385.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Vertrauenswürdige HTTPS-Verbindung herstellen.</text>
+<text x="602.93" y="410.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">6</text>
+<text x="638.93" y="412.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Admin-Client aufrufen</text>
+<text x="638.93" y="435.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Als root anmelden, neues Schema anlegen und</text>
+<text x="638.93" y="455.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">SchILD-NRW-2-Datenbank migrieren.</text>
+<text x="602.93" y="480.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="638.93" y="482.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Migrationslog auswerten</text>
+<text x="638.93" y="505.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Fehler klären; bei Bedarf Migration korrigieren und</text>
+<text x="638.93" y="525.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">wiederholen.</text>
+<rect x="599.9266666666667" y="585" width="483.9266666666667" height="30" rx="6" fill="#FFF1DF"/>
+<text x="609.93" y="603.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A65813" text-anchor="start">PRÜFPUNKT: Migration erfolgreich?</text>
+<rect x="1132.8533333333335" y="190" width="507.9266666666667" height="436" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="1132.8533333333335" y="190" width="507.9266666666667" height="57" rx="11" fill="#007D82"/>
+<rect x="1132.8533333333335" y="223" width="507.9266666666667" height="24" rx="0" fill="#007D82"/>
+<rect x="1142.8533333333335" y="200" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="1161.85" y="223.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#007D82" text-anchor="middle">3</text>
+<text x="1188.85" y="226.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">SchILD 3 &amp; Arbeitsverzeichnis</text>
+<text x="1147.85" y="270.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">7</text>
+<text x="1183.85" y="272.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">SchILD-NRW 3 installieren</text>
+<text x="1183.85" y="295.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">SVWS-Arbeitsverzeichnis anlegen; Lese- und</text>
+<text x="1183.85" y="315.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Schreibzugriff für berechtigte Nutzer.</text>
+<text x="1147.85" y="340.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">8</text>
+<text x="1183.85" y="342.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">CON-Datei anlegen</text>
+<text x="1147.85" y="368.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">9</text>
+<text x="1183.85" y="370.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">SchILD-Reports/alte Reports</text>
+<text x="1183.85" y="393.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Unterordner anlegen; alte SchILD-2-Reports</text>
+<text x="1183.85" y="413.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">hineinkopieren.</text>
+<text x="1147.85" y="438.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">10</text>
+<text x="1183.85" y="440.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Dokumentenverwaltung</text>
+<text x="1183.85" y="463.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Ordner anlegen, alte Ordner der</text>
+<text x="1183.85" y="483.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">SchILD-2-Dokumentenverwaltung hineinkopieren.</text>
+<text x="1147.85" y="508.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">11</text>
+<text x="1183.85" y="510.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Sicherungen</text>
+<text x="1183.85" y="533.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Ordner im SVWS-Arbeitsverzeichnis anlegen.</text>
+<rect x="1144.8533333333335" y="585" width="483.9266666666667" height="30" rx="6" fill="#FFF1DF"/>
+<text x="1154.85" y="603.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A65813" text-anchor="start">Alle Verzeichnisse im Arbeitsverzeichnis.</text>
+<rect x="1132.8533333333335" y="650" width="507.9266666666667" height="436" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="1132.8533333333335" y="650" width="507.9266666666667" height="57" rx="11" fill="#007D82"/>
+<rect x="1132.8533333333335" y="683" width="507.9266666666667" height="24" rx="0" fill="#007D82"/>
+<rect x="1142.8533333333335" y="660" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="1161.85" y="683.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#007D82" text-anchor="middle">4</text>
+<text x="1188.85" y="686.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">SVWS-Tools konfigurieren</text>
+<text x="1147.85" y="730.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">12</text>
+<text x="1183.85" y="732.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">tools-Ordner anlegen</text>
+<text x="1183.85" y="755.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Im SVWS-Arbeitsverzeichnis. svws-tools-x.x.x.zip</text>
+<text x="1183.85" y="775.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">herunterladen und dort entpacken.</text>
+<text x="1147.85" y="800.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="1183.85" y="802.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Download</text>
+<text x="1183.85" y="825.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">github.com/SVWS-NRW/SVWS-Tools/releases</text>
+<text x="1147.85" y="849.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="1183.85" y="852.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">svwsconfig.json öffnen</text>
+<text x="1183.85" y="874.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Üblicher Pfad: ProgramData/SVWS-Server/res</text>
+<text x="1147.85" y="899.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="1183.85" y="901.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">AppsPath setzen</text>
+<text x="1183.85" y="924.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Beispiel (JSON-kompatibel):</text>
+<text x="1183.85" y="944.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">C:/SVWS-Arbeitsverzeichnis/tools</text>
+<text x="1147.85" y="969.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start"></text>
+<text x="1183.85" y="971.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Dienst neu starten</text>
+<text x="1183.85" y="994.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Im Taskmanager: svws_server_service</text>
+<rect x="1144.8533333333335" y="1045" width="483.9266666666667" height="30" rx="6" fill="#FFF1DF"/>
+<text x="1154.85" y="1063.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A65813" text-anchor="start">Angepasste Konfiguration prüfen.</text>
+<rect x="587.9266666666667" y="650" width="507.9266666666667" height="436" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="587.9266666666667" y="650" width="507.9266666666667" height="57" rx="11" fill="#007D82"/>
+<rect x="587.9266666666667" y="683" width="507.9266666666667" height="24" rx="0" fill="#007D82"/>
+<rect x="597.9266666666667" y="660" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="616.93" y="683.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#007D82" text-anchor="middle">5</text>
+<text x="643.93" y="686.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">SchILD 3 &amp; Browser testen</text>
+<text x="602.93" y="730.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">13</text>
+<text x="638.93" y="732.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">SchILD-NRW 3 starten</text>
+<text x="602.93" y="758.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">14</text>
+<text x="638.93" y="760.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Verwaltung › Einstellungen</text>
+<text x="638.93" y="783.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Globale Einstellungen: Pfad …/Sicherungen setzen.</text>
+<text x="602.93" y="807.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">15</text>
+<text x="638.93" y="810.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Dokumentenverwaltung</text>
+<text x="638.93" y="832.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Unter Verwaltung › Einstellungen: Pfad</text>
+<text x="638.93" y="853.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">…/Dokumentenverwaltung setzen.</text>
+<text x="602.93" y="877.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">16</text>
+<text x="638.93" y="880.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Browser: https://servername</text>
+<text x="638.93" y="902.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Anmelden und Funktionen testen.</text>
+<text x="602.93" y="927.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">17</text>
+<text x="638.93" y="929.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Browser: https://servername/app/start</text>
+<text x="638.93" y="952.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Startseite testen.</text>
+<text x="602.93" y="976.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007D82" text-anchor="start">18</text>
+<text x="638.93" y="979.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Lesezeichen anlegen</text>
+<text x="638.93" y="1001.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">https://servername/app/start</text>
+<rect x="599.9266666666667" y="1045" width="483.9266666666667" height="30" rx="6" fill="#FFF1DF"/>
+<text x="609.93" y="1063.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A65813" text-anchor="start">PRÜFPUNKT: Zugriff und Daten kontrollieren.</text>
+<rect x="43" y="650" width="507.9266666666667" height="436" rx="12" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="43" y="650" width="507.9266666666667" height="57" rx="11" fill="#246D4F"/>
+<rect x="43" y="683" width="507.9266666666667" height="24" rx="0" fill="#246D4F"/>
+<rect x="53" y="660" width="38" height="38" rx="19" fill="#FFFFFF"/>
+<text x="72" y="683.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#246D4F" text-anchor="middle">6</text>
+<text x="99" y="686.68" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="start">Arbeitsplätze &amp; Sicherung</text>
+<text x="58" y="730.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#246D4F" text-anchor="start">19</text>
+<text x="94" y="732.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Desktop-Verknüpfung anlegen</text>
+<text x="94" y="755.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">SVWS-Startseite: https://servername/app/start</text>
+<text x="58" y="779.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#246D4F" text-anchor="start">20</text>
+<text x="94" y="782.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Desktop-Verknüpfung anlegen</text>
+<text x="94" y="804.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">SchILD-NRW 3</text>
+<text x="58" y="829.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#246D4F" text-anchor="start">21</text>
+<text x="94" y="831.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Nächtliche MariaDB-Sicherung</text>
+<text x="94" y="854.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Über die Aufgabenplanung einrichten; Sicherungsziel</text>
+<text x="94" y="874.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">und erfolgreiche Ausführung kontrollieren.</text>
+<text x="58" y="899.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#246D4F" text-anchor="start"></text>
+<text x="94" y="901.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Rücksicherung testen (ergänzend)</text>
+<text x="94" y="924.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Wiederherstellung in separatem Testschema prüfen.</text>
+<text x="58" y="948.78" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#246D4F" text-anchor="start"></text>
+<text x="94" y="951.3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Produktivbetrieb freigeben</text>
+<text x="94" y="973.62" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#142D43" text-anchor="start">Erst nach Prüfung und Abstimmung mit der Schule.</text>
+<rect x="55" y="1045" width="483.9266666666667" height="30" rx="6" fill="#E7F5F3"/>
+<text x="65" y="1063.44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#246D4F" text-anchor="start">BETRIEBSBEREIT: Freigabe und Backup.</text>
+<path d="M554.9266666666667 408L582.9266666666667 408" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M582.9266666666667 408L569.9845606089453 415.58300011807273" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M582.9266666666667 408L569.9845606089453 400.41699988192727" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1099.8533333333335 408L1127.8533333333335 408" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1127.8533333333335 408L1114.911227275612 415.58300011807273" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1127.8533333333335 408L1114.911227275612 400.41699988192727" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1386.8166666666668 629L1386.8166666666668 646" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1386.8166666666668 646L1379.233666548594 633.0578939422786" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1386.8166666666668 646L1394.3996667847396 633.0578939422786" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1128.8533333333335 868L1100.8533333333335 868" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1100.8533333333335 868L1113.795439391055 860.4169998819273" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M1100.8533333333335 868L1113.795439391055 875.5830001180727" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M583.9266666666667 868L555.9266666666667 868" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M555.9266666666667 868L568.8687727243881 860.4169998819273" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M555.9266666666667 868L568.8687727243881 875.5830001180727" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<rect x="43" y="1101" width="1597.78" height="64" rx="9" fill="#12283D"/>
+<text x="61" y="1130.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#7DE1DD" text-anchor="start">WICHTIG</text>
+<text x="185" y="1129.96" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#FFFFFF" text-anchor="start">Testinstallation parallel möglich. Beim endgültigen Wechsel SchILD 2 nicht weiter bearbeiten.</text>
+<text x="185" y="1152.28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#D2DDE7" text-anchor="start">Bei Fehlern: nicht freigeben, Ursache eingrenzen und nach Korrektur erneut testen.</text></svg>

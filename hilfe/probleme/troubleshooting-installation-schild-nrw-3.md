@@ -8,7 +8,7 @@ Grenzen Sie Fehler bei Migration, Reportverzeichnissen, Statistikbibliotheken un
 
 ## Die Migration von SchILD-NRW 2 zum SVWS-Server scheitert
 
-Wurden vor der Migration die [vorbereitenden Maßnahmen](/administration/installation/installation-svws-server-und-schild-nrw-3#vorbereitende-maßnahmen) durchgeführt?
+Wurden vor der Migration die [vorbereitenden Maßnahmen](/administration/installation/umstieg-vorbereiten#vorbereitende-maßnahmen) durchgeführt?
 
 Sichten Sie die Log-Datei, welche bei der Migration angefertigt wurde. Sind hier fehlerhafte Prozesse zu finden?
 

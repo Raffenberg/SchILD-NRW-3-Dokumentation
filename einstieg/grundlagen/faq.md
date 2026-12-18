@@ -1,38 +1,39 @@
 ---
-title: "Datenbank, Benutzer und Ordner verstehen"
+title: "Datenbankschemata und Benutzer verstehen"
 ---
 
-# Datenbank, Benutzer und Ordner verstehen
+# Datenbankschemata und Benutzer verstehen
 
-Klären Sie die Begriffe Datenbankschema, Benutzerrolle und Installationsordner. Die Antworten helfen dabei, die Zuständigkeiten von MariaDB, SVWS-Server und SchILD-NRW 3 zu unterscheiden.
+Für die Einrichtung und den Betrieb sind die technische Datenbank, die dazugehörigen technischen Zugänge und die persönlichen Anmeldungen voneinander zu unterscheiden.
 
 ## Datenbank und Installation
 
 ### Was ist ein Datenbank-Schema?
 
-Ein **Datenbankschema** bezeichnet hier die Datenbank einer Schule innerhalb der MariaDB. Es enthält die von SVWS benötigten Tabellen und kann leer, bereits befüllt oder aus SchILD-NRW 2 migriert sein. „Schema“ bedeutet daher nicht, dass noch keine Schuldaten vorhanden sind.
+Ein **Datenbankschema** bezeichnet im SVWS-Kontext eine Schuldatenbank innerhalb der MariaDB. Es kann leer sein, bereits Schuldaten enthalten oder aus einer vorhandenen SchILD-NRW-2-Datenbank migriert werden. Eine MariaDB-Instanz kann mehrere voneinander getrennte Schemata (z. B. für mehrere Schulen oder eine Testdatenbank) verwalten.
 
-In einer MariaDB können mehrere Schemata liegen, die dann einer einzelnen SVWS-Datenbank einer Schule entsprechen, auf die dann mit dem SchILD-Client zugegriffen werden kann.
+## Benutzer und Zugriffsrechte
 
-In großen Systemen, etwa kommunalen Rechenzentren oder kommerziellen Rechenzentren, könnten noch weitere Schemata in der MariaDB laufen, die dann anderen Schulen gehören oder gar nichts mit Schulen zu tun haben, etwa die kommunale Führerscheinstelle oder die Datenbank eines Unternehmens.
+[![Verhältnis zwischen den Zugangsdaten zur MariaDB, dem Schema und den SchILD-Nutzern.](/bilder/installation/kennwoerter-db-schema-schild.jpg)](/bilder/installation/kennwoerter-db-schema-schild.jpg)
 
-### Was ist der Unterschied zwischen einem root-, Datenbank und SchILD-NRW 3-Benutzer?
+*Technische Datenbankbenutzer und persönliche SchILD-Nutzer haben unterschiedliche Aufgaben.*
 
-- Der **Root-Benutzer** verwaltet den gesamten MariaDB-Server. Er kann Datenbanken und weitere Datenbank-Benutzer anlegen oder löschen. Diese technischen Zugangsdaten gehören zur zuständigen IT. Ein vergessenes root-Kennwort muss administrativ wiederhergestellt werden; Ihr persönliches SchILD-Kennwort ersetzt diesen Zugang nicht.
-- Der **Datenbank-Benutzer** verbindet SchILD-NRW 3 mit der Schuldatenbank. Diese einzelne Datenbank heißt auch **Schema**; deshalb wird der Zugang auch Schema-Benutzer genannt. Im beschriebenen Aufbau erhält er Administrationsrechte auf dieses Schema. Welche Datenbanken er tatsächlich verwenden oder löschen darf, legen die MariaDB-Berechtigungen fest. Derselbe Benutzername kann für mehrere Schemata berechtigt sein. In den Beispielen heißt dieser technische Zugang **svwsadmin**.
-- Mit einem **SchILD-NRW-3-Benutzer** meldet sich eine Person zur täglichen Arbeit an. Die Benutzerverwaltung legt fest, welche Funktionen diese Person verwenden darf. Mit SchILD-Administrationsrechten stehen zusätzliche Funktionen der Programmoberfläche zur Verfügung. Diese Berechtigungen sind von den Rechten des technischen Datenbank-Zugangs zu unterscheiden.
+<a id="was-ist-der-unterschied-zwischen-einem-root-datenbank-und-schild-nrw-3-benutzer"></a>
 
-### Wieso wird in so viele unterschiedliche Ordner installiert?
+| Zugang | Aufgabe |
+| --- | --- |
+| **MariaDB-root** | Verwaltet den gesamten Datenbankserver und kann Schemata und technische Benutzer anlegen oder löschen. Für serverweite Aktionen im SVWS-AdminClient benötigt die IT diesen Zugang. |
+| **Schema-Admin / technischer Datenbank-Benutzer** | Häufig `svwsadmin` genannt. Darf die ihm zugewiesenen Schemata verwalten. SchILD-NRW 3 verwendet die technischen Verbindungsangaben aus der passenden `.con`-Datei. Ein als Schema-Admin eingerichteter Benutzer kann abhängig von seinen Rechten auch den AdminClient verwenden. |
+| **Persönlicher SchILD-NRW-3-Benutzer** | Meldet sich zur täglichen Arbeit in SchILD-NRW 3 oder im SVWS-Client an. Die schulische Benutzerverwaltung legt individuelle Rechte und Benutzergruppen fest. Auch persönliche SchILD-Administrationsrechte sind nicht mit root- oder Schema-Admin-Rechten gleichzusetzen. |
 
-Um die Sicherheit des Betriebssystems zu gewährleisten, stattet Windows die unterschiedlichen Ordner mit unterschiedlichen Rechten aus. Der SVWS-Server und SchILD-NRW 3 fügen sich hier in diesem Sinne korrekt ein.
+Vergeben Sie nur die tatsächlich benötigten Rechte. Für mehrere Schulen sind getrennte technische Benutzer sinnvoll, sodass nicht jede Schule auf die Daten anderer Schulen zugreifen kann.
 
-Für die Benutzung des SVWS-Servers und SchILD-NRW werden vier unterschiedliche Verzeichnisse verwendet.
+::: warning Wichtig
+Die zuständige IT verwahrt technische Zugangsdaten geschützt und stimmt deren Verfügbarkeit für Administration, Sicherung und Wiederherstellung mit der Schulleitung ab. Ein persönliches SchILD-Kennwort ersetzt keine technischen Zugangsdaten. Ändern Sie produktive Datenbanken nicht eigenmächtig mit Datenbankwerkzeugen; wenden Sie sich bei Problemen an die Fachberatung.
+:::
 
-- Das Verzeichnis, in dem der SVWS-Server *installiert* wird. In diesem Verzeichnis sollen Nutzer nichts ablegen können und keinen Zugriff darauf haben.
-- Das Verzeichnis, in dem der SVWS-Server die Datenbanken ablegt. In diesem Verzeichnis hat nur der Server Zugriff, Nutzer sollen hier nichts lesen oder verändern können.
-- Das Verzeichnis, in dem das reine Programm SchILD-NRW3 installiert wird. Nutzer haben hier keine Schreibrechte und es werden hier keine Arbeitsdaten erstellt.
-- Das Verzeichnis, in dem die SchILD-Daten liegen, zum Beispiel die Reports oder die Export- und Importdateien. Hier haben Nutzer für die tägliche Arbeit Zugriff.
+## Wieso wird in so viele unterschiedliche Ordner installiert?
 
----
+Windows trennt geschützte Programmverzeichnisse, Serverdaten und gemeinsame Arbeitsdateien. Die [Programm- und Speicherortübersicht](/administration/installation/hinweise-fuer-it-dienstleister#speicherorte-unter-windows) erklärt die konkreten Pfade. Die Zuordnung der Rechte und Freigaben finden Sie unter [SVWS-Arbeitsverzeichnis](/administration/installation/arbeitsverzeichnis).
 
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=FAQ)
+Weitere Informationen: [Benutzer, Berechtigungen und Einstellungen verwalten](/administration/benutzer-einstellungen) und [SVWS-AdminClient](https://doku.svws-nrw.de/adminclient/).
