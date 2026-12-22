@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190.55" height="1683.78" viewBox="0 0 1190.55 1683.78" role="img"><title>Von SchILD 2 zu SchILD 3</title><rect x="0" y="0" width="1190.55" height="1683.78" rx="0" fill="#F2F6F8"/>
+<rect x="0" y="0" width="1190.55" height="174" rx="0" fill="#12283D"/>
+<rect x="0" y="0" width="14" height="174" rx="0" fill="#007D82"/>
+<text x="47" y="41.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#7DE1DD" text-anchor="start">UMSTIEGSFAHRPLAN  /  SCHULE &amp; SCHULLEITUNG</text>
+<text x="47" y="100.52" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" fill="#FFFFFF" text-anchor="start">Von SchILD 2 zu SchILD 3</text>
+<text x="49" y="142.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#D2E4ED" text-anchor="start">Den Produktivwechsel gemeinsam mit dem IT-Dienstleister planen.</text>
+<rect x="90" y="205" width="1010.55" height="146" rx="14" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="90" y="205" width="9" height="146" rx="4" fill="#007D82"/>
+<rect x="113" y="223" width="48" height="48" rx="24" fill="#007D82"/>
+<text x="137" y="254.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="174" y="252.72" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#142D43" text-anchor="start">Umstieg terminieren</text>
+<text x="174" y="291.84" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142D43" text-anchor="start">Parallelbetrieb zum Testen ist vorab möglich. Einen ruhigen Zeitpunkt für</text>
+<text x="174" y="324.84" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142D43" text-anchor="start">den endgültigen Wechsel abstimmen.</text>
+<path d="M595.275 351L595.275 379" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M595.275 379L587.6919998819272 366.0578939422786" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M595.275 379L602.8580001180727 366.0578939422786" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<rect x="90" y="385" width="1010.55" height="376" rx="15" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="90" y="385" width="1010.55" height="73" rx="14" fill="#007D82"/>
+<rect x="90" y="431" width="1010.55" height="27" rx="0" fill="#007D82"/>
+<text x="595.28" y="429.04" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">Sind in SchILD-NRW 2 alle Arbeiten abgeschlossen?</text>
+<rect x="125" y="480" width="18" height="18" rx="2" fill="#FFFFFF" stroke="#007D82" stroke-width="1.5"/>
+<text x="155" y="498" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" fill="#142D43" text-anchor="start">Alle Notendateien eingespielt?</text>
+<rect x="125" y="520.25" width="18" height="18" rx="2" fill="#FFFFFF" stroke="#007D82" stroke-width="1.5"/>
+<text x="155" y="538.25" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" fill="#142D43" text-anchor="start">Blockung in die Leistungsdaten überführt?</text>
+<rect x="125" y="560.5" width="18" height="18" rx="2" fill="#FFFFFF" stroke="#007D82" stroke-width="1.5"/>
+<text x="155" y="578.5" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" fill="#142D43" text-anchor="start">Keine Rückimporte in SchILD 2 mehr erforderlich?</text>
+<rect x="125" y="600.75" width="18" height="18" rx="2" fill="#FFFFFF" stroke="#007D82" stroke-width="1.5"/>
+<text x="155" y="618.75" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" fill="#142D43" text-anchor="start">Keine Exporte aus gewohnten Prozessen mehr nötig?</text>
+<rect x="125" y="641" width="18" height="18" rx="2" fill="#FFFFFF" stroke="#007D82" stroke-width="1.5"/>
+<text x="155" y="659" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" fill="#142D43" text-anchor="start">Kein komplexer Prozess steht unmittelbar bevor?</text>
+<rect x="117" y="704" width="461.16949999999997" height="40" rx="10" fill="#FFF1DF"/>
+<text x="130" y="730.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#A65813" text-anchor="start">NEIN: Arbeiten abschließen</text>
+<rect x="605.3805" y="704" width="468.16949999999997" height="40" rx="10" fill="#E7F5F3"/>
+<text x="623.38" y="730.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#246D4F" text-anchor="start">JA: Wechsel freigeben</text>
+<path d="M90 724L44 724" fill="none" stroke="#A65813" stroke-width="3" stroke-linecap="round"/>
+<path d="M44 724L44 276" fill="none" stroke="#A65813" stroke-width="3" stroke-linecap="round"/>
+<path d="M44 276L85 276" fill="none" stroke="#A65813" stroke-width="3" stroke-linecap="round"/>
+<path d="M85 276L72.05789394227858 283.58300011807273" fill="none" stroke="#A65813" stroke-width="3" stroke-linecap="round"/>
+<path d="M85 276L72.05789394227858 268.41699988192727" fill="none" stroke="#A65813" stroke-width="3" stroke-linecap="round"/>
+<path d="M775.275 761L775.275 790" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M775.275 790L767.6919998819272 777.0578939422786" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M775.275 790L782.8580001180727 777.0578939422786" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<rect x="90" y="797" width="1010.55" height="153" rx="14" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="90" y="797" width="9" height="153" rx="4" fill="#007D82"/>
+<rect x="113" y="815" width="48" height="48" rx="24" fill="#007D82"/>
+<text x="137" y="846.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="174" y="844.72" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#142D43" text-anchor="start">Datenbestand vorbereiten</text>
+<text x="174" y="883.84" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142D43" text-anchor="start">SchILD 2 sichern, bereinigen, prüfen und erneut sichern. Ab dem finalen</text>
+<text x="174" y="916.84" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142D43" text-anchor="start">Datenstand keine parallelen Änderungen mehr.</text>
+<path d="M595.275 950L595.275 978" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M595.275 978L587.6919998819272 965.0578939422786" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M595.275 978L602.8580001180727 965.0578939422786" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<rect x="90" y="984" width="1010.55" height="147" rx="14" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="90" y="984" width="9" height="147" rx="4" fill="#007D82"/>
+<rect x="113" y="1002" width="48" height="48" rx="24" fill="#007D82"/>
+<text x="137" y="1033.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="174" y="1031.72" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#142D43" text-anchor="start">Technischen Umstieg durchführen</text>
+<text x="174" y="1070.84" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142D43" text-anchor="start">SVWS-Server und SchILD 3 einrichten, Daten migrieren, Reports und</text>
+<text x="174" y="1103.84" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142D43" text-anchor="start">Dokumente übernehmen; Migrationslog prüfen.</text>
+<path d="M595.275 1131L595.275 1159" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M595.275 1159L587.6919998819272 1146.0578939422785" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M595.275 1159L602.8580001180727 1146.0578939422785" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<rect x="90" y="1165" width="1010.55" height="153" rx="14" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="90" y="1165" width="9" height="153" rx="4" fill="#007D82"/>
+<rect x="113" y="1183" width="48" height="48" rx="24" fill="#007D82"/>
+<text x="137" y="1214.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="174" y="1212.72" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#142D43" text-anchor="start">Gemeinsam testen und abnehmen</text>
+<text x="174" y="1251.84" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142D43" text-anchor="start">Anmeldung, Datenbestand und typische Schulprozesse in SchILD 3 sowie</text>
+<text x="174" y="1284.84" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142D43" text-anchor="start">den SVWS-Browserzugang prüfen. Sicherung kontrollieren.</text>
+<path d="M595.275 1318L595.275 1346" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M595.275 1346L587.6919998819272 1333.0578939422785" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<path d="M595.275 1346L602.8580001180727 1333.0578939422785" fill="none" stroke="#007D82" stroke-width="4" stroke-linecap="round"/>
+<rect x="90" y="1352" width="1010.55" height="145" rx="14" fill="#FFFFFF" stroke="#CCDCE3" stroke-width="1.5"/>
+<rect x="90" y="1352" width="9" height="145" rx="4" fill="#246D4F"/>
+<rect x="113" y="1370" width="48" height="48" rx="24" fill="#246D4F"/>
+<text x="137" y="1401.32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="174" y="1399.72" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#142D43" text-anchor="start">Produktivbetrieb freigeben</text>
+<text x="174" y="1438.84" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142D43" text-anchor="start">SchILD 3 und SVWS-Client nutzen. SchILD 2 nicht weiter produktiv</text>
+<text x="174" y="1471.84" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142D43" text-anchor="start">bearbeiten. Zuständigkeiten und Datensicherung klären.</text>
+<rect x="90" y="1523" width="1010.55" height="83" rx="12" fill="#12283D"/>
+<text x="595.28" y="1564.2" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">Ziel: ein eindeutiger, geprüfter Datenstand</text>
+<text x="595.28" y="1594.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#C9DDE7" text-anchor="middle">Bei Fehlern nicht freigeben – gemeinsam nachbessern und erneut prüfen.</text>
+<text x="90" y="1646.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#486274" text-anchor="start">Ergänzung: Technische Detailfolge auf dem Admin-Plakat.</text></svg>

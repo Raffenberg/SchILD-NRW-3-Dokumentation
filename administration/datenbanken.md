@@ -17,4 +17,6 @@ Eine Arbeitssicherung in derselben Serverumgebung ersetzt kein unabhängiges Bac
 
 ## Die Verbindung erhalten
 
-Die Anleitung [Die Datenbankverbindung durch Pings aufrechterhalten](/administration/datenbanken/datenbankverbindung-durch-automatische-pings-am-leben-erhalten-tutorial) beschreibt die entsprechende Einstellung in Admin.ini. Für die Begriffe und Rollen verwenden Sie [Datenbank, Benutzer und Ordner verstehen](/einstieg/grundlagen/faq).
+Einen Überblick über die automatisierte Sicherung, den AdminClient und das Anlegen einer Spiel-Datenbank bietet [Datensicherung und Testdatenbanken](/administration/installation/datensicherung).
+
+Die Anleitung [Die Datenbankverbindung durch Pings aufrechterhalten](/administration/datenbanken/datenbankverbindung-durch-automatische-pings-am-leben-erhalten-tutorial) beschreibt die entsprechende Einstellung in Admin.ini. Für die Begriffe und Rollen verwenden Sie [Datenbankschemata und Benutzer verstehen](/einstieg/grundlagen/faq).

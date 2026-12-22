@@ -1,18 +1,18 @@
 ---
-title: "Betriebe und weitere Adressen zuordnen"
+title: "Betriebe zuordnen"
 ---
 
-# Betriebe und weitere Adressen zuordnen
+# Betriebe zuordnen
 
 Ordnen Sie einer Schülerin oder einem Schüler weitere Adressen zu, etwa Ausbildungs- oder Praktikumsbetriebe. Pflegen Sie dazu Kontaktdaten, Ansprechpersonen und ergänzende Angaben.
 
-Unter *Schüler* ➜ **Weitere Adressen** lassen sich für den Schüler relevante Adressen anlegen. Sinnvoll ist dies, um etwa Ausbildungsbetriebe oder Praktikumsbetriebe zu hinterlegen. Auch andere für den Schüler relevante Adressen, die nicht unter "Erz. Berechtigte" passen, können hier angelegt werden.
+Unter *Schüler* ➜ **Betriebe** lassen sich für den Schüler relevante Adressen anlegen. Sinnvoll ist dies, um etwa Ausbildungsbetriebe oder Praktikumsbetriebe zu hinterlegen. Auch andere für den Schüler relevante Adressen, die nicht unter "Erz. Berechtigte" passen, können hier angelegt werden.
 
 ## Adressen einem Lernenden zuordnen
 
 [![Das Verwaltungsfenster zu "Weitere Adressen".](/bilder/schueler/weitere-adressen1.png)](/bilder/schueler/weitere-adressen1.png)
 
-*Das Verwaltungsfenster zu "Weitere Adressen".*
+*Das Verwaltungsfenster zu "Betriebe".*
 
 In diesem Fenster verwalten Sie die weiteren Adressen der ausgewählten Person. Zu Beginn sind noch keine weiteren Adressen zugeordnet.
 

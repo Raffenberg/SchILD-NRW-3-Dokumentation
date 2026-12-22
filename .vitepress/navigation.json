@@ -1489,16 +1489,64 @@
             "link": "/administration/installation",
             "items": [
               {
-                "text": "Hinweise für IT-Dienstleister",
+                "text": "Programmbausteine",
                 "link": "/administration/installation/hinweise-fuer-it-dienstleister"
               },
               {
-                "text": "Installation und Updates",
+                "text": "Systemvoraussetzungen",
+                "link": "/administration/installation/systemvoraussetzungen"
+              },
+              {
+                "text": "Umstieg vorbereiten",
+                "link": "/administration/installation/umstieg-vorbereiten"
+              },
+              {
+                "text": "Datenbankschemata und Benutzer",
+                "link": "/einstieg/grundlagen/faq"
+              },
+              {
+                "text": "Einzelplatzinstallation",
+                "link": "/administration/installation/einzelplatzinstallation"
+              },
+              {
+                "text": "Windows-Server und Clients",
                 "link": "/administration/installation/installation-svws-server-und-schild-nrw-3"
               },
               {
-                "text": "Häufige technische Fragen",
-                "link": "/einstieg/grundlagen/faq"
+                "text": "Zertifikate und Verbindung",
+                "link": "/administration/installation/zertifikate-und-verbindung"
+              },
+              {
+                "text": "Weitere Installationsmöglichkeiten",
+                "link": "/administration/installation/weitere-installationsmoeglichkeiten"
+              },
+              {
+                "text": "SVWS-Tools",
+                "link": "/administration/installation/svws-tools"
+              },
+              {
+                "text": "Arbeitsverzeichnis und Restarbeiten",
+                "link": "/administration/installation/arbeitsverzeichnis"
+              },
+              {
+                "text": "Datensicherung und Testdatenbank",
+                "link": "/administration/installation/datensicherung"
+              },
+              {
+                "text": "Updates und Logs",
+                "link": "/administration/installation/updates-und-logs"
+              },
+              {
+                "text": "Admin.ini",
+                "link": "/administration/installation/admin-ini"
+              },
+              {
+                "text": "Deinstallation",
+                "link": "/administration/installation/deinstallation"
+              },
+              {
+                "text": "Wichtige Links",
+                "link": "/administration/installation/wichtige-links"
               }
             ]
           },
