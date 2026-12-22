@@ -1,18 +1,37 @@
-# Installation und Betrieb vorbereiten
+---
+title: "Installation und Betrieb"
+---
 
-Bereiten Sie Programmbausteine, Datenbankrollen und Ordner vor. Der SVWS-Server muss bereitstehen, bevor SchILD-NRW 3 darauf zugreifen kann.
+# Installation und Betrieb
 
-## Voraussetzungen klären
+Planen Sie die Einrichtung von SchILD-NRW 3 und SVWS-Server gemeinsam mit der Schule und der zuständigen IT. Die folgenden Artikel führen von der Vorbereitung über die Installation bis zum laufenden Betrieb.
 
-- [Installation und Betrieb für IT-Dienstleister planen](/administration/installation/hinweise-fuer-it-dienstleister) für Zuständigkeiten, Programmbausteine und technische Grundlagen.
-- [Datenbank, Benutzer und Ordner verstehen](/einstieg/grundlagen/faq) für Datenbankschema, Benutzerrollen und Ordnerstruktur.
+## 1. Planung und Grundlagen
 
-## Installieren, verbinden und aktualisieren
+| Artikel | Inhalt |
+| --- | --- |
+| [Programmbausteine](/administration/installation/hinweise-fuer-it-dienstleister) | Zusammenspiel, Versionskompatibilität und Speicherorte |
+| [Systemvoraussetzungen](/administration/installation/systemvoraussetzungen) | Betriebssysteme, Ressourcen, Netzwerk und Rechte |
+| [Umstieg vorbereiten](/administration/installation/umstieg-vorbereiten) | Zeitpunkt des Produktivwechsels und Bereinigung der SchILD-2-Datenbank |
+| [Datenbankschemata und Benutzer](/einstieg/grundlagen/faq) | Technische Datenbankzugänge und persönliche SchILD-Benutzer |
 
-[SVWS-Server und SchILD-NRW 3 installieren](/administration/installation/installation-svws-server-und-schild-nrw-3) unterscheidet Einzelplatz und Windows-Server mit Clients. Die Anleitung beschreibt Zertifikate, Connection-Datei, Programmstart, Updates und Deinstallation.
+## 2. Installieren und einrichten
 
-Die [SVWS-Dokumentation](https://doku.svws-nrw.de/) behandelt Server und Webclient gesondert. Für vorhandene Daten folgen Sie [Datenbanken](/administration/datenbanken); bei Fehlern [Probleme und Support](/hilfe/probleme).
+Wählen Sie passend zur Infrastruktur eine Installationsform. Für den Mehrbenutzerbetrieb ist die Server-Client-Installation der typische Weg.
 
-## Ältere Werkzeuge einordnen
+- [Einzelplatzinstallation](/administration/installation/einzelplatzinstallation): SVWS-Server, MariaDB und SchILD-NRW 3 auf demselben Windows-Rechner.
+- [Windows-Server und Clients](/administration/installation/installation-svws-server-und-schild-nrw-3): Einrichtung im Verwaltungsnetz einschließlich der Ablaufplakate.
+- [Weitere Installationsmöglichkeiten](/administration/installation/weitere-installationsmoeglichkeiten): Linux, Container und getrennte Datenbankserver.
+- [Zertifikate und Verbindung](/administration/installation/zertifikate-und-verbindung): HTTPS und die Connection-Datei konfigurieren.
+- [SVWS-Tools installieren](/administration/installation/svws-tools): zusätzliche Webanwendungen und Startseite bereitstellen.
+- [Arbeitsverzeichnis und Restarbeiten](/administration/installation/arbeitsverzeichnis): Reports, Dokumente, Programmeinstellungen und Arbeitsplatztests.
 
-Die Notenerfassung mit GradeHub und WeNoM ist dem SVWS-Server zugeordnet. Einrichtung und Bedienung sind in der [SVWS-Dokumentation](https://doku.svws-nrw.de/) beschrieben; siehe auch [Noten mit GradeHub und WeNoM erfassen](/zeugnisse/noteneingabe).
+## 3. Betrieb und Wartung
+
+- [Datensicherung und Testdatenbank](/administration/installation/datensicherung): automatisierte und manuelle Sicherungen, Wiederherstellung und Spiel-Datenbank.
+- [Updates und Logs](/administration/installation/updates-und-logs): kompatible Versionen einspielen, Serverkonfiguration und Fehlerprotokolle prüfen.
+- [Admin.ini konfigurieren](/administration/installation/admin-ini): zentrale SchILD-Einstellungen.
+- [Programme deinstallieren](/administration/installation/deinstallation): bestehende Daten schützen.
+- [Wichtige Links](/administration/installation/wichtige-links): offizielle Dokumentationen, Releases und Support.
+
+Die weiterführenden Anleitungen unter [Datenbanken](/administration/datenbanken) und [Probleme und Support](/hilfe/probleme) helfen bei konkreten Arbeitsabläufen und Störungen.
