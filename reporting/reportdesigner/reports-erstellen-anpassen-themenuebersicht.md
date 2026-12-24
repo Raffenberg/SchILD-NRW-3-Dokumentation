@@ -50,7 +50,3 @@ Vorhandene Vorlagen an die eigene Schule anpassen
 - [Einen Report mit dem Berichtsassistenten erstellen](/reporting/reportdesigner/einen-neuen-report-mit-dem-berichtsassistenten-erstellen)´
 
 Ein Assistent unterstützt Sie bei der Erstellung einfacher Reports
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Reports_erstellen_%26_anpassen_Themen%C3%BCbersicht)

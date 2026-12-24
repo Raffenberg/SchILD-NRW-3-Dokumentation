@@ -61,7 +61,3 @@ Fotos von Lehrerinnen und Lehrern können über den Kamera-Button eingebunden we
 Bitte beachten Sie dabei, dass die Bilder (möglichst im jpg-Format) vorher in eine sinnvolle Größe gebracht werden.
 
 Über den Button mit dem Radiergummi werden Fotos gelöscht. Der Button mit dem Pinsel öffnet ein Fenster mit vier Bearbeitungsmöglichkeiten (Helligkeit, Kontrast, Sättigung und Drehung).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisdaten_(Lehrkr%C3%A4fte))

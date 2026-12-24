@@ -49,7 +49,3 @@ Gesperrte Telefonnummern werden in der Telefon-Datenquelle für Reports nicht be
 :::
 
 Das Feld **Für Weitergabe gesperrt** kann bearbeitet werden. Prüfen Sie bei Kontaktänderungen auch die zugehörige Weitergabeeinstellung.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Erz.-Berechtigte_/_Telefonnummern_(Sch%C3%BCler))

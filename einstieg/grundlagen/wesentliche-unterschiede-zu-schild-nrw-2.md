@@ -300,7 +300,3 @@ Beim Export nach ASDPC im Zuge der Statistik wird der Jahrgang automatisch korre
 ### Noteneingabe im SVWS-System
 
 Die Notenerfassung mit GradeHub und WeNoM ist dem SVWS-Server zugeordnet. Einrichtung und Bedienung sind in der [SVWS-Dokumentation](https://doku.svws-nrw.de/) beschrieben; siehe auch [Noten mit GradeHub und WeNoM erfassen](/zeugnisse/noteneingabe).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Wesentliche_Unterschiede_zu_SchILD-NRW_2)

@@ -15,7 +15,3 @@ Ein Klick auf *Verwaltung ➜ Hilfe* ➜ **Versionsgeschichte zeigen** öffnet d
 Hier können Anmerkungen zu Features und Fixes zu neuen und vergangenen Versionen nachgelesen werden.
 
 Die [Seite zur Versionsgeschichte](/schild3/schueler/versionsgeschichte-von-schild-nrw-3) befindet sich in dieser Dokumentation.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Versionsgeschichte_zeigen_(Verwaltung_Hilfe))

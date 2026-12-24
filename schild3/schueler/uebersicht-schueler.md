@@ -31,7 +31,3 @@ Wenn Sie **Sek II** auswählen, erscheint eine weitere Auswahlliste. Dort legen 
 Aktivieren Sie **Erste Spalte fixieren**, damit die Fächer und Kurse beim seitlichen Verschieben der Tabelle sichtbar bleiben. Nur die folgenden Spalten werden dann verschoben.
 
 **Nur Zeugnisfächer** zeigt eben nur die Fächer an, die in der Facheinstellung als Zeugnisfächer markiert sind.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=%C3%9Cbersicht_(Sch%C3%BCler))

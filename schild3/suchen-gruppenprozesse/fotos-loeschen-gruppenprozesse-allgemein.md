@@ -17,7 +17,3 @@ Dieser Gruppenprozess löscht die hinterlegten Bilder aller Personen in der aktu
 Sicherheitshalber sollte wie bei allein Löschvorgängen zuvor eine Datensicherung vorgenommen werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fotos_l%C3%B6schen_(Gruppenprozesse_Allgemein))

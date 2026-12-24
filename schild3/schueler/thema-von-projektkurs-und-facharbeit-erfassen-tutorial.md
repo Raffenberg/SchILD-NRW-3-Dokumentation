@@ -140,7 +140,3 @@ Im Anschluss kann die Teilleistung über *Schüler Akt. Halbjahr Leistungsdaten*
 Konsultieren Sie bei Bedarf die ausführlicheren Artikel zu *Teilleistungen* in dieser Dokumentation.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Thema_von_Projektkurs_und_Facharbeit_erfassen_(Tutorial))

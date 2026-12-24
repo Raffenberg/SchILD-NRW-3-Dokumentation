@@ -43,7 +43,3 @@ Das dritte EP-Jahr wird aber bei der Berechnung der Erfüllung der Vollzeitschul
 **Videotutorial**
 
 <iframe data-extension="youtube" width="560" height="315" src="//www.youtube-nocookie.com/embed/2DQO0IbGqXc?" frameborder="0" allowfullscreen="" v-pre=""></iframe>
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schulbesuchsjahre_neu_berechnen_(Gruppenprozesse_Allgemein))

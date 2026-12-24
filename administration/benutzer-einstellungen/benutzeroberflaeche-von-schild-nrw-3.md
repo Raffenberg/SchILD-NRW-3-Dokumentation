@@ -170,7 +170,3 @@ Eine Aktion suchen, ohne zuvor eine passende Auswahl getroffen zu haben.
 - [Auswahl](</schild3/suchen-gruppenprozesse.html> "Auswahl") – Suchen und Filtern von Datensätzen
 - [Gruppenprozesse](</schild3/gruppenprozesse.html> "Gruppenprozesse") – Arbeiten mit mehreren Datensätzen
 - [Tägliche Arbeiten mit SchILD-NRW 3](</schild3/> "Tägliche Arbeiten mit SchILD-NRW 3")
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Benutzeroberfl%C3%A4che_von_SchILD-NRW_3)

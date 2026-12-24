@@ -57,7 +57,3 @@ Die Bearbeitung der Floskeln läuft über den Reiter *Kataloge ➜ Floskeln bear
 :::
 
 Die Übernahme der Bemerkungen erfolgt durch Klicken auf die Schaltfläche **OK**.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zeugnisbemerkungen_eintragen_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

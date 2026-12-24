@@ -31,7 +31,3 @@ Nun können die Kompetenzen unter *Schüler ➜ Akt. Halbjahr* ➜ **Kompetenzen
 Beachten Sie, dass Ankreuzkompetenzen über die entsprechenden Fach- und Schulkonferenzen festgelegt werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Ankreuzkompetenzen_eintragen_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

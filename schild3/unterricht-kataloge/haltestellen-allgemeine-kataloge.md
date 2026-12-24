@@ -21,7 +21,3 @@ Anschließend kann unter *Schüler ➜ Individual-Daten I ➜ Haltestelle* auf d
 Durch das Plus **+** ist auch an dieser Stelle ein Eingeben von neuen Haltestellen möglich. Dies funktioniert zusätzlich zu der Möglichkeit über den Katalog.
 
 Neben den üblichen Sortiermöglichkeiten kann hier auch nach der Entfernung sortiert werden. Darüber hinaus kann auch die Sichtbarkeit an- und ausgeschaltet werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Haltestellen_(Allgemeine_Kataloge))

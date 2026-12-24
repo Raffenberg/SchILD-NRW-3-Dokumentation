@@ -85,7 +85,3 @@ Gebrauchsfertig und anpassbar
 - [Versionsgeschichte der Basisreportsammlung](/reporting/archiv/basisreportsammlung-versionsgeschichte)
 
 Vor dem Umzug nach GitHub
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreports_%26_Downloads_Themen%C3%BCbersicht)

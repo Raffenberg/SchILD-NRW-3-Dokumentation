@@ -61,7 +61,3 @@ Nicht jedes Zeugnisformular benötigt einen eigenen Kopf-Report; viele Formulare
 - [Inhalt und Layout von Zeugnissen konfigurieren](/reporting/zeugnisformulare/inhalt-layout-von-zeugnissen-konfigurieren)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zeugnisformulare_herunterladen_und_aktualisieren)

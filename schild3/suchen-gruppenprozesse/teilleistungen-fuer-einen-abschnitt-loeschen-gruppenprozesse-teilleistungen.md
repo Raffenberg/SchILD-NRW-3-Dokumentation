@@ -23,7 +23,3 @@ Danach werden für den gewünschten Abschnitt für alle im Container ausgewählt
 Berücksichtigen Sie, dass die Teilleistungen komplett aus den Leistungsdaten gelöscht werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Teilleistungen_f%C3%BCr_einen_Abschnitt_l%C3%B6schen_(Gruppenprozesse_Teilleistungen))

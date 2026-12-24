@@ -38,7 +38,3 @@ In Bezug auf Zeugnisse können zum Beispiel
 über einen Katalog vorbereitet werden.
 
 Bei vielen Arbeitsprozessen in SchILD-NRW gilt somit: Zuerst wird im Katalog vorbereitet, dann sind die Daten konkret bei Schülern oder Lehrkräften zu verwenden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Vom_Katalog_zum_Eintrag_(Einf%C3%BChrung))

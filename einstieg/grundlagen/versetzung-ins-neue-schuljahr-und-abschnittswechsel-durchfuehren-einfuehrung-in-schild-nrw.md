@@ -162,7 +162,3 @@ Die eventuell vorher noch vorhandenen Schüler in Abschlussklassen haben nun nic
 Die Eingangsjahrgänge der Schule sind nun leer, so dass die Schüler aus der *Neuaufnahme* über Gruppenprozesse *Aktiv* geschaltet werden und auf ihre vorgesehenen Klassen verteilt werden können.
 
 Über die entsprechenden Werkzeuge sind ebenfalls passende Fächer, Kurse und Lehrkräfte einzutragen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Versetzung_ins_neue_Schuljahr_und_Abschnittswechsel_durchf%C3%BChren_(Einf%C3%BChrung_in_SchILD-NRW))

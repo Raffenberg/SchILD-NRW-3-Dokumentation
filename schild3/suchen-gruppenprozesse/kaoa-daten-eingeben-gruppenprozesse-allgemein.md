@@ -23,7 +23,3 @@ Klicken Sie anschließend auf `Ausführen`.
 Eventuell weißt der Gruppenprozess auf Eingaben hin, die nicht den Vorgaben entsprechen - zum Beispiel, wenn bei einer konkreten eingegebenen Maßnahme ein *Freitext* erwartet wird.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=KAoA-Daten_eingeben_(Gruppenprozesse_Allgemein))

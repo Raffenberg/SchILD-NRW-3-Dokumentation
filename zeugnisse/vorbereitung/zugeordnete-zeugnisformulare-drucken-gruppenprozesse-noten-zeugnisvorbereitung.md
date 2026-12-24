@@ -54,7 +54,3 @@ Achten Sie darauf, dass der Druck für **die ganze Gruppe** aktiviert ist.
 - [Zeugnisformulare herunterladen und bereitstellen](/reporting/zeugnisformulare/zeugnisformulare-herunterladen-und-aktualisieren)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zugeordnete_Zeugnisformulare_drucken_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

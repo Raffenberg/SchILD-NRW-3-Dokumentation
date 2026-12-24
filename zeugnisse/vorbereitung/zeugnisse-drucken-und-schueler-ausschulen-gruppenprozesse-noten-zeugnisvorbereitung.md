@@ -77,7 +77,3 @@ Zeugnisdruck und Ausschulen sind abgeschlossen. Gegebenenfalls folgt noch die Be
 - [Zeugnisformulare herunterladen und bereitstellen](/reporting/zeugnisformulare/zeugnisformulare-herunterladen-und-aktualisieren)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zeugnisse_drucken_und_Sch%C3%BCler_ausschulen_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

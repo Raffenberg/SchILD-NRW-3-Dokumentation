@@ -123,7 +123,3 @@ Die Notenerfassung mit GradeHub und WeNoM ist dem SVWS-Server zugeordnet. Einric
 In SchILD gibt es bisher keine Möglichkeit, die Teilleistungen der Schüler in einer Übersicht angezeigt zu bekommen. Die Liste der Teilleistungen kann bei jedem Schüler bezüglich der jeweiligen Fächern aufgeklappt werden.
 
 Für eine Übersicht verwenden Sie einen Report, der die gewünschten Teilleistungen ausgibt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Teilleistungen_einrichten_und_verwalten_(Tutorial))

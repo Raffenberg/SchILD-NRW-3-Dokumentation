@@ -46,7 +46,3 @@ Fügen Sie die markierten Lehrkräfte zu einer allgemeinen Personengruppe hinzu.
 
 **Daten aus vorherigem Abschnitt übernehmen**
 Übernehmen Sie zeitabhängige Daten aus dem vorherigen Abschnitt in den aktuellen Abschnitt
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Kontextmen%C3%BC_(Lehrkr%C3%A4fte))

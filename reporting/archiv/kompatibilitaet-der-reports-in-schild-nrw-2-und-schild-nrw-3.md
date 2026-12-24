@@ -53,7 +53,3 @@ Enthält der Report eigene Datenquellen, welche in SchILD-NRW 3 nicht existieren
 Hierzu liegen keine Erfahrungen vor. Es ist aber zu erwarten, dass es zu ähnlichen Auswirkungen kommt, wie vorab beschrieben. Insbesondere bei erweiterten Funktionen von Elementen, die in beiden Reportdesignern vorhanden sind, sind Probleme zu erwarten. Ein Beispiel wäre hier die neue Möglichkeit, Label zu rotieren. Zudem gibt es Unterschiede zwischen den vordefinierten Pipelines in SchILD-NRW 2 und SchILD-NRW 3. Elemente, welche auf Daten dieser Pipelines zugreifen, finden keine passende Definition.
 
 Es ist deshalb zu empfehlen, vorhandene Reports aus SchILD-NRW 2 an SchILD-NRW 3 anzupassen, oder noch besser auf die optimierten Reports aus der Basisreportsammlung umzusteigen. Es ist jedoch nicht zu empfehlen, Reports aus SchILD-NRW 3 in SchILD-NRW 2 zu verwenden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Kompatibilit%C3%A4t_der_Reports_in_SchILD-NRW_2_und_SchILD-NRW_3)

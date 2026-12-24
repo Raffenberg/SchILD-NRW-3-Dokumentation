@@ -100,7 +100,3 @@ Die Floskel für SuS mit Förderschwerpunkt wurde angepasst: FSP: Lernen + zield
 - Änderungen für Druck in Dokumentenverwaltung
 - Anpassung der Rechtshilfebelehrung ("dehnen")
 - Separate Vorlage "GS-AnkreuzZeugnis_Mit_Erlaeuterung.rtm" (für Ausgabe eines Erläuterungsblattes am Ende) wird nicht mehr benötigt. Falls eine Datei "Kompetenz_Erlaeuterung.rtm" im Verzeichnis der Reportvorlage gefunden wird, wird diese automatsich am Ende jedes Zeugnisses geladen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Grundschulzeugnisse_Versionsgeschichte_(Tutorial))

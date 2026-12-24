@@ -36,7 +36,3 @@ End;
 Bitte beachten Sie, dass die Funktion beim letzten Datensatz nicht weiterspringen kann, dies muss u.U. berücksichtigt werden!
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=UeberspringeRecord)

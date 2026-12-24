@@ -28,7 +28,3 @@ Die Bögen liegen in zwei Formaten vor:
 Der Aufbau orientiert sich am Schnelleingabemodul. Bei der Aufnahme eines neuen Schulkindes muss das Sekretariat dadurch nicht zwischen unterschiedlich angeordneten Datenfeldern wechseln.
 
 Weitere Zugänge finden Sie unter [Basisreports auswählen und verwenden](/reporting/basisreports/basisreports-downloads-themenuebersicht) und [Serienbriefe einrichten und drucken](/reporting/serienbriefe/basisreportsammlung-serienbriefe).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Aufnahmeb%C3%B6gen)

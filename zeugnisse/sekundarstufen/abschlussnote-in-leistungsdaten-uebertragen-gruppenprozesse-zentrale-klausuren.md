@@ -25,7 +25,3 @@ Hiermit ist die Notengebung zur ZP 10/ZK abgeschlossen.
 :::
 
 Im Fall der ZP 10 sind nun die Notenmitteilungen zu drucken. Auf der [Seite des MSB für Schulverwaltungssoftware](<https://www.svws.nrw.de>) finden sich hierzu Reports zu Download (bei Erstellung dieses Artikels sind diese bei den SchILD-Reports unter *"Sekundarstufe I ➜ Einzelreports ➜ ZP 10-Formulare"* zu finden.)
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abschlussnote_in_Leistungsdaten_%C3%BCbertragen_(Gruppenprozesse_Zentrale_Klausuren))

@@ -21,7 +21,3 @@ Die Fehlstunden finden sich anschließend unter *Schüler ➜ Akt. Halbjahr ➜ 
 Wählen Sie zuerst unter **Verwaltung → Einstellungen → Globale Einstellungen → Fächer, Noten** im Bereich **Eingabemodus** den **Modus für Gesamtstunden**. Stellen Sie dort **Eingabe der Gesamt-Fehlstunden** ein. In diesem Modus erfassen Sie bereits aufsummierte Fehlstunden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fehlstunden-Summen_manuell_eingeben_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

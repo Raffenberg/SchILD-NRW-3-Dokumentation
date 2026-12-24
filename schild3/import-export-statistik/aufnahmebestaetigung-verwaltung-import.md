@@ -11,7 +11,3 @@ Lesen Sie die von Schüler Online bereitgestellte Datei mit Aufnahmebestätigung
 Hierbei wird eine Datei *Aufnahmen_SCHULNUMMER_DATUM.txt* erzeugt.
 
 Diese Datei kann in SchILD-NRW über *Verwaltung ➜ Import* ➜ **Aufnahmebestätigungen** eingelesen werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Aufnahmebest%C3%A4tigung_(Verwaltung_Import))

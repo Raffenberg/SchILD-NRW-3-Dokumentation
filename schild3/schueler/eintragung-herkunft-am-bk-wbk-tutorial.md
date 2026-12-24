@@ -53,7 +53,3 @@ Da es sich nicht um viele Schulen/Schulnummern handelt, fügen Sie einmal alle d
 Wenn Sie die Schule *Sonstige/keine Schule* eintragen, lässt sich die Schule natürlich auch nicht mit dem Pfeil in die *bisher besuchten Schulen* verschieben.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Eintragung_Herkunft_am_BK/WBK_(Tutorial))

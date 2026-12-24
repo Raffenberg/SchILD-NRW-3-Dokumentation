@@ -21,7 +21,3 @@ procedure FilterAdresse(aAdresse: String);
 Siehe „SelectAdressName“
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=FilterAdresse)

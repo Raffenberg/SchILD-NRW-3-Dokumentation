@@ -77,7 +77,3 @@ Im Ordner **Header_Footer** wird nun der passende Kopf gewählt.
 Der Schulkopf erscheint nun über dem aktuellen Report. Da er als **dynamischer Subreport** eingebunden ist, werden zukünftige Änderungen automatisch übernommen. So lassen sich Layout- oder Informationsanpassungen zentral pflegen, ohne jeden Report einzeln ändern zu müssen.
 
 Dies ist insbesondere bei einheitlich zu haltenden Reports (z. B. Listen, Serienbriefe, Zeugnisse) sinnvoll.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Einen_Subreport_dynamisch_in_einen_Report_einbinden)

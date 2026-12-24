@@ -41,7 +41,3 @@ Prüfen Sie Aufbewahrungsfristen und Archivierung vor dieser umfangreichen Lösc
 Nutzen Sie zur Datenpflege bitte die am Rechtsrahmen ausgerichtete automatische *Prüfungen von Löschfristen*, die Sie bei der Wahrung des Datenschutzes unterstützt.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Aufr%C3%A4umen_(Verwaltung_Werkzeuge))

@@ -33,7 +33,3 @@ Achten Sie besonders bei von anderen Schulen in höheren Jahrgängen übernommen
 Da Latinum, Graecum und Hebraicum nicht Teil des GeR sind, werden deren Haken bei Erfüllung ihrer Kriterien *nicht* automatisch gesetzt.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sprach-Referenzniveaus_ermitteln_(Gruppenprozesse_Allgemein))

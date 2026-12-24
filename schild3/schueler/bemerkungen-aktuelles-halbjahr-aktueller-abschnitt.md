@@ -39,8 +39,3 @@ Neue Floskeln können über *"Kataloge"* ➜ *"Floskeln bearbeiten"* zentral ang
 *Beispielergebnisse einer Bearbeitung.*
 
 Unter den Bemerkungen wird hier auch der Bereich für die *Zeugnis- und Abschlussdaten* des aktuellen Abschnitts eingeblendet.
-
----
-
-[Originalartikel im Wiki](<https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Bemerkungen_(Aktuelles_Halbjahr_/_Aktueller_Abschnitt>)
-

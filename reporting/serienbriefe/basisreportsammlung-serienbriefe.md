@@ -215,7 +215,3 @@ Mit Hilfe des Bearbeitungsfensters haben Sie die Möglichkeit, ohne den Report s
 - [Platzhalter für Serienbriefe](/reporting/serienbriefe/platzhalter)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Serienbriefe)

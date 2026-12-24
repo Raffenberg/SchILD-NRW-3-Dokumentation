@@ -21,13 +21,4 @@ Es wird eine Textdatei *Startklar_SCHULNUMMER.txt* erstellt, in der sich eine Ko
      Nachname;Vorname;Geburtsdatum;Schuljahr;Klasse;Parallelität;Geschlecht;Anmerkungen;Staatsangehörigkeit;Förderbedarf
      "Abel";"Sina";"15.05.2004";"2020/2021";"10";"c";"w";"";"1";"nein"
      "Adam";"Marie";"23.04.2005";"2020/2021";"10";"d";"w";"";"1";"nein"
-     "Adams";"Aaliya";"16.05.2005";"2020/2021";"10";"a";"w";"";"1";"ja" 
-
-
-
-
-
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Startklar_(Verwaltung_Export))
+     "Adams";"Aaliya";"16.05.2005";"2020/2021";"10";"a";"w";"";"1";"ja"

@@ -23,7 +23,3 @@ Legen Sie häufig verwendete Reports als Standard für Stammblatt und Schulbesch
 *Drucken von Standards im Bereich für Schüler.*
 
 Anschließend stehen die beiden Standards in der Schülerdatenübersicht unter **Schüler → Reports** direkt zur Auswahl bereit.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Direkter_Zugriff_auf_das_Sch%C3%BClerstammblatt_und_die_Schulbescheinigung)

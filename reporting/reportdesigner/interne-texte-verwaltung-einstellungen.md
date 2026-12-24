@@ -19,7 +19,3 @@ Legen Sie die Texte fest, die SchILD-NRW 3 beim Versand von Notendateien, Kennw�
 Die erzeugten Inhalte können als Anhang versendet werden; bei Reportausgaben wird beispielsweise das Dokument an die E-Mail angehängt.
 
 Für den Einzelversand lesen Sie [Einen Report per E-Mail versenden und teilen](/reporting/reportverwaltung/einen-report-per-e-mail-versenden-und-teilen), für schülerindividuelle Ausgaben [Reportausgaben als Serien-E-Mail versenden](/reporting/reportdesigner/serien-e-mail-versand).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Interne_Texte_(Verwaltung_Einstellungen))

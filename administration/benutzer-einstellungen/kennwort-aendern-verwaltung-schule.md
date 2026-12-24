@@ -22,7 +22,3 @@ Bestätigen Sie mit **OK**.
 Wählen Sie modernen Standards entsprechende Kennwörter.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Kennwort_%C3%A4ndern_(Verwaltung_Schule))

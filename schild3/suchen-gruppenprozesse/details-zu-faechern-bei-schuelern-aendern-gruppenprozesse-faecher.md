@@ -31,7 +31,3 @@ Die Felder, in die nichts eingetragen wurde, führen nicht zum Löschen der Info
 *Wählen Sie den Reiter **Leeren**, um Felder zum löschen auszuwählen.*
 
 Sie können über den Reiter **Leeren** auch Felder auswählen, die gelöscht werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Details_zu_F%C3%A4chern_bei_Sch%C3%BClern_%C3%A4ndern_(Gruppenprozesse_F%C3%A4cher))
