@@ -104,7 +104,3 @@ Wechseln Sie auf den Reiter **Verwaltung ➜ Export ➜ Schnittstelle SchILD-NRW
 ## Personengruppen drucken
 
 Verwenden Sie in Reports, in denen Personengruppen und die zugehörigen Personen aufgelistet werden sollen, die *Hauptdatenquelle* **Personengruppen** und die Unterdatenquelle **Personengruppen_Personen**.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Personengruppen_(Schulbezogene_Kataloge))

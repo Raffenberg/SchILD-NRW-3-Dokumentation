@@ -13,7 +13,3 @@ Dieser Gruppenprozess ermöglicht das automatische Setzen der Mahnungen bei der 
 Wird der Gruppenprozess angestoßen, erscheint eine Abfrage, ob die Mahnungen automatisch aufgrund mangelhafter Noten im letzten Halbjahreszeugnis gesetzt werden sollen.
 
 Nach der Bestätigung werden die Leistungsdaten durchsucht und beim betreffenden Schüler wird bei den Fächern mit *mangelhaften* oder *ungenügenden* Leistungen ein Häkchen in der Spalte "M", für Mahnung, gesetzt. Das Häkchen wird grün unterlegt, da die Mahnung den Erziehungsberechtigten durch das Zeugnis bereits mitgeteilt wurde.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Mahnungen_automatisch_setzen_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

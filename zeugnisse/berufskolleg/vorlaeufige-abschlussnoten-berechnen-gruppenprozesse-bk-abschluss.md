@@ -23,7 +23,3 @@ Manche Noten lassen sich nicht arithmetisch mitteln und sind daher trotz des Gru
 Die sich aus *gut (2)* und *befriedigend (3)* ergebende Gesamtnote kann SchILD-NRW nicht automatisch bestimmen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Vorl%C3%A4ufige_Abschlussnoten_berechnen_(Gruppenprozesse_BK-Abschluss))

@@ -62,7 +62,3 @@ Stellen Sie nach der Ausgabe wieder den aktuellen Abschnitt ein. Andernfalls kö
 :::
 
 Die Arbeitsschritte zeigt [Daten aus zurückliegenden Abschnitten drucken](/reporting/reportverwaltung/daten-aus-zurueckliegenden-abschnitten-drucken).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Men%C3%BCband_(Reportverwaltung))

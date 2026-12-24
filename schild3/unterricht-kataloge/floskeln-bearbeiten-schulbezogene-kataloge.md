@@ -148,7 +148,3 @@ Bei der fachbezogenen Leistungsentwicklung kann ein Jahrgang und ein Niveau verg
 Sollen Floskeln zum Beispiel als Zeugnisbemerkungen für ganze Schülergruppen eingetragen werden, sollte anstelle einer manuellen Eingabe bei jeder einzelnen Schülerin oder jedem einzelnen Schüler der entsprechende Gruppenprozess verwendet werden. Verwenden Sie *Gruppenprozesse ➜  Noten, Zeugnisvorbereitung* ➜ **Zeugnisbemerkungen eintragen**.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Floskeln_bearbeiten_(Schulbezogene_Kataloge))

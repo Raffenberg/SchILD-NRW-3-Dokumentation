@@ -42,7 +42,3 @@ Die Eingabe der Ergebnisse erfolgt durch Eintragung der Punkte (bzw. der Note) i
 Speichern Sie die fertig eingegebenen Ergebnisse mit **In Datenbank übernehmen**.
 
 Wenn Sie stattdessen **Abbrechen** wählen, fragt das Programm beim Schließen nochmals nach den Änderungen. Mit **Ja** übernehmen Sie die Daten, mit **Nein** verwerfen Sie die Änderungen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Pr%C3%BCfungsergebnisse_eingeben_(Gruppenprozesse_Abitur))

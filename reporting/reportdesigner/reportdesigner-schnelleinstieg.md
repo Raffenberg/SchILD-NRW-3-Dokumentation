@@ -72,7 +72,3 @@ Weiterführend: [Programmierung, Datenquellen und Subreports](/reporting/program
 - [Reports zwischen SchILD-NRW 2 und 3 umstellen](/reporting/archiv/kompatibilitaet-der-reports-in-schild-nrw-2-und-schild-nrw-3)
 
 Weiterführend: [Hilfe und Fortbildung zum Reportdesigner](/reporting/reportdesigner/reportdesigner-hilfe-wissen-themenuebersicht)
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Reportdesigner_-_Schnelleinstieg)

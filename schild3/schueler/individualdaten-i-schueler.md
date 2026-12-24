@@ -99,7 +99,3 @@ Zu beachten ist hier das Feld *Keine Auskunft an Dritte*. Wurde dieser Haken ges
 Wurde ein Foto gesetzt, wird dieses unten Rechts angezeigt.
 
 SchILD-NRW ordnet beim Speichern eine als zweite Staatsangehörigkeit eingetragene deutsche Staatsangehörigkeit automatisch an die erste Stelle. Erfassen Sie die tatsächlichen Staatsangehörigkeiten; Staatsangehörigkeit und Einwanderungsgeschichte sind getrennte Angaben.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Individualdaten_I_(Sch%C3%BCler))

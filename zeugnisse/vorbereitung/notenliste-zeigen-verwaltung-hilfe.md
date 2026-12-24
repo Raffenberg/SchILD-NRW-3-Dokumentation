@@ -13,7 +13,3 @@ title: "Zulässige Noten, Punkte und Kürzel anzeigen"
 Öffnen Sie **Verwaltung ➜ Hilfe ➜ Notenliste zeigen**. Das Fenster listet die in den Leistungsdaten zulässigen Noten und Punktwerte auf.
 
 Weiterhin werden die eventuell eintragbaren Kürzel aufgeführt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Notenliste_zeigen_(Verwaltung_Hilfe))

@@ -15,7 +15,3 @@ Erzeugt die Kopfzeile einer tabellarischen Leistungsübersicht. Dazu liest die P
 **Nach der Darstellung der Tabelle muss unbedingt die Prozedur `ResetFaechervorbelegung` aufgerufen werden!**
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Faechervorbelegen)

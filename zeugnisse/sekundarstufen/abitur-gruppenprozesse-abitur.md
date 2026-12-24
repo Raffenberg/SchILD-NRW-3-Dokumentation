@@ -26,7 +26,3 @@ Wurde über den Filter nur der **Jahrgang Q2** im Schülercontainer ausgewählt,
 - Abitur-Jahr setzen (für Statistik)
 
 Die Gruppenprozesse bilden in ihrer Reihenfolge den Verlauf des Abiturprozesses ab.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abitur_(Gruppenprozesse_Abitur))

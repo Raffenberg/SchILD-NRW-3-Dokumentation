@@ -63,7 +63,3 @@ Die Schüler können nun per weiterem Gruppenprozess ihren Einstiegsklassen zuge
 ## Videotutorial
 
 <iframe data-extension="youtube" width="560" height="315" src="//www.youtube-nocookie.com/embed/C6N7sdEIJu0?" frameborder="0" allowfullscreen="" v-pre=""></iframe>
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Neuaufnahmen_in_Schild-NRW_(Tutorial))

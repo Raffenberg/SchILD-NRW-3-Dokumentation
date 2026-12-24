@@ -66,7 +66,3 @@ Dieses Vorgehen wird für jede der zum Export ausgewählten Statistikdateien wie
 Ihre Dateien wurden exportiert und können nun im Statistikprogramm entsprechend des dortigen Verfahrens eingelesen werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Daten_Exportieren_(Verwaltung_Statistik_f%C3%BCr_IT-NRW))

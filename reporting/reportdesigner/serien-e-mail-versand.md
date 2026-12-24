@@ -53,7 +53,3 @@ Bei der Gruppierung nach `Lehrer.ID` erhält jede Lehrkraft eine eigene E-Mail. 
 ### Gruppe Schueler.SchulwechselNr
 
 Reports mit Gruppenwechsel LSchueler.SchulwechselNr werden per E-Mail an die jeweilige aufnehmende Schule versendet. Ein so versendeter Report darf pro Seite bzw. Gruppe nur Informationen zu Schülern enthalten, welche von der aufnehmenden Schule aufgenommen werden. In der Basisreportsammlung sind solche Reports mit dem Zusatz @aufnehmende Schule gekennzeichnet.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Serien-E-Mail-Versand)

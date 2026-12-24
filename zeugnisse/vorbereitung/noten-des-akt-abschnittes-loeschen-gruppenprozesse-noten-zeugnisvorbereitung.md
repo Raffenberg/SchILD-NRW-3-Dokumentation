@@ -27,7 +27,3 @@ Die Abbildung oben zeigt die Ansicht ohne Quartalsnotenauswahl. Bei aktivierter 
 Wie bei allen anderen Löschoperationen auch sollte zuvor eine Datensicherung in Erwägung gezogen werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Noten_des_akt._Abschnittes_l%C3%B6schen_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

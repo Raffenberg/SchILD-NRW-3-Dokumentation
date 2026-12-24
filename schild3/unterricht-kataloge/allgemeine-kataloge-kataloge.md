@@ -64,7 +64,3 @@ Ausblenden ist für nicht mehr benötigte Einträge sinnvoll, die für frühere 
 ### Excel-Export
 
 Die Kataloge können im Excel-Format exportiert werden, um außerhalb von SchILD-NRW verwendet zu werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Allgemeine_Kataloge_(Kataloge))

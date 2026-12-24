@@ -37,7 +37,3 @@ Es kann bei einem reprodzierbar auftretenden Fehler über diesen ein neues Proto
 :::
 
 Soll ein weiteres Transaktionsprotokoll erzeugt werden, muss die Protokollierung erneut aktiviert werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Transaktionsprotokoll_verwenden_(Verwaltung_Werkzeuge))

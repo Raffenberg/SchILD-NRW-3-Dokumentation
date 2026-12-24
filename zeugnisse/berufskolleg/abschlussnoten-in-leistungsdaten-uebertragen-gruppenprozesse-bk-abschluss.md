@@ -15,7 +15,3 @@ Die Abschlussnote überschreibt die bisherige **Note** unter **Schüler ➜ Akt.
 Wenn Sie danach unter **BK-Abschluss** erneut **Leistungsdaten holen** ausführen, wird die neue Abschlussnote aus den Leistungsdaten geholt. Sie überschreibt dann auch die zuvor geholte Note im Reiter **BK-Abschluss**.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abschlussnoten_in_Leistungsdaten_%C3%BCbertragen(Gruppenprozesse_BK-Abschluss))

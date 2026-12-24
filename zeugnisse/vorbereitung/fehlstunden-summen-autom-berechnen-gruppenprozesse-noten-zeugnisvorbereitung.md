@@ -28,7 +28,3 @@ Achten Sie darauf, dass
 2.  Denken Sie daran, dass nach dem Nachtragen von fachbezogenen Fehlstunden die Aufsummierung erneut auszuführen ist, um in Zeugniskonferenzen und auf auf den Zeugnissen die korrekten Fehlstunden vorliegen zu haben.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fehlstunden-Summen_autom._berechnen_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

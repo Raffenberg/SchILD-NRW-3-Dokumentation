@@ -64,7 +64,3 @@ Die Übergangsempfehlungen sind nun gesetzt.
 Wiederholen Sie diesen Vorgang für alle unterschiedlichen Übergangsempfehlungen und dann, sofern Sie klassenweise arbeiten, für andere Klassen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=%C3%9Cbergangsempfehlungen_in_Klasse_04_setzen_(Tutorial))

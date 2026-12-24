@@ -63,7 +63,3 @@ Die Sicherung wird nun vom Datenbankserver eingelesen... bitte warten Sie einen 
 **Technische Hintergrundinformation:** Bei den Funktionen *Datenbank sichern* und *Datenbank wiederherstellen* handelt es sich technisch um eine Migration, nicht um einen reinen Datenbankdump. Daher kann der Prozess auch ein paar Minuten dauern, anstatt wie bei einem reinen DB-Dump in Sekunden abzulaufen. Haben Sie einen Moment Geduld.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Datenbank_wiederherstellen_(Verwaltung_Datenbank))

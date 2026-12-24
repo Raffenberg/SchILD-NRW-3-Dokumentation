@@ -43,7 +43,3 @@ Anschließend wird auch hier wieder in einer Textdatei angegeben, welche Schüle
 Die genauen Ergebnisse der Berechnung können dann unter dem Karteireiter *Schüler ➜ Abitur* unten links unter *Block I* eingesehen werden.
 
 Für einen einzelnen Schüler kann der Prozess auch unter dem Karteireiter *Schüler ➜ Abitur* durch Klicken auf die Schaltfläche `Zulassung berechnen` initialisiert werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abitur-Zulassung_berechnen_(Gruppenprozesse_Abitur))

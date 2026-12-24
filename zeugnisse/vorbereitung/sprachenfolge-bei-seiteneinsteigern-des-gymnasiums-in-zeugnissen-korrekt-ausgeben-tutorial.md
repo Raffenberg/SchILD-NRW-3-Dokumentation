@@ -35,7 +35,3 @@ Die **zweite Fremdsprache** ist das von 6 bis 10 an der anderen Schule fertig be
 Gleichermaßen lassen sich weitere begonnene oder auch abgeschlossene Fremdsprachen eintragen.
 
 Tragen Sie das Referenzniveau manuell ein. Sofern ein Latinum, Greacum oder Hebraicum erreicht, tragen Sie dies ebenfalls - wie immer manuell - ein.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sprachenfolge_bei_Seiteneinsteigern_des_Gymnasiums_in_Zeugnissen_korrekt_ausgeben_(Tutorial))

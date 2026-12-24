@@ -39,7 +39,3 @@ Während des Exports kann es unter Umständen zu Fehlern kommen, zum Beispiel au
 ## Weiterverarbeitung im Zielsystem
 
 Bitte nutzen Sie die Dokumentation und den Support Ihrer Lernplattform für den Import. Klären Sie bitte ebenfalls mit dem Anbieter, welche Optionen beim Export zu wählen sind, um die Daten wie beabsichtigt verwenden zu können.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Export_f%C3%BCr_SDS_(MNS-Pro)(Verwaltung_Export))

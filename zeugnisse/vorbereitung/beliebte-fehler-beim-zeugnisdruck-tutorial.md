@@ -60,7 +60,3 @@ Beachten Sie, dass der Report im Anschluss nicht mehr zu SchILD-NRW2 kompatibel 
 Drucken Sie die Zeugnisse erst auf Normalpapier und kontrollieren Sie, ob alles korrekt ist. Finden Sie einen Fehler, drucken Sie das korrigierte Zeugnis nach und kontrollieren Sie erneut. Wenn alle Zeugnisse in Ordnung sind, folgt anschließend der Druck auf Zeugnispapier. Der erste Satz auf Normalpapier kann nun direkt zur Archivierung dienen und wird nicht vergessen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Beliebte_Fehler_beim_Zeugnisdruck_(Tutorial))

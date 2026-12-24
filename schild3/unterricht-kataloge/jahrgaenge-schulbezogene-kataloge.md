@@ -64,7 +64,3 @@ Wenn ein Folgejahrgang eingetragen ist, dann muss dies für alle bestehenden Jah
 - **Sichtbar** bestimmt, ob ein Jahrgang zur Auswahl steht. Wird ein Jahrgang nicht mehr benötigt, können Sie ihn ausblenden. Prüfen Sie vorher auch die vergangenen Lernabschnitte aktiver Schülerinnen und Schüler: Solange der Jahrgang dort noch benötigt wird, muss er sichtbar bleiben.
 
 - **Sortierung**: Hier kann, wie in allen Katalogen, die Reihenfolge der Anzeige bestimmt werden. Bitte beachten Sie in diesem Sonderfall den Zusammenhang mit der Spalte "chronologisch".
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Jahrg%C3%A4nge_(Schulbezogene_Kataloge))

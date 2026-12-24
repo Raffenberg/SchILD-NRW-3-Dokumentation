@@ -45,7 +45,3 @@ Nutzen Sie die Schnellzugriffe zum Zurücksetzen der Auswahl und zum Laden oder 
 - **Schüler mit Geschwistern** sucht nach übereinstimmendem **Nachnamen** und gleicher **Adresse**. Geschwister mit abweichendem Namen oder Wohnort können fehlen. Die Trefferliste bildet deshalb nicht jede Familiensituation vollständig ab.
 
 - Über **Papierkorb zeigen** werden alle Schüler mit einer Löschmarkierung gezeigt, die in der allgemeinen Schülerauswahl nicht mehr abrufbar sind. Ein Klick mit der rechten Maustaste auf einen Schüler öffnet das Kontextmenü, in dem der Eintrag **Löschmarkierung aufheben** den Schüler wieder zugänglich macht. Zum Löschen markierte Schüler können über die Funktion zur Prüfung der Löschfristen unter *Verwaltung ➜ Werkzeuge* dauerhaft gelöscht werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Men%C3%BCband_(Auswahl))

@@ -52,7 +52,3 @@ Die angelegten Einträge können dauerhaft bestehen bleiben. Zu jedem Abschnitts
 - [Den Zeugnisdruck vorbereiten](/reporting/zeugnisformulare/zeugnisse-themenuebersicht)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zeugnisvorlagen_zuordnen_(Schulbezogene_Kataloge))

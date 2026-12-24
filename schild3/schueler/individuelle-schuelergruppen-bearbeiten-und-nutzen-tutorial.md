@@ -79,7 +79,3 @@ Es stehen hier alle Schülergruppen zur Auswahl, auf die der gewählte Nutzer Zu
 Eine Wahl der Gruppe und ein Klick auf **Übernehmen** befüllt den Container mit den Schülern der Gruppe.
 
 Diese können nun über andere Prozesse weiterverarbeitet werden, z.B. kann mit einem Report eine Liste dieser Schüler gedruckt werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Individuelle_Sch%C3%BClergruppen_bearbeiten_und_nutzen_(Tutorial))

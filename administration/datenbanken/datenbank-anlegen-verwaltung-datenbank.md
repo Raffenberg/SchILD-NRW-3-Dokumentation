@@ -24,7 +24,3 @@ Der frühere Dialog unter Verwaltung Datenbank **Neue leere Datenbank anlegen** 
 - **Schulnummer**
 
 eine neue, leere Datenbank für diese Schule erzeugt werden, die sich dann befüllen lässt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Datenbank_anlegen_(Verwaltung_Datenbank))

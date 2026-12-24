@@ -25,7 +25,3 @@ Neue Datensätze werden wie üblich in SchILD über das **+** angelegt. Geben Si
 Unter *Aktuelle Adresse* lassen sich die Daten des Betriebs erfassen.
 
 Zu jeder Adresse können beliebig viele *Ansprechpartner* mit Name, Abteilung, Telefon, E-Mail hinzugefügt werden. Diese Ansprechpartner können dann auch den Schülern als Betreuer zugewiesen werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Allgemeine_Adressen_(Allgemeine_Kataloge))

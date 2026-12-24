@@ -192,7 +192,3 @@ Ist das Feld zu klein, ziehen sie das übergeordnete Feld *Fach* breiter, dann l
 In SchILD-NRW 3 werden die Jahrgänge **01 und 02** und die **EP-Jahre E1, E2 und E3** getrennt erfasst. Folgen Sie [Die Jahre der Schuleingangsphase eintragen](/schild3/schueler/eintragung-der-ep-jahre-tutorial). Der ältere Hinweis unten verwendet E2 noch als Jahrgang und beschreibt einen früheren Korrekturweg über **Individualdaten II**. Übertragen Sie diesen Korrekturweg nicht auf die aktuelle Erfassung.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Grundschulzeugnisse_Ankreuzzeugnis_(Tutorial))

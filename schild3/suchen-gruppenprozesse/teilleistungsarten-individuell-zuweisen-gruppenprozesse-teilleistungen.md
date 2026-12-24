@@ -39,7 +39,3 @@ Bei **Teilleistungsarten individuell zuweisen** wählen Sie Fach und Kursart dir
 *Ansicht der eingetragenen Teilleistungsarten im aktuellen Abschnitt des Schülers.*
 
 Im Beispiel sind den Schülern der Klasse 5b zwei vorbereitete Teilleistungsarten zugewiesen worden, die bei Klick auf das **+** beim Fach, hier **M**, im Reiter *Schüler ➜ aktueller Abschnitt* ➜ **Leistungsdaten** sichtbar werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Teilleistungsarten_individuell_zuweisen_(Gruppenprozesse_Teilleistungen))

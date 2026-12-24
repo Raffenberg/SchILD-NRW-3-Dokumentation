@@ -25,7 +25,3 @@ Für mehrere Lehrkräfte markieren Sie zuerst die gewünschten Personen. Klicken
 :::
 
 **Abgefragt** und **Zustimmung** sind getrennte Angaben. Setzen Sie eine Zustimmung nur entsprechend dem vorliegenden Nachweis; der Gruppenprozess erteilt keine Einwilligung im Namen der ausgewählten Lehrkräfte. Für die zulässige Verarbeitung von Beschäftigtendaten gelten insbesondere [VO-DV II und ihre Anlagen](https://bass.schule.nrw/1393.htm).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Einwilligungen_(Lehrkr%C3%A4fte))

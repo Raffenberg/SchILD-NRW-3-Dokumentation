@@ -25,7 +25,3 @@ Die Bezeichnungen sind nun übernommen.
 Zum Beispiel in *Verwaltung ➜ Einstellungen ➜ Vorschau* sind die Kürzel nun dem Semester hinzugefügt.
 
 Auch in der Kopfzeile von SchILD-NRW werden die Semesterkürzel korrekt angezeigt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sommer-_und_Wintersemester_an_WBKs_(Tutorial))

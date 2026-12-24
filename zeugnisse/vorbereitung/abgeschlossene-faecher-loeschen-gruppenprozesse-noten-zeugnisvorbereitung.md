@@ -26,7 +26,3 @@ Für eine einzelne Person öffnen Sie **Schüler → Übersicht**. Klicken Sie m
 - *Einzelnes abgeschlossenes Fach löschen*
 
 Weiterhin können über dieses Kontextmenü abgeschlossene Fächer geholt werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abgeschlossene_F%C3%A4cher_l%C3%B6schen_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

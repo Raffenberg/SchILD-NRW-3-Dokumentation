@@ -75,7 +75,3 @@ Dies macht hier im Beispiel bei Englisch für den E- oder G-Kurs die exklusiv zu
 Denken Sie daran, zum Abschluss der Arbeiten auf `In Leistungsdaten übernehmen` anzuklicken.
 
 Haben Sie Änderungen vorgenommen und nicht gespeichert, erscheint eine Textmeldung, in der nachgefragt wird, ob die Änderungen verworfen werden sollen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Kurse_zuweisen_(Gruppenprozesse_F%C3%A4cher))

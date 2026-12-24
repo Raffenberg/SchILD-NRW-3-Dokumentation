@@ -105,7 +105,3 @@ Schüler-Basisdaten und Schüler-Zusatzdaten können auch additiv importiert wer
 Falls bei einem Zweitimport Felder leer sind, die in SchILD-NRW 3 bereits gefüllt sind, bleiben die bestehenden Daten unverändert. So können Informationen gezielt ergänzt werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schnittstelle_SchILD_-_Vorbemerkungen)

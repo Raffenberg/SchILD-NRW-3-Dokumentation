@@ -25,7 +25,3 @@ Doppelt vorkommende Fächer, die sich durch die Kursart unterscheiden, gelten ni
 :::
 
 Gleichen Sie die vermuteten Doppelungen vor dem Löschen mit Kursart, Kurszuweisung und bereits eingetragenen Noten ab. Unterschiedliche Belegungen sind nicht allein wegen desselben Fachkürzels überflüssig. Der Prozess dokumentiert hier keine Regel, welcher von zwei widersprüchlich gefüllten Datensätzen erhalten bleibt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Doppelte_F%C3%A4cher_l%C3%B6schen_(Gruppenprozesse_F%C3%A4cher))

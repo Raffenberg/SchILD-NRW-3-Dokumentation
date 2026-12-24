@@ -1286,7 +1286,3 @@ Allgemeine Kursarten
 | AB4 | GK |
 | GKM | GK |
 | GKS | GK |
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schnittstellenbeschreibung)

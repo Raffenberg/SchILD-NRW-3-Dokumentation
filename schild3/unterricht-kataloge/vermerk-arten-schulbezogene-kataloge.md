@@ -47,7 +47,3 @@ Ein Klick auf das "-" **löscht** die angelegte Vermerkart nach Bestätigung ein
 ## Export in eine Excel-Tabelle
 
 Durch Klick auf "Excel-Export" und "Speichern" im folgenden Fenster kann die aktuelle Ansicht in eine **Excel-Tabelle** exportiert werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Vermerk-Arten_(Schulbezogene_Kataloge))

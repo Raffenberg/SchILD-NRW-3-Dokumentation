@@ -37,8 +37,3 @@ Wenn das Fenster zu klein ist, ziehen Sie erst ganz oben die Spalte *Fach* breit
 Nehmen Sie hier bitte den Artikel *Kataloge* **Ankreuzkompetenzen** sowie das Tutorial zu **Grundschulzeugnis Ankreuzzeugnis** zur Kenntnis.
 
 :::
-
----
-
-[Originalartikel im Wiki](<https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Kompetenzen_f%C3%BCr_Ankreuzzeugnisse_((Aktuelles_Halbjahr_/_Aktueller_Abschnitt)>)
-

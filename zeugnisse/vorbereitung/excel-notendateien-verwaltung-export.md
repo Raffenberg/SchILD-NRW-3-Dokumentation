@@ -82,7 +82,3 @@ Achten Sie bei aufgeteilten Dateien darauf, dass jede Datei die vollständige Ko
 Mit **Nicht vorhandene Einträge anlegen** wird ebendies getan. In der Praxis sollten Sie aber sicherstellen, dass die exportierten Daten so korrekt sind, dass keine neuen Einträge angelegt werden müssen.
 
 Klicken Sie auf **Importieren**, um die Notendateien einzulesen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Excel-Notendateien_(Verwaltung_Export))

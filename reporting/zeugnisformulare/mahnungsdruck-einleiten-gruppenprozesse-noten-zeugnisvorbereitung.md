@@ -11,7 +11,3 @@ Der Gruppenprozess bereitet die Schülerauswahl und die Mahndaten für Mahnbrief
 Öffnen Sie **Gruppenprozesse → Noten/Zeugnisvorbereitung → Mahnungsdruck einleiten**. Der Prozess unterstützt Mahnschreiben an Erziehungsberechtigte und die zugehörigen Übersichtslisten.
 
 Die Abläufe zum Setzen der Mahndaten und zum Drucken der weiterentwickelten Mahnberichte sind aufeinander abgestimmt. Verwenden Sie deshalb die vollständige Anleitung [Mahnbriefe drucken](/reporting/reportdesigner/mahnbriefe-drucken-tutorial), bevor Sie den Gruppenprozess mit den zugehörigen Reports einsetzen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Mahnungsdruck_einleiten_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

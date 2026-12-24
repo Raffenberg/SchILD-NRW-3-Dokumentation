@@ -29,7 +29,3 @@ Das Protokoll kann *gedruckt* oder als Textdatei *gespeichert* werden.
 Beachten Sie, dass die automatischen Werkzeuge als Unterstützung ohne Gewähr zu verstehen sind. Die Schule mit ihren jeweils Verantwortlichen trägt die Verantwortung für die Korrektheit im Rahmen der geltenden Prüfungsordnung aller Ergebnisse.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abschluss_berechnen_(Gruppenprozesse_Zentrale_Klausuren))

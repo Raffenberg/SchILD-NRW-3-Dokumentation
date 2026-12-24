@@ -29,7 +29,3 @@ Die Reportausgabe kann mit folgender Meldung abbrechen:
 ::: info Hinweis – Mehrere Bilder im Report
 Bei mehreren Bildern kann die Einstellung für alle Bilder erforderlich sein. Prüfen Sie gegebenenfalls, welche Bilder beziehungsweise Bildkombinationen den Fehler auslösen.
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Problem_bei_der_Verwendung_von_Grafiken_(Tutorial))

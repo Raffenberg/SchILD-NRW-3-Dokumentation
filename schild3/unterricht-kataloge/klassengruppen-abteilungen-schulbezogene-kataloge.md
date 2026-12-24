@@ -21,7 +21,3 @@ Legen Sie zuerst wie in SchILD üblich mit dem "**+**" eine Abteilung an, die si
 *Klassen zu einer Abteilung/Koordination hinzufügen.*
 
 Klicken Sie dann auf das kleine "**+**" vor der Abteilung und fügen Sie Klassen zu dieser hinzu. Diese sind ab nun mit der Abteilung verbunden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Klassengruppen/Abteilungen_(Schulbezogene_Kataloge))
