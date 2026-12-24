@@ -73,7 +73,3 @@ Hier können Sie auch die Unterrichtszeit anpassen. Beispiel: Im neuen Halbjahr 
 Sollten nun noch Veränderungen vorgenommen werden müssen, dann geschieht dies über den *Gruppenprozess ➜ Details zu Fächern bei Schülern ändern*. Hier können verschiedenste Änderungen erfolgen, Zusatzkräfte hinzu gefügt oder auch Einstellungen in Form von *Epochalunterricht*, *Unterricht nicht aufs Zeugnis* oder auch *fachbezogene Bemerkungen* für die Gesamtheit der Schülerinnen und Schüler angepasst werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Klassenunterrichte_anlegen_(Tutorial))

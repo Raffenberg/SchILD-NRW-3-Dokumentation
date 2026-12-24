@@ -23,7 +23,3 @@ Dies kann notwendig sein, wenn wegen Veränderungen in der Unterrichtsverteilung
 Ein weiterer Anwendungsfall wäre es, über eine Stundentafel jeweils allen Schülern eines Jahrgangs die epochal unterrichteten Fächer zuzuweisen und dann bei der jeweils zutreffenden Gruppe das nicht belegte Fach zu löschen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Einzelne_F%C3%A4cher_bei_Sch%C3%BClern_l%C3%B6schen_(Gruppenprozesse_F%C3%A4cher))

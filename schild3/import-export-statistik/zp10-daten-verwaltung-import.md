@@ -53,7 +53,3 @@ Mehr hierzu findet sich im Artikel zu diesem Reiter beziehungsweise in dem Artik
 Sind Datei und Fächer vorbereitet, öffnen Sie **Verwaltung → Import → ZP 10-Daten** und lesen die vorbereitete Textdatei ein.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=ZP10-Daten_(Verwaltung_Import))

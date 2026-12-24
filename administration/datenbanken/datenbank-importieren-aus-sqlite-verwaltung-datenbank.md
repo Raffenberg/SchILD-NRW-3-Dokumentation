@@ -89,7 +89,3 @@ Beenden Sie SchILD-NRW.
 Nach einem Neustart des Programms steht die importierte Datenbank zur Auswahl.  Wurde keine neue Datenbank erzeugt, steht die importierte Datenbank unter dem gewählten Namen zur Verfügung.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Datenbank_importieren_(aus_SQLite)_(Verwaltung_Datenbank))

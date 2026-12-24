@@ -39,7 +39,3 @@ Nutzen Sie vorprogrammierte Funktionen
 - [Einen Subreport dynamisch einbinden](/reporting/programmierung/einen-subreport-dynamisch-in-einen-report-einbinden)
 
 Gemeinsame Bestandteile zur Laufzeit nachladen
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Programmierung_%26_Sonderlogik_Themen%C3%BCbersicht)

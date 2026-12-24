@@ -99,7 +99,3 @@ Tauchen beim Import bei einzelnen Datensätzen Fehler auf, werden diese nun in e
 Dieses lässt sich *Drucken* oder als Textdatei *Speichern*.
 
 Nach dem Import sind **Fehlerprotokoll und Stichprobe der Zieldaten** zu prüfen; ein abgeschlossener Lauf belegt nicht die vollständige Übernahme aller Datensätze.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schnittstelle_SchILD-NRW_(Verwaltung_Export))

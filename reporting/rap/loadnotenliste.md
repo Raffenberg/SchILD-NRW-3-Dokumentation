@@ -19,7 +19,3 @@ Die zu ladende Textdatei muss pro Zeile ein Paar der Form 'Numerischer Wert=Klar
 | `aFilename` | Dateiname (incl.Pfad) der Textdatei |
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=LoadNotenliste)

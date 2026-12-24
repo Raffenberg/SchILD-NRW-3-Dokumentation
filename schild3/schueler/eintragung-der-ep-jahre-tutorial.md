@@ -43,7 +43,3 @@ Hierbei wird aus allen Lernabschnitten das höchste EP-Jahr in den Individualdat
 Achten Sie nach Möglichkeit darauf, dass einer weiterführenden Schule das korrekte EP-Jahr - zum Beispiel durch die Erziehungsberechtigten - gemeldet werden kann, damit dort das Ende der Schulpflicht korrekt berechnet werden kann.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Eintragung_der_EP-Jahre_(Tutorial))

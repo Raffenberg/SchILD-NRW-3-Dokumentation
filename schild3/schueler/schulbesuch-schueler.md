@@ -114,7 +114,3 @@ Die Eintragung von Links (Grundschulbesuch, andere vorherige Schulen) im oberen 
 Zusätzliche Eintragungen können über das Plussymbol **+** ergänzt werden.
 
 Die Auswahllisten der Abschlussarten berücksichtigen das **Entlassdatum**. Tragen Sie deshalb zuerst die zutreffenden Schulbesuchsdaten ein, wenn ein erwarteter Abschluss nicht angeboten wird.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schulbesuch_(Sch%C3%BCler))

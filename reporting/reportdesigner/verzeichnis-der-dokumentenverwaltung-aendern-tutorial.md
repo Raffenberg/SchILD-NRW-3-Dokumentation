@@ -42,7 +42,3 @@ Markieren Sie im Windows-Explorer die zu übertragenden Schüler-Unterordner und
 ::: warning Wichtig – Geänderte Dateimaske berücksichtigen
 Wenn sich der individuelle Schülerpfad durch die neue Dateimaske ändert, lassen sich die Dateien nicht allein durch Kopieren des alten Gesamtordners an den neuen Ort zuordnen. Berücksichtigen Sie dann auch die geänderte Unterordnerstruktur.
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Verzeichnis_der_Dokumentenverwaltung_%C3%A4ndern_(Tutorial))

@@ -37,7 +37,3 @@ Für eine ansehnlichere Formatierung empfiehlt es sich, den Bericht zunächst al
 Führen Sie vorher **Gruppenprozesse → Noten, Zeugnisvorbereitung → Fächer ohne Noten suchen** aus. Ergänzen Sie fehlende Noten, damit die Berechnung nicht an unvollständigen Leistungsdaten scheitert.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Versetzungs-Abschluss-berechnungen_(Gruppenprozesse_Lernabschnitte,_Versetzung))

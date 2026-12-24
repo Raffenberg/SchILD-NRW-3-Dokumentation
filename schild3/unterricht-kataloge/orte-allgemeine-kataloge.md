@@ -19,7 +19,3 @@ Verändern Sie bei der benutzerdefinierten Sortierung mit den Pfeilen links oben
 Wie in allen Katalogen lassen sich Einträge mit dem **+** und dem **-** hinzufügen und entfernen.
 
 Ein Klick auf *Excel-Export* erzeugt eine Excel-Liste der Katalogeinträge.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Orte_(Allgemeine_Kataloge))

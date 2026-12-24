@@ -21,7 +21,3 @@ In den meisten Fällen bietet es sich an die Sprachenfolge aus den Leistungsdate
 :::
 
 Weisen Sie eine gemeinsame Sprachenfolge nur einer Gruppe mit tatsächlich gleichem Beginn, Ende und gleicher Reihenfolge zu. Bei Schulwechseln sind Vorzeugnisse zu berücksichtigen. Ein Referenzniveau ergibt sich aus den belegten Voraussetzungen; siehe [GeR-Niveaus](/schild3/schueler/eingabe-der-ger-niveaus-tutorial).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sprachenfolge_zuweisen_(Gruppenprozesse_Allgemein))

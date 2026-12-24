@@ -25,7 +25,3 @@ Das Fenster zeigt die SchILD-Version und das Kompilierungsdatum sowie Copyright 
 *Informationen zur aktuell genutzten Version.*
 
 ::::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Info_(Verwaltung_Hilfe))

@@ -193,7 +193,3 @@ Hier wäre etwa bei einem Lernenden, der im laufenden Schuljahr die Schule wechs
 Achten Sie bei Abgangs- und Abschlusszeugnissen darauf, auch die *Sprachenfolge* überprüft und korrekt gesetzt/berechnet zu haben.**
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Aktuelles_Halbjahr_/_Aktueller_Abschnitt_(Sch%C3%BCler))

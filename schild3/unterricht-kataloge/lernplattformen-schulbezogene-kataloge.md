@@ -35,7 +35,3 @@ Der Katalog **Lernplattformen** bietet keine benutzerdefinierte Sortierung.
 Durch einen Doppelklick in das entsprechende Feld in der Spalte "Bezeichnung" kann die Bezeichnung bereits angelegter Lernplattformen geändert werden.
 
 Ein Klick auf das **-** löscht die angelegte Lernplattform nach Bestätigung einer Dialogabfrage.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Lernplattformen_(Schulbezogene_Kataloge))

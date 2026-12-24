@@ -59,7 +59,3 @@ In einem Report können Sie über die Datenquelle "Lehrerfunktionen" als Unterda
 Um die Reststunden passend einzustellen kann es helfen, sich aus den *zeitabhängigen Daten* heraus anzeigen zu lassen, in welchen Klassen- und Kursunterrichten eine Lehrkraft derzeit eingeplant ist.
 
 Klicken Sie für eine Übersicht auf **Unterricht zeigen**.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zeitabh%C3%A4ngige_Daten_(Lehrkr%C3%A4fte))

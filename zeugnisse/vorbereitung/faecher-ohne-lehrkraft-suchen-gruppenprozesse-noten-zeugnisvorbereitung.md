@@ -21,7 +21,3 @@ Diese Angaben werden direkt in einer Liste bereitgestellt. Diese kann gespeicher
 Prüfen Sie die Zuordnung der Lehrkräfte vor Beginn der Notenerfassung. Jede Lehrkraft muss den von ihr unterrichteten Fächern und Kursen korrekt zugeordnet sein.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=F%C3%A4cher_ohne_Lehrkraft_suchen_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

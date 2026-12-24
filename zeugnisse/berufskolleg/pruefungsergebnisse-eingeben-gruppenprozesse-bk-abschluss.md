@@ -15,7 +15,3 @@ Tragen Sie schriftliche Prüfungsnoten für eine ausgewählte Schülergruppe ein
 Über die **Sortierung** lässt sich nach einem *Fach* filtern, die Sortierung ist dann alphabetisch nach *Name*.
 
 Geben Sie die Noten je nach verwendetem Verfahren mit oder ohne Tendenzen ein, dann klicken Sie auf `In Datenbank übernehmen`. Die Noten werden nun bei den Schülern eingetragen. Ein Klick auf *Abbrechen* beendet den Prozess, ohne Änderungen an der Datenbank vorzunehmen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Pr%C3%BCfungsergebnisse_eingeben_(Gruppenprozesse_BK-Abschluss))

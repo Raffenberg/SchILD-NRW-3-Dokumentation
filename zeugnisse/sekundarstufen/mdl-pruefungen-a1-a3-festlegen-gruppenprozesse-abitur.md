@@ -26,7 +26,3 @@ Die festgesetzten Prüfungen können dann unter dem Karteireiter "Abitur" einges
 
 - M**B**P steht für mündliche **Bestehens**prüfung
 - M**F**P steht für mündliche **freiwillige** Prüfung
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Mdl._Pr%C3%BCfungen_A1-A3_festlegen_(Gruppenprozesse_Abitur))

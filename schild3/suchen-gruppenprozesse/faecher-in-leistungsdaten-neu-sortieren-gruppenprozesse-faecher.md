@@ -25,7 +25,3 @@ SchILD-NRW sortiert die Fächer dabei nach der Einstellung des Statistik-Jahrgan
 :::
 
 Bei einer großen Schülergruppe können Sie den Gruppenprozess auch nacheinander für einzelne Klassen ausführen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=F%C3%A4cher_in_Leistungsdaten_neu_sortieren_(Gruppenprozesse_F%C3%A4cher))

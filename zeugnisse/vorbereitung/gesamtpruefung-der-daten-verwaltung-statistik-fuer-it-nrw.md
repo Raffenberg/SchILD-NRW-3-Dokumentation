@@ -108,7 +108,3 @@ Wiederholen Sie den Vorgang des Prüfens und des Bereinigens der Fehler so oft w
 Es kann sich empfehlen, zu unterschiedlichen Zeiten des Schuljahres die Gesamtprüfung laufen zu lassen, auch wenn die Statistik noch nicht anliegt. Ein guter Zeitpunkt wäre etwa nach dem Abschluss des jährlichen Neuaufnahmeprozesses kurz nach Beginn des neuen Schuljahres, um dann schon eventuell fehlende oder fehlerhafte Daten bei Schülern oder Lehrkräften aufzuspüren.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Gesamtpr%C3%BCfung_der_Daten_(Verwaltung_Statistik_f%C3%BCr_IT-NRW))

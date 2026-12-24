@@ -42,7 +42,3 @@ Der zweite Bereich im Menüband ist *"Suchen, filtern und sortieren"*.
 Der Bereich "Andere" enthält die Funktion "**Wiedervorlage anzeigen**". Damit wird die Maske zur Verwaltung der Wiedervorlagen aufgerufen.
 
 Im Bereich **Drucken** stehen **Drucken** und **Reports** zur Verfügung. Damit geben Sie Dokumente für einzelne Personen oder Listen für die aktuell gefilterte Schülergruppe aus.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Men%C3%BCband_(Sch%C3%BCler))

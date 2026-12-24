@@ -27,7 +27,3 @@ Weiterhin lässt der Haken entscheiden, ob *Vorhandene Daten löschen* angehakt 
 Wenn Sie *Noten ignorieren, nur Fächer holen* anwählen, werden nur die Fächerstrukturen bei den Schülern angelegt, ohne auch Noten einzutragen. Diese Schaltfläche kann genutzt werden, um vor dem Holen von Noten sicher zu gehen, dass die Fächer auch alle angelegt sind.  
 
 Wollen Sie die ZP-Teilnoten in den Reiter *ZP 10/ZK* holen, wird der folgende Gruppenprozess verwendet, wenn diese Noten als Teilleistungen erfasst wurden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Leistungsdaten_holen_(Gruppenprozesse_Zentrale_Klausuren))

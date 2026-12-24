@@ -53,7 +53,3 @@ Eine komplette Plausibilitätsprüfung, wie in ASDPC32, ist hier nicht möglich,
 Bewerten Sie verbleibende Meldungen anhand der Eintragungshilfen und korrigieren Sie die betroffenen Ausgangsdaten. Ein erzeugbarer Export bedeutet noch nicht, dass die Statistik abgabefähig ist.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fehlerprotokoll_anzeigen_(Verwaltung_Statistik_f%C3%BCr_IT-NRW))

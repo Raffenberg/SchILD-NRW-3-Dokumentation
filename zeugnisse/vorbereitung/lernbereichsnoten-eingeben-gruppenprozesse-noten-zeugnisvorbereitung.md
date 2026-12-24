@@ -31,7 +31,3 @@ Diese Noten müssen für den Bereich *Gesellschaftswissenschaften* und *Naturwis
 Lassen Sie zunächst den Gruppenprozess Versetzungs-/Abschluss-Berechnung durchlaufen und merken Sie sich die Schüler, bei denen angegeben wird, dass eine Berechnung wegen fehlender Lernbereichsnoten nicht möglich ist. So minimieren Sie die Anzahl der einzutragenden Lernbereichsnoten. Nehmen Sie hier auch im Reiter *Auswahl* den *Schülerfilter* zur Kenntnis.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Lernbereichsnoten_eingeben_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

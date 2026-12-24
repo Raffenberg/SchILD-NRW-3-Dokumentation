@@ -103,7 +103,3 @@ Wenn Sie einzelne Teilleistungen nachtragen oder einer Teilgruppe andere Teillei
 *Starten des Gruppenprozesses über 'Ausführen.*
 
 Klicken Sie oben auf `Ausführen`, um den konfigurierten Gruppenprozess zu starten.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=F%C3%A4cher_und_Teilleistungen_f%C3%BCr_ZP_10_und_ZK_(Tutorial))

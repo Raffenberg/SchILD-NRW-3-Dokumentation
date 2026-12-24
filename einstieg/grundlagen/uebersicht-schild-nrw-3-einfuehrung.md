@@ -56,7 +56,3 @@ Beziehen Sie [SchILD-NRW 3](<https://svws.nrw.de>) kostenfrei über die Webseite
 [![Übersicht der Infrastruktur zur Schulverwaltungssoftware. SchILD-NRW 3 benötigt den zuvor installierten SVWS-Server. Dieser bringt den über den Browser zu verwendenden SVWS-WebClient mit.](/bilder/grundlagen/svws-server-landing-page.png)](/bilder/grundlagen/svws-server-landing-page.png)
 
 *Übersicht der Infrastruktur zur Schulverwaltungssoftware. SchILD-NRW 3 benötigt den zuvor installierten SVWS-Server. Dieser bringt den über den Browser zu verwendenden SVWS-WebClient mit.*
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=%C3%9Cbersicht:_SchILD-NRW_3_(Einf%C3%BChrung))

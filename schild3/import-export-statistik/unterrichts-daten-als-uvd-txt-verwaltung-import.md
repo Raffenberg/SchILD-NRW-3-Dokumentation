@@ -29,7 +29,3 @@ Geben Sie nach dem Anwählen des Menüpunktes den Speicherpfad der UVD.TXT an.
 Eine Aktivierung der Option **In Sekundarstufe II Kurse anlegen** ist eventuell nicht sinnvoll, wenn diese durch den Import aus den Programmen LuPO bzw. Kurs42 übernommen werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Unterrichts-Daten_als_UVD-TXT_(Verwaltung_Import))

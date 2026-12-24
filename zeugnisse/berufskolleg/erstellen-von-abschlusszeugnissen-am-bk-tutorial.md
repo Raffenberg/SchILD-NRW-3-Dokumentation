@@ -71,7 +71,3 @@ Der Zeugnisdruck ist jeweils getrennt für den konkreten Abschluss beziehungswei
 - [Zeugnisformulare herunterladen und bereitstellen](/reporting/zeugnisformulare/zeugnisformulare-herunterladen-und-aktualisieren)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Erstellen_von_Abschlusszeugnissen_am_BK_(Tutorial))

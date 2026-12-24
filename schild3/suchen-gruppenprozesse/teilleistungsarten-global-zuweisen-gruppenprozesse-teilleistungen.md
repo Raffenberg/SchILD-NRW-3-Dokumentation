@@ -29,7 +29,3 @@ Im Beispiel hier wird also die Teilleistungsart "KA 3" (für "Klassenarbeit 3") 
 Berücksichtigen Sie, dass bei diesem Gruppenprozess nicht nach Fächern oder Kursarten unterschieden wird, es wird jedem Fach in den Leistungsdaten der Schüler die entsprechende Teilleistungsart zugewiesen. Die Teilleistungen lassen sich global nicht so einfach wieder entfernen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Teilleistungsarten_global_zuweisen_(Gruppenprozesse_Teilleistungen))

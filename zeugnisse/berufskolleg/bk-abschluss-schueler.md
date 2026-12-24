@@ -115,7 +115,3 @@ Hierbei wird die alte Halbjahresnote nun mit der Abschlussnote überschrieben.
 Beachten Sie, dass die automatischen Werkzeuge als Unterstützung ohne Gewähr zu verstehen sind. Die Schule mit ihren jeweils Verantwortlichen trägt die Verantwortung für die Korrektheit im Rahmen der geltenden Prüfungsordnung aller Ergebnisse.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=BK-Abschluss_(Sch%C3%BCler))

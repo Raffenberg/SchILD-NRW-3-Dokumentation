@@ -24,7 +24,3 @@ Dies ist der frühere Arbeitsweg. Die heutige Zuordnung von Statistikjahrgang un
 ## Bedeutung für die weitere Schullaufbahn
 
 Der damalige Hinweis bezeichnete den Wert als nicht statistikrelevant, wies aber auf seine Berücksichtigung bei der Berechnung der Schulbesuchsjahre hin. Der Verbleib in der Schuleingangsphase musste deshalb korrekt erfasst und an weiterführende Schulen kommuniziert werden, da er sich auf das Ende der Vollzeitschulpflicht auswirken konnte.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Grundschulzeugnisse_Ankreuzzeugnis_(Tutorial))

@@ -84,7 +84,3 @@ Wenn Sie die Wirkung einer Option noch nicht kennen, können Sie sie anhand der 
 *Das Ergebnis.*
 
 Kontrollieren Sie das Ergebnis. Entscheiden Sie, ob der Report für Ihre Schule verwendbar ist, ob Sie ihn [anpassen](/reporting/reportdesigner/einen-vorhandenen-report-anpassen) möchten oder ob Sie einen anderen Report benötigen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Reports_in_die_Reportverwaltung_einf%C3%BCgen)

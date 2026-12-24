@@ -119,8 +119,3 @@ Der Report ist nun entsprechend hinterlegt.
 *Aufruf der gesetzten Reports im Reiter **Schüler**.*
 
 Im Reiter **Schüler** lassen sich die Reports nun im Kopfband im Bereich *Drucken* über einen Klick auf `Schulbescheinigung` oder `Stammblatt` direkt aufrufen.
-
----
-
-[Originalartikel im Wiki](<https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Tipps_zur_Bedienung_(Einf%C3%BChrung_in_SchILD-NRW))>)
-

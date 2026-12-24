@@ -172,8 +172,3 @@ Jede Zeile zeigt eine vollständige Einstellung und ihre Wirkung. Bei frei wähl
 Ein Lehrerkürzel wie `MUST` wird bei den Unterschriften gemäß den Namensoptionen aufgelöst und kann beispielsweise als „Dr. M. Mustermann, StR“ erscheinen. Ein optionaler Funktionszusatz folgt durch Komma getrennt in Klammern, zum Beispiel `MUST,(Schulleiterin)`.
 
 Die bisherige Beschreibung nennt bei `UnterschriftenVorsitzZAA=I` außerdem die abweichende Bezeichnung `UnterschriftenZAAText`. Prüfen Sie die tatsächlich verwendete Bezeichnung in der mitgelieferten INI-Datei.
-
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Inhalt_%26_Layout_von_Zeugnissen_konfigurieren)

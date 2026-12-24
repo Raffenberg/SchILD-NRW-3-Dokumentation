@@ -55,7 +55,3 @@ Wiederbeginn des Unterrichts am 10. Februar 2006 um 8:00 Uhr.
 ```
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=ZeugnisParameter)

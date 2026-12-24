@@ -15,7 +15,3 @@ Beim Anlegen und Bearbeiten von Floskeln im entsprechenden Katalog kann mit Plat
 In Einzelfällen, zum Beispiel nach dem Import einer neuen Floskelliste, funktioniert diese automatische Ersetzung nicht.
 
 Ist dies der Fall, kann sie durch den Gruppenprozess "Platzhalter in Memofeldern ersetzen" angestoßen werden. Dieser ist im Gruppenprozessbereich "Noten, Zeugnisvorbereitung" zu finden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Platzhalter_in_Memo-Feldern_ersetzen_(Gruppenprozesse_Noten,_Zeugnisvorbereitung))

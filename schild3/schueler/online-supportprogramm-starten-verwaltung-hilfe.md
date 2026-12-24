@@ -37,7 +37,3 @@ Achten Sie bitte darauf, nicht auf eventuelle Phishingangriffe hereinzufallen, d
 :::
 
 Über das Zahnrad oben rechts lassen sich auch Konfigurationseinstellungen für Audio und Video vornehmen, so dass der TeamViewer zusätzlich als Werkzeug für eine Videokonferenz dient.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Online-Supportprogramm_starten_(Verwaltung_Hilfe))

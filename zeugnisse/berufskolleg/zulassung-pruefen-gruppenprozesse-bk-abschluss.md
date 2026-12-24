@@ -21,7 +21,3 @@ Sinnvolle Ergebnisse erhalten Sie in diesem Gruppenprozess nur, wenn eine Schül
 Wird ein Abitur als Abschluss angestrebt, ist das Verfahren hierzu im Reiter *Schüler ➜ Abitur* durchführen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zulassung_pr%C3%BCfen(Gruppenprozesse_BK-Abschluss))

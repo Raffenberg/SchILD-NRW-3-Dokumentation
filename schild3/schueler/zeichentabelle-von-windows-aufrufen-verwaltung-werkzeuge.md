@@ -25,7 +25,3 @@ Suchen Sie nun Ihr Zeichen und fügen sie es ein beziehungsweise kopieren Sie es
 Prüfen Sie, ob beim Suchen im Sekretariat nach "Emil" das "i" als "Ĩ", "ĩ", "Ī", "ī", "Ĭ", "ĭ", "Į", "į" oder "İ" geschrieben wurde?
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zeichentabelle_von_Windows_aufrufen_(Verwaltung_Werkzeuge))

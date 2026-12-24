@@ -37,7 +37,3 @@ Klicken auf `OK` bewirkt dann, dass bei allen im Container ausgewählten Schüle
 Wie bei allen anderen Löschoperationen auch sollte zuvor eine Datensicherung durchgeführt werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Abschnittsdaten_l%C3%B6schen_(Gruppenprozesse_Lernabschnitte,_Versetzung))

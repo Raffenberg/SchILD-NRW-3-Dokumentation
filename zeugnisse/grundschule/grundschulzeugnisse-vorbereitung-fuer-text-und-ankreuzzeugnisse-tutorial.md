@@ -314,8 +314,3 @@ Haben Sie diese Vorbereitungen für SchILD-NRW getroffen, können nun die *Textz
 ## Anhang: Konfiguration des Erscheinungsbildes von Zeugnissen
 
 Nehmen Sie im Rahmen der Vorbereitung von Grundschulzeugnissen den Anhang zur [Konfiguration des Erscheinungsbildes von Grundschulzeugnissen](/zeugnisse/grundschule/grundschulzeugnisse-konfiguration-des-erscheinungsbildes-von-zeugnissen-tutorial) zur Kenntnis.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Grundschulzeugnisse_Vorbereitung_f%C3%BCr_Text-_und_Ankreuzzeugnisse_(Tutorial))
-
