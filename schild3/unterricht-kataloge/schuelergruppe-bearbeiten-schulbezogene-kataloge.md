@@ -55,7 +55,3 @@ Durch einen Doppelklick in das entsprechende Feld in der Spalte "Bezeichnung" ka
 Ein Klick auf das "-" **löscht** die angelegte Schülergruppe nach Bestätigung einer Dialogabfrage.
 
 Im Fenster "Mitglieder der Gruppe" können durch einen Klick auf "Markierte Schüler aus der Gruppe entfernen" diejeningen Schülerinnen und Schüler **aus der Gruppe gelöscht** werden, vor deren Namen ein Häkchen gesetzt wurde.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Sch%C3%BClergruppe_bearbeiten_(Schulbezogene_Kataloge))

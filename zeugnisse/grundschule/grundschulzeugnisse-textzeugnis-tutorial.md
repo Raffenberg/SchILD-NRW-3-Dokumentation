@@ -230,7 +230,3 @@ Sind Sie nicht sicher, wie die Zeugnisse aussehen werden, wählen Sie *erst Vors
 Im allgemeinen Artikel zum Zeugnisdruck finden sich [typische Fehler](</einstieg/grundlagen/zeugnisvorbereitungen-und-zeugnisdruck-einfuehrung-in-schild-nrw#haufige-fehler-beim-zeugnisdruck>), die beim Druck auftreten können. Einige von diesen könnten auch in der Grundschule für Neudrucke sorgen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Grundschulzeugnisse_Textzeugnis_(Tutorial))

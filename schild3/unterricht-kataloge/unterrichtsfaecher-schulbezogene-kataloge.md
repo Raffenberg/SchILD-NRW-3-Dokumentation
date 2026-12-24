@@ -169,7 +169,3 @@ Klicken Sie auf `Excel-Export` und es öffnet sich ein Fenster, in dem Sie eine 
 Die aktuelle Aufnahme zeigt unter **Sonstige Einstellungen** getrennte Optionen für **Auf Zeugnis**, **Ist Prüfungsordnungs-relevant** und **Bei „abgeschlossene Fächer holen“ berücksichtigen**. Prüfen Sie die für den jeweiligen Zweck passende Kennzeichnung.
 
 Im Fächerkatalog steht die Option **Ist prüfungsordnungsrelevant** zur Verfügung. Ordnen Sie das Fach entsprechend seiner Funktion im jeweiligen Bildungsgang zu; die Option ersetzt nicht die Zuordnung der [passenden Prüfungsordnung](/zeugnisse/pruefungsordnungen).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Unterrichtsf%C3%A4cher_(Schulbezogene_Kataloge))

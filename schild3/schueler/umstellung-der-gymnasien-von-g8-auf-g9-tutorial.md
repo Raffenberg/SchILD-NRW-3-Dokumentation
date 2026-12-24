@@ -131,7 +131,3 @@ Bei Schülern, die im laufenden Schuljahr eine Klasse zurückgehen und bei Schü
 Denken Sie bei diesen SuS auch daran, das neue *Abschlussdatum* zu berechnen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Umstellung_der_Gymnasien_von_G8_auf_G9_(Tutorial))

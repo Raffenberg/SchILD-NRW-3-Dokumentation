@@ -11,7 +11,3 @@ Text- und CSV-Dateien aus Im- und Exporten können Sie mit einem Tabellenkalkula
 Auch reine Texteditoren können bei der Arbeit mit den Textdateien nützlich sein. Das bei Windows mitgelieferte *Notepad* ist oft schon ausreichend, *Notepad++* bringt weitaus umfassendere Features mit.
 
 Zur Auswertung der Daten lohnt sich ein Blick auf die Diagramm- und Statistikfunktionen der Tabellenkalkulationsprogramme. Auch ein Blick auf Pivot-Tables kann hier neue Möglichkeiten eröffnen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Weitere_Programme_f%C3%BCr_Dateioperationen_(Tipps))

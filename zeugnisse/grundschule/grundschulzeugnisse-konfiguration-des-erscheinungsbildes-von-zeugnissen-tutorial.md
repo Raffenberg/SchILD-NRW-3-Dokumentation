@@ -172,7 +172,3 @@ Hier werden generelle Einstellungen zu Inhalten vorgenommen.
 | **BemerkungText**=Bemerkung | Sofern hier ein Eintrag vorgenommen wird, ist dies die Überschrift für weitere *fachbezogene Bemerkungen* (unterhalb der Kompetenzen)). |
 | **;BemerkungLeerText**=-keine- | Ist *keine* Bemerkung eingetragen, soll der folgende freie Text erscheinen. Wenn ein Text gesetzt wird, muss der Schalter auch noch durch das Entfernen des Semikolons aktiviert werden. |
 | **;SchulbesuchsjahrText**=Schuleingangsphase $JAHR$. Schulbesuchsjahr | Der Text für Schulbesuchsjahre im Zeugniskopf kann bei bei Bedarf angepasst werden. Sofern ein Text gesetzt wird, ist der ganze Eintrag zusätzlich durch Entfernen des Semikolons zu aktivieren. |
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Grundschulzeugnisse_Konfiguration_des_Erscheinungsbildes_von_Zeugnissen_(Tutorial))

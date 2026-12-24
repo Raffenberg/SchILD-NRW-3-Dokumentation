@@ -23,7 +23,3 @@ Rufen Sie *Verwaltung* auf, findet sich in der Kopfzeile das Menü für *Hilfe*.
 - **Info** ruft Informationen zu SchILD-NRW auf, so können Sie sehen, welche aktuelle Version mit welchem Kompilierungsdatum genutzt wird. Weiterhin finden sich der Hinweis auf das Copyright und den Hersteller.
 - **Notenliste zeigen** ruft ein Fenster mit den bei Leistungsdaten zulässigen Noten, Punkten und Kürzeln auf.
 - **Versionsgeschichte zeigen** ruft die Seite mit der Versionsgeschichte in dieser Dokumentation auf.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Hilfe_(Verwaltung))

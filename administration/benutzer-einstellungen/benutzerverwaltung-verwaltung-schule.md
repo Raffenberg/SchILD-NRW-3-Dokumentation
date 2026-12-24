@@ -80,7 +80,3 @@ Dabei wird als Passwort der Benutzername eingesetzt, sodass bei der ersten Anmel
 Es empfiehlt sich nur dann Benutzer für das gesamte Kollegium anzulegen, wenn auch eine entsprechende Schulung erfolgt ist und eine entsprechende Infrastruktur zum Zugriff im Haus vorliegt. Noten- und Fehlzeiteneintragungen können auch über ein externes Modul bearbeitet werden.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Benutzerverwaltung_(Verwaltung_Schule))

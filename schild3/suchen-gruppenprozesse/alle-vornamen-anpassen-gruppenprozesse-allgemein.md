@@ -66,7 +66,3 @@ Rufname: Miriam
 Alle Vornamen: Miriam Anna Tina
 
 Hinweis: Ist der offizielle Vorname in dem Beispiel Anna Miriam Tina (Rufname ist nicht der erste Vorname), ist eine manuelle Korrektur notwendig.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Alle_Vornamen_anpassen_(Gruppenprozesse_Allgemein))

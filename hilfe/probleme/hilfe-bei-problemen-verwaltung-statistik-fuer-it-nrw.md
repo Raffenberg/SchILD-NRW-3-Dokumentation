@@ -61,7 +61,3 @@ Es öffnen sich mehrere Fenster, die jeweils mit **Ok** geschlossen werden könn
 Das Starten von SchILD-NRW als Windows-Administrator erfolgt durch das Anklicken des SchILD-Icons der *SchILD30.exe* mit der *rechten Maustaste* und dem Anklicken von **Als Administrator ausführen**.
 
 Öffnen Sie anschließend **Verwaltung → Statistik für IT.NRW → Hilfe bei Problemen** und klicken Sie auf **Dateien registrieren**.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Hilfe_bei_Problemen_(Verwaltung_Statistik_f%C3%BCr_IT-NRW))

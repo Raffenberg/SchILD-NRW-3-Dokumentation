@@ -21,7 +21,3 @@ Als **Merkmale** stehen per Dropdown-Menü auf der eingestellten Schulform basie
 Handelte es sich bei Ihrer Schule um ein *Internat*, wäre dies hier zu wählen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Weitere_Angaben_(Verwaltung_Schule))

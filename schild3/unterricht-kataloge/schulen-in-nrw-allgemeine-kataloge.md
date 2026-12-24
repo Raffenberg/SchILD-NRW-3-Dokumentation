@@ -23,7 +23,3 @@ Klicken Sie auf **+**, um die Liste aller Schulen in NRW zu öffnen. Suchen Sie 
 Beim Nutzen dieser Filterbedingung und nach Eingabe eines Ortes, Schulnummer o.ä. bitte nicht unten auf den Button *Übernehmen* klicken, sondern auf den roten Haken neben den Eingabefeldern. Danach die Schule auswählen und dann mit *Übernehmen* dem Katalog hinzufügen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schulen_in_NRW_(Allgemeine_Kataloge))

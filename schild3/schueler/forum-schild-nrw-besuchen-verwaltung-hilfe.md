@@ -28,7 +28,3 @@ Es empfiehlt sich, nach Ihrem Problem im Forum beziehungsweise einem passenden U
 Sollte Sie Ihr Problem nicht finden, melden Sie sich an und schildern Sie den Sachverhalt.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Forum_SchILD-NRW_besuchen_(Verwaltung_Hilfe))

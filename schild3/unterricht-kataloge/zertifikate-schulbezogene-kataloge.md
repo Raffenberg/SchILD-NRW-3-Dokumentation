@@ -37,7 +37,3 @@ In Reports können die Zertifikate über die Datenquelle *SchuelerZertifikate* a
 Der eigentliche Druck der Zertifikate findet in der Regel nicht über SchILD-NRW statt, sondern über die extern von der jeweiligen Zertifikatstelle bereitgestellten Vorlagen, die dann in für Textverarbeitung üblichen Formaten vorliegen.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Zertifikate_(Schulbezogene_Kataloge))

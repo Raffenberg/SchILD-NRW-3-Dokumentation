@@ -22,7 +22,3 @@ SchILD unterstützt Sie bei der Erstellung der Statistik, indem im Vorfeld Daten
 - **Fehlerprotokoll anzeigen**: wurde eine Statistikprüfung durchgeführt, lässt sich mit diesem Schalter das Fehlerprotokoll anzeigen. Nehmen Sie hier bitte auch die Möglichkeit wahr, über *Auswahl* die Schaltfläche **Schüler mit Statistikfehlern anzeigen** zu nutzen, um ein "interaktives Fehlerprotokoll" zu starten.
 - **Daten exportieren** öffnet den Exportdialog, über den *SIM.txt* (Schülerdaten), *LID.txt* (Lehrerdaten), *UVD.txt* (die Unterrichtsverteilung) und *Abi.txt* (Abitur) exportiert werden können.
 - **Hilfe bei Problemen**: SchILD-NRW benötigt die Registrierung externer Bibliotheken in Windows. Wurde SchILD-NRW nicht auf dem aktuellen Rechner installiert, sondern nur als Client gestartet, kann die Registrierung mit dieser Schaltfläche angestoßen werden. Hinweis: Sie benötigen lokale Administratorrechte für diesen Vorgang.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Statistik_f%C3%BCr_IT.NRW_(Verwaltung))

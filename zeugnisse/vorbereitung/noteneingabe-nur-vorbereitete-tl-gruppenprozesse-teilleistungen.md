@@ -49,7 +49,3 @@ Die Teilleistungen können in SchILD-NRW selbst nur funktionsbezogen eingegeben 
 Die Notenerfassung mit GradeHub und WeNoM ist dem SVWS-Server zugeordnet. Einrichtung und Bedienung sind in der [SVWS-Dokumentation](https://doku.svws-nrw.de/) beschrieben; siehe auch [Noten mit GradeHub und WeNoM erfassen](/zeugnisse/noteneingabe).
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Noteneingabe_(nur_vorbereitete_TL)_(Gruppenprozesse_Teilleistungen))

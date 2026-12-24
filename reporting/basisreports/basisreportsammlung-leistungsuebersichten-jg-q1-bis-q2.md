@@ -112,7 +112,3 @@ Der Parameter **Teilleistungsarten** enthält eine kommagetrennte Liste mit gena
 - [Leistungsübersichten für ein Halbjahr](/reporting/basisreports/basisreportsammlung-leistungsuebersichten-halbjahr)
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Basisreportsammlung:_Leistungs%C3%BCbersichten_Jg._Q1_bis_Q2)

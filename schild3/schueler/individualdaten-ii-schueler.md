@@ -76,7 +76,3 @@ Beachten Sie bei der Erfassung der *Förderschwerpunkte* die aktuellen **Schlüs
 *Erfassung möglicher besonderer Merkmale.*
 
 Hier können auf individueller Basis Merkmale zugeordnet werden. Es können nur Merkmale gewählt werden, die unter *Verwaltung* für die *Schule* unter *Weitere Angaben* als Merkmal eingestellt wurden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Individualdaten_II_(Sch%C3%BCler))

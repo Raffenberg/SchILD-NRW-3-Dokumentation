@@ -30,7 +30,3 @@ then ShowMessage( ’Das Fach ist DEUTSCH’ );
 ```
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=StatistikKuerzelAusFachKuerzel)

@@ -51,7 +51,3 @@ Die Standardformulare wurden mit einem Rechtsklick auf den jeweiligen Report fes
 Über **Schuljahr/Abschnitt** wurde der Lernabschnitt als Datengrundlage ausgewählt. So konnte beispielsweise nach dem Abschnittswechsel noch ein Abgangszeugnis mit den Daten des vorherigen Abschnitts ausgegeben werden.
 
 Anschließend musste wieder der aktuelle Abschnitt eingestellt werden, damit weitere Reports nicht mit Daten des falschen Abschnitts erzeugt wurden. Diesen Arbeitsablauf erläutert [Daten aus zurückliegenden Abschnitten drucken](/reporting/reportverwaltung/daten-aus-zurueckliegenden-abschnitten-drucken).
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Men%C3%BCband_(Reportverwaltung))

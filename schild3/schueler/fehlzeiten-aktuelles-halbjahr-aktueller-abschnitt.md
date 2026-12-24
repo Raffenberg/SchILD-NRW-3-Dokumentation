@@ -66,8 +66,3 @@ Auf Fehlzeiten kann im Reportbaukasten mit den entsprechenden Datenquellen zugeg
 
 - *SchuelerFehlzeiten*: Diese *schüler*bezogene Datenquelle gibt für den Schüler die im jeweiligen Lernabschnitt angefallenen Fehlzeiten aus. Der Report muss hierzu also ein Element der Datenquelle *"Lernabschnitte"* enthalten.
 - **FehlzeitenUebersicht** gibt Fehlzeiten für die ausgewählte Schülergruppe aus. Damit lassen sich zum Beispiel eine Tagesmeldung oder die Fehlzeiten ab Monatsbeginn erstellen.
-
----
-
-[Originalartikel im Wiki](<https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Fehlzeiten_(Aktuelles_Halbjahr_/_Aktueller_Abschnitt>)
-

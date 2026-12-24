@@ -44,7 +44,3 @@ Es wird eine Datei erzeugt, in deren Kopfzeile folgende durch ein Semikolon "**;
      HSAbschluss
 
 Diese Datei kann mit den üblichen Tabellenkalkulationsprogrammen geöffnet und weiterverarbeitet werden.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=ZK-Daten_(Verwaltung_Export))

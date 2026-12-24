@@ -32,7 +32,3 @@ Wählen Sie für weitere Reports eine für Ihre Schule passende Gliederung, etwa
 ::: tip Tipp – Zeugnisformulare für Nachdrucke aufbewahren
 Legen Sie einen Ordner `Zeugnisse` mit Unterordnern für Schuljahr und Halbjahr an. Löschen Sie diese Formulare nach der Zeugnisphase nicht. So können Sie Nachdrucke für einen früheren Lernabschnitt mit den ursprünglich dafür heruntergeladenen Zeugnisformularen erstellen.
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Die_Ordnerstruktur_der_Reportverwaltung)

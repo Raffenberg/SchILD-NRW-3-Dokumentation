@@ -25,7 +25,3 @@ Beachten Sie hierzu, dass die Startnummer für die Ausweise über *Verwaltung �
 Somit ließen sich zum Beispiel Schülerausweisnummern mit "30000" beginnen, so dass alle "30.000er-Nummern" klar Schülern zugeordnet wären.
 
 :::
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Ausweisnummern_automatisch_generieren_(Gruppenprozesse_Allgemein))

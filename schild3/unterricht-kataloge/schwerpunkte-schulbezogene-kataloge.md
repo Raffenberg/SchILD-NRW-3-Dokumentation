@@ -27,7 +27,3 @@ Der Bildungsgang *Fachverkäuferin Lebensmittelhandel* könnte die Schwerpunkte 
 *Der **Schwerpunkt** wird dann im Aktuellen Abschnitt bei Allgemeine Angaben II eingetragen.*
 
 Der Eintrag des **Schwerpunkt**s findet dann in *Schüler ➜ Akt. Abschnitt* unter *Allgemeine Angaben II* im Feld **Schwerpunkt** entsprechend der Vorgaben des Bildungsganges statt.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Schwerpunkte_(Schulbezogene_Kataloge))

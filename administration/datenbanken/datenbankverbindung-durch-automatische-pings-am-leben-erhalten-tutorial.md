@@ -21,7 +21,3 @@ Dadurch wird verhindert, dass die Datenbankverbindung nach einer gewissen Zeit d
 `KeepConnectionAliveInterval=5`
 
 Der Wert gibt den Abstand zwischen den Pings in **Minuten** an. Im Beispiel wird alle fünf Minuten ein Signal gesendet.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Datenbankverbindung_durch_automatische_Pings_am_Leben_erhalten_(Tutorial))

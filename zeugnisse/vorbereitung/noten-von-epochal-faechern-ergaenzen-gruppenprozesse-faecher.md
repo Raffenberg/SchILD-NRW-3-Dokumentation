@@ -29,7 +29,3 @@ Wird Musik in der Jahrgangsstufe 7 nur im ersten Halbjahr unterrichtet und damit
 :::
 
 Dieser Gruppenprozess ergänzt für die ausgewählte Schülermenge im aktuellen Abschnitt - basierend auf dem vorherigen Abschnitt - sowohl das Fach als auch die Note.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Noten_von_Epochal-F%C3%A4chern_erg%C3%A4nzen_(Gruppenprozesse_F%C3%A4cher))

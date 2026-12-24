@@ -73,7 +73,3 @@ Etwa, ob es sich um einen *Praktikums-* oder *Ausbildungsbetrieb* handelt oder o
 Unterhalb der Betriebsangaben erfassen Sie die **Ansprechpartner** mit ihren Kontaktdaten. Klicken Sie für einen neuen Eintrag auf **+**, tragen Sie die Daten ein und bestätigen Sie mit dem Haken.
 
 Wurde die Aufnahme der neuen Adresse abgeschlossen, lässt sich dieses Fenster unten mit `Übernehmen` schließen.
-
----
-
-[Originalartikel im Wiki](https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Weitere_Adressen_(Sch%C3%BCler))
